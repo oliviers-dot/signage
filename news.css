@@ -1,5 +1,6 @@
 /* Shared style of the UN News screens (news-en/ and news-fr/), same palette as the meetings board */
 :root {
+  --build: 5;   /* checked by the news pages, see news.js */
   --bg: #071A33;
   --bg-deep: #04112A;
   --panel: #0C2547;

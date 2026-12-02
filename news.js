@@ -1,7 +1,8 @@
 // Shared script of the UN News screens. Each page (news-en/, news-fr/) sets <html lang> and
 // reads news.json + config.json from its own folder. The GitHub Action scripts/news.mjs writes news.json.
-// When news.css or news.js change, bump ?v= in news-en/index.html and news-fr/index.html so players never mix old and new files.
+// When news.css or news.js change, bump the build number here, in news.css (--build) and in news-*/index.html (?v= and NEWS_BUILD).
 'use strict';
+window.NEWS_JS_BUILD = 5;   // must match NEWS_BUILD in the pages (see the check at the bottom of news-*/index.html)
 
 const LANG = ['fr', 'es'].includes(document.documentElement.lang) ? document.documentElement.lang : 'en';
 const T = {
