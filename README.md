@@ -24,11 +24,11 @@ Plus tard, un workflow GitHub Actions pourra réécrire ce fichier automatiqueme
 
 En haut du script dans `index.html` : fréquence de rafraîchissement, durée d'affichage par développement, nombre d'items en rotation et dans la liste.
 
-## Écrans UN News (anglais et français)
+## Écrans UN News (anglais, français et espagnol)
 
-- `news-en/` : UN News en anglais, `news-fr/` : ONU Info en français. Adresses à mettre dans AbleSign : `https://oliviers-dot.github.io/signage/news-en/` et `.../news-fr/`.
+- `news-en/` : UN News en anglais, `news-fr/` : ONU Info en français, `news-es/` : Noticias ONU en espagnol. Adresses à mettre dans AbleSign : `https://oliviers-dot.github.io/signage/news-en/`, `.../news-fr/` et `.../news-es/`.
 - Chaque écran fait tourner les derniers articles : photo, titre, date, résumé, et un QR code vers l'article complet. En bas, les deux articles suivants.
-- Les données viennent des flux RSS officiels (`news.un.org/feed/subscribe/en|fr/news/all/rss.xml`). Le workflow « UN News screens » (`scripts/news.mjs`) les lit toutes les 20 minutes et écrit `news-en/news.json` et `news-fr/news.json`. L'écran ne contacte jamais news.un.org lui-même, donc pas de problème de CORS dans le lecteur.
+- Les données viennent des flux RSS officiels (`news.un.org/feed/subscribe/en|fr|es/news/all/rss.xml`). Le workflow « UN News screens » (`scripts/news.mjs`) les lit toutes les 20 minutes et écrit `news-en/news.json`, `news-fr/news.json` et `news-es/news.json`. L'écran ne contacte jamais news.un.org lui-même, donc pas de problème de CORS dans le lecteur.
 - Si le flux ne répond pas, le fichier précédent est gardé ; le pied de page passe en orange quand les données ont plus de 3 heures.
-- Réglages dans `news-en/config.json` et `news-fr/config.json` : `slide_seconds` (durée par article), `max_items`, `max_age_days`, `show_up_next`, `up_next_count`, `show_logo`, `title`.
+- Réglages dans `news-*/config.json` : `slide_seconds` (durée par article), `max_items`, `max_age_days`, `show_up_next`, `up_next_count`, `show_logo`, `title`.
 - Le style et le script sont partagés : `news.css` et `news.js` à la racine.

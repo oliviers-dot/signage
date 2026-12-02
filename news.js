@@ -3,12 +3,14 @@
 // When news.css or news.js change, bump ?v= in news-en/index.html and news-fr/index.html so players never mix old and new files.
 'use strict';
 
-const LANG = document.documentElement.lang === 'fr' ? 'fr' : 'en';
+const LANG = ['fr', 'es'].includes(document.documentElement.lang) ? document.documentElement.lang : 'en';
 const T = {
   en: { locale: 'en-GB', title: 'UN News', org: 'United<br>Nations', tagline: 'Global perspective. Human stories.', tag: 'UN News', read: 'Read the full story', scan: 'Scan with your phone', next: 'Up next',
         source: 'Source: UN News', updated: 'Updated', stale: 'Not updated since', sample: 'Sample data', empty: 'The latest stories from UN News will appear here shortly.', city: 'New York' },
   fr: { locale: 'fr-FR', title: 'ONU Info', org: 'Nations<br>Unies', tagline: 'L’actualité mondiale. Un regard humain.', tag: 'ONU Info', read: 'Lire l’article complet', scan: 'Scannez avec votre téléphone', next: 'À suivre',
-        source: 'Source : ONU Info', updated: 'Mis à jour à', stale: 'Pas de mise à jour depuis', sample: 'Données d’exemple', empty: 'Les dernières actualités d’ONU Info s’afficheront ici sous peu.', city: 'New York' }
+        source: 'Source : ONU Info', updated: 'Mis à jour à', stale: 'Pas de mise à jour depuis', sample: 'Données d’exemple', empty: 'Les dernières actualités d’ONU Info s’afficheront ici sous peu.', city: 'New York' },
+  es: { locale: 'es-ES', title: 'Noticias ONU', org: 'Naciones<br>Unidas', tagline: 'Mirada global. Historias humanas.', tag: 'Noticias ONU', read: 'Lea la noticia completa', scan: 'Escanee con su teléfono', next: 'A continuación',
+        source: 'Fuente: Noticias ONU', updated: 'Actualizado a las', stale: 'Sin actualizar desde', sample: 'Datos de ejemplo', empty: 'Las últimas noticias de Noticias ONU aparecerán aquí en breve.', city: 'Nueva York' }
 }[LANG];
 
 const DATA_PATH = 'news.json';
@@ -106,7 +108,7 @@ function applyChrome() {
   $('wordmark').innerHTML = T.org;
   $('brand').toggleAttribute('data-hide-logo', cfg.show_logo === false);
   $('src').textContent = T.source;
-  $('src-url').textContent = LANG === 'fr' ? 'news.un.org/fr' : 'news.un.org/en';
+  $('src-url').textContent = `news.un.org/${LANG}`;
   $('sample').hidden = !(data && data.sample);
   $('sample').textContent = T.sample;
   const upd = $('upd-text');

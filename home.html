@@ -104,7 +104,8 @@ const SCREENS = [
   { name: 'Press wall', desc: 'Journalistes et médias qui couvrent l\'ONU, style salle de rédaction.', url: `${BASE}/wall/`, editor: `${BASE}/wall/editor.html`, status: () => aiStatus(`${BASE}/wall/ai.json`) },
   { name: 'Réunions', desc: 'Official meetings du jour, d\'après le Journal des Nations Unies.', url: `${BASE}/signage/meetings/`, editor: `${BASE}/signage/meetings/editor.html`, status: meetingsStatus },
   { name: 'UN News (EN)', desc: 'Dernières actualités de UN News en anglais, avec QR code vers l\'article.', url: `${BASE}/signage/news-en/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-en/config.json', status: () => newsStatus('news-en') },
-  { name: 'ONU Info (FR)', desc: 'Dernières actualités d\'ONU Info en français, avec QR code vers l\'article.', url: `${BASE}/signage/news-fr/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-fr/config.json', status: () => newsStatus('news-fr') }
+  { name: 'ONU Info (FR)', desc: 'Dernières actualités d\'ONU Info en français, avec QR code vers l\'article.', url: `${BASE}/signage/news-fr/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-fr/config.json', status: () => newsStatus('news-fr') },
+  { name: 'Noticias ONU (ES)', desc: 'Dernières actualités de Noticias ONU en espagnol, avec QR code vers l\'article.', url: `${BASE}/signage/news-es/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-es/config.json', status: () => newsStatus('news-es') }
 ];
 
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
