@@ -4,9 +4,9 @@
 
 const LANG = document.documentElement.lang === 'fr' ? 'fr' : 'en';
 const T = {
-  en: { locale: 'en-GB', title: 'UN News', tag: 'UN News', read: 'Read the full story', scan: 'Scan with your phone', next: 'Up next',
+  en: { locale: 'en-GB', title: 'UN News', org: 'United<br>Nations', tagline: 'Global perspective. Human stories.', tag: 'UN News', read: 'Read the full story', scan: 'Scan with your phone', next: 'Up next',
         source: 'Source: UN News', updated: 'Updated', stale: 'Not updated since', sample: 'Sample data', empty: 'The latest stories from UN News will appear here shortly.', city: 'New York' },
-  fr: { locale: 'fr-FR', title: 'ONU Info', tag: 'ONU Info', read: 'Lire l’article complet', scan: 'Scannez avec votre téléphone', next: 'À suivre',
+  fr: { locale: 'fr-FR', title: 'ONU Info', org: 'Nations<br>Unies', tagline: 'L’actualité mondiale. Un regard humain.', tag: 'ONU Info', read: 'Lire l’article complet', scan: 'Scannez avec votre téléphone', next: 'À suivre',
         source: 'Source : ONU Info', updated: 'Mis à jour à', stale: 'Pas de mise à jour depuis', sample: 'Données d’exemple', empty: 'Les dernières actualités d’ONU Info s’afficheront ici sous peu.', city: 'New York' }
 }[LANG];
 
@@ -15,7 +15,7 @@ const CONFIG_PATH = 'config.json';
 const TZ = 'America/New_York';
 const REFRESH_MS = 5 * 60000;          // re-read news.json every 5 minutes
 const STALE_MS = 3 * 3600000;          // footer turns amber when the feed is older than this
-const DEFAULTS = { title: T.title, show_logo: true, show_up_next: true, up_next_count: 2, slide_seconds: 14, max_items: 12, max_age_days: 7 };
+const DEFAULTS = { title: T.title, tagline: T.tagline, show_logo: true, show_up_next: true, up_next_count: 2, slide_seconds: 14, max_items: 12, max_age_days: 7 };
 
 const $ = id => document.getElementById(id);
 let cfg = { ...DEFAULTS };
@@ -99,7 +99,9 @@ async function load() {
 function applyChrome() {
   $('title').textContent = cfg.title || T.title;
   document.title = cfg.title || T.title;
-  $('logo').hidden = cfg.show_logo === false;
+  $('tagline').textContent = cfg.tagline || T.tagline;
+  $('wordmark').innerHTML = T.org;
+  $('brand').toggleAttribute('data-hide-logo', cfg.show_logo === false);
   $('src').textContent = T.source;
   $('src-url').textContent = LANG === 'fr' ? 'news.un.org/fr' : 'news.un.org/en';
   $('sample').hidden = !(data && data.sample);
