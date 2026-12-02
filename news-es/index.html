@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Noticias ONU</title>
-<link rel="stylesheet" href="../news.css?v=4">
+<link rel="stylesheet" href="../news.css?v=5">
 </head>
 <body>
 <div id="stage">
@@ -47,6 +47,19 @@
 </div>
 
 <script src="../qrcode.js"></script>
-<script src="../news.js?v=4"></script>
+<script src="../news.js?v=5"></script>
+<script>
+// Self-repair: right after an update, a browser or the GitHub Pages CDN can hand an older news.js or
+// news.css to this newer page. If the versions don't match, fetch fresh copies and reload in a minute.
+window.NEWS_BUILD = 5;
+addEventListener('load', () => {
+  const cssBuild = getComputedStyle(document.documentElement).getPropertyValue('--build').trim();
+  if (window.NEWS_JS_BUILD === NEWS_BUILD && cssBuild === String(NEWS_BUILD)) return;
+  setTimeout(async () => {
+    try { await Promise.all(['../news.js?v=5', '../news.css?v=5'].map(u => fetch(u, { cache: 'reload' }))); } catch (_) {}
+    location.reload();
+  }, 60000);
+});
+</script>
 </body>
 </html>
