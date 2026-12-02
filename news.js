@@ -1,5 +1,6 @@
 // Shared script of the UN News screens. Each page (news-en/, news-fr/) sets <html lang> and
 // reads news.json + config.json from its own folder. The GitHub Action scripts/news.mjs writes news.json.
+// When news.css or news.js change, bump ?v= in news-en/index.html and news-fr/index.html so players never mix old and new files.
 'use strict';
 
 const LANG = document.documentElement.lang === 'fr' ? 'fr' : 'en';
@@ -17,7 +18,8 @@ const REFRESH_MS = 5 * 60000;          // re-read news.json every 5 minutes
 const STALE_MS = 3 * 3600000;          // footer turns amber when the feed is older than this
 const DEFAULTS = { title: T.title, tagline: T.tagline, show_logo: true, show_up_next: true, up_next_count: 2, slide_seconds: 14, max_items: 12, max_age_days: 7 };
 
-const $ = id => document.getElementById(id);
+// Missing elements never stop the screen (e.g. a cached page and a newer script)
+const $ = id => document.getElementById(id) || document.createElement('div');
 let cfg = { ...DEFAULTS };
 let data = null;
 let items = [];
