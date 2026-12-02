@@ -7,7 +7,9 @@ import { readFile, writeFile } from 'node:fs/promises';
 export const FEEDS = [
   { lang: 'en', out: 'news-en/news.json', url: 'https://news.un.org/feed/subscribe/en/news/all/rss.xml', source: 'UN News (news.un.org/en)' },
   { lang: 'fr', out: 'news-fr/news.json', url: 'https://news.un.org/feed/subscribe/fr/news/all/rss.xml', source: 'ONU Info (news.un.org/fr)' },
-  { lang: 'es', out: 'news-es/news.json', url: 'https://news.un.org/feed/subscribe/es/news/all/rss.xml', source: 'Noticias ONU (news.un.org/es)' }
+  { lang: 'es', out: 'news-es/news.json', url: 'https://news.un.org/feed/subscribe/es/news/all/rss.xml',
+    // The Spanish "all" feed is sometimes published empty: fall back to the Global region feed
+    fallback: 'https://news.un.org/feed/subscribe/es/news/region/global/feed/rss.xml', source: 'Noticias ONU (news.un.org/es)' }
 ];
 const MAX_ITEMS = 20;
 const log = (...a) => console.log('[news]', ...a);
@@ -78,12 +80,14 @@ async function fetchText(url) {
 }
 
 async function update(feed) {
-  let items;
-  try {
-    items = parseRss(await fetchText(feed.url));
-  } catch (err) {
-    log(`${feed.lang}: ${err.message}. Keeping the previous file.`);
-    return;
+  let items = [];
+  for (const url of [feed.url, feed.fallback].filter(Boolean)) {
+    try {
+      items = parseRss(await fetchText(url));
+      if (items.length) { if (url !== feed.url) log(`${feed.lang}: main feed empty, using ${url}`); break; }
+    } catch (err) {
+      log(`${feed.lang}: ${url}: ${err.message}`);
+    }
   }
   if (!items.length) { log(`${feed.lang}: no item found in the feed. Keeping the previous file.`); return; }
   let previous = {};
