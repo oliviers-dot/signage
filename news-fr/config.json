@@ -1,0 +1,9 @@
+{
+  "title": "ONU Info",
+  "show_logo": true,
+  "show_up_next": true,
+  "up_next_count": 2,
+  "slide_seconds": 14,
+  "max_items": 12,
+  "max_age_days": 7
+}

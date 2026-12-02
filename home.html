@@ -76,7 +76,7 @@
     <img src="logo.png" alt="Nations Unies">
     <div>
       <h1>Écrans d'affichage</h1>
-      <p>Les trois écrans, leurs réglages et les liens à mettre dans AbleSign.</p>
+      <p>Les écrans, leurs réglages et les liens à mettre dans AbleSign.</p>
     </div>
   </header>
 
@@ -84,9 +84,9 @@
 
   <h3>Outils</h3>
   <div class="tools">
-    <a class="tool" href="https://github.com/ftb7pzjcsh-a11y/signage" target="_blank" rel="noopener"><b>Dépôt « signage » ↗</b><span>Social wall et tableau des réunions</span></a>
-    <a class="tool" href="https://github.com/ftb7pzjcsh-a11y/wall" target="_blank" rel="noopener"><b>Dépôt « wall » ↗</b><span>Press wall</span></a>
-    <a class="tool" href="https://github.com/ftb7pzjcsh-a11y/signage/actions" target="_blank" rel="noopener"><b>Automatisations ↗</b><span>Titres IA et lecture du Journal, avec leur historique</span></a>
+    <a class="tool" href="https://github.com/oliviers-dot/signage" target="_blank" rel="noopener"><b>Dépôt « signage » ↗</b><span>Social wall et tableau des réunions</span></a>
+    <a class="tool" href="https://github.com/oliviers-dot/wall" target="_blank" rel="noopener"><b>Dépôt « wall » ↗</b><span>Press wall</span></a>
+    <a class="tool" href="https://github.com/oliviers-dot/signage/actions" target="_blank" rel="noopener"><b>Automatisations ↗</b><span>Titres IA, lecture du Journal et de UN News, avec leur historique</span></a>
     <a class="tool" href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener"><b>Jetons GitHub ↗</b><span>Créer ou renouveler le jeton des pages de réglages</span></a>
     <a class="tool" id="journal" href="https://journal.un.org/en/new-york/officials" target="_blank" rel="noopener"><b>Journal des Nations Unies ↗</b><span>Official meetings du jour, la source du tableau</span></a>
     <a class="tool" href="https://bsky.app" target="_blank" rel="noopener"><b>Bluesky ↗</b><span>Pour trouver de nouveaux comptes</span></a>
@@ -98,11 +98,13 @@
 <script>
 'use strict';
 
-const BASE = 'https://ftb7pzjcsh-a11y.github.io';
+const BASE = 'https://oliviers-dot.github.io';
 const SCREENS = [
   { name: 'Social wall', desc: 'Posts Bluesky (et X en option) des comptes de la famille ONU.', url: `${BASE}/signage/`, editor: `${BASE}/signage/editor.html`, status: () => aiStatus(`${BASE}/signage/ai.json`) },
   { name: 'Press wall', desc: 'Journalistes et médias qui couvrent l\'ONU, style salle de rédaction.', url: `${BASE}/wall/`, editor: `${BASE}/wall/editor.html`, status: () => aiStatus(`${BASE}/wall/ai.json`) },
-  { name: 'Réunions', desc: 'Official meetings du jour, d\'après le Journal des Nations Unies.', url: `${BASE}/signage/meetings/`, editor: `${BASE}/signage/meetings/editor.html`, status: meetingsStatus }
+  { name: 'Réunions', desc: 'Official meetings du jour, d\'après le Journal des Nations Unies.', url: `${BASE}/signage/meetings/`, editor: `${BASE}/signage/meetings/editor.html`, status: meetingsStatus },
+  { name: 'UN News (EN)', desc: 'Dernières actualités de UN News en anglais, avec QR code vers l\'article.', url: `${BASE}/signage/news-en/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-en/config.json', status: () => newsStatus('news-en') },
+  { name: 'ONU Info (FR)', desc: 'Dernières actualités d\'ONU Info en français, avec QR code vers l\'article.', url: `${BASE}/signage/news-fr/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-fr/config.json', status: () => newsStatus('news-fr') }
 ];
 
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
@@ -129,6 +131,16 @@ async function meetingsStatus() {
     const late = Date.now() - when > 2 * 3600000;
     return [late ? 'err' : 'ok', late ? `Pas de mise à jour depuis ${fmt(when)}` : `Journal lu à ${fmt(when)}`];
   } catch (_) { return ['err', 'Programme introuvable']; }
+}
+
+async function newsStatus(folder) {
+  try {
+    const d = await getJSON(`${BASE}/signage/${folder}/news.json`);
+    if (!d.fetched_at || !(d.items || []).length) return ['warn', 'Le flux n\'a pas encore été lu'];
+    const when = new Date(d.fetched_at);
+    const late = Date.now() - when > 3 * 3600000;
+    return [late ? 'err' : 'ok', late ? `Pas de mise à jour depuis ${fmt(when)}` : `${d.items.length} articles, flux lu à ${fmt(when)}`];
+  } catch (_) { return ['err', 'Fichier news.json introuvable']; }
 }
 
 const box = document.getElementById('screens');
