@@ -1,12 +1,13 @@
 // Reads the UN News RSS feeds (English: UN News, French: ONU Info) and writes
-// news-en/news.json and news-fr/news.json for the screens.
+// news-en/news.json, news-fr/news.json and news-es/news.json for the screens (Spanish: Noticias ONU).
 // Runs in GitHub Actions, so the screens never call news.un.org themselves (no CORS issue).
 // If a feed can't be read, the previous file is kept and the screen keeps rotating it.
 import { readFile, writeFile } from 'node:fs/promises';
 
 export const FEEDS = [
   { lang: 'en', out: 'news-en/news.json', url: 'https://news.un.org/feed/subscribe/en/news/all/rss.xml', source: 'UN News (news.un.org/en)' },
-  { lang: 'fr', out: 'news-fr/news.json', url: 'https://news.un.org/feed/subscribe/fr/news/all/rss.xml', source: 'ONU Info (news.un.org/fr)' }
+  { lang: 'fr', out: 'news-fr/news.json', url: 'https://news.un.org/feed/subscribe/fr/news/all/rss.xml', source: 'ONU Info (news.un.org/fr)' },
+  { lang: 'es', out: 'news-es/news.json', url: 'https://news.un.org/feed/subscribe/es/news/all/rss.xml', source: 'Noticias ONU (news.un.org/es)' }
 ];
 const MAX_ITEMS = 20;
 const log = (...a) => console.log('[news]', ...a);

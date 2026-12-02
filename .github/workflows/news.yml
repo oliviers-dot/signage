@@ -23,15 +23,15 @@ jobs:
         with:
           node-version: 20
 
-      - name: Read the UN News feeds (EN and FR)
+      - name: Read the UN News feeds (EN, FR and ES)
         run: node scripts/news.mjs
 
       - name: Save news.json
         run: |
-          if [ -n "$(git status --porcelain news-en/news.json news-fr/news.json)" ]; then
+          if [ -n "$(git status --porcelain news-en/news.json news-fr/news.json news-es/news.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add news-en/news.json news-fr/news.json
+            git add news-en/news.json news-fr/news.json news-es/news.json
             git commit -m "Update UN News"
             git pull --rebase --autostash
             git push
