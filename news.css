@@ -36,7 +36,9 @@ body { font-family: var(--font); color: var(--ink); -webkit-font-smoothing: anti
 .dateline { display: flex; justify-content: space-between; align-items: baseline; }
 .dateline .date { font-size: 27px; color: var(--muted); }
 .clock { font-size: 27px; color: var(--muted); }
-.clock b { font-size: 48px; font-weight: 300; color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: -1px; margin-right: 12px; }
+.clock b { font-weight: 400; font-variant-numeric: tabular-nums; margin-right: 8px; }
+.clock .colon { animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .15; } }
 
 /* Story */
 .main { display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
@@ -86,5 +88,5 @@ body { font-family: var(--font); color: var(--ink); -webkit-font-smoothing: anti
 .sample { display: inline-block; background: var(--amber); color: var(--bg-deep); font-weight: 700; padding: 2px 12px; border-radius: 6px; }
 .sample[hidden] { display: none; }
 
-@media (prefers-reduced-motion: reduce) { .story { transition: none; } .progress.run { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .clock .colon { animation: none; } .story { transition: none; } .progress.run { transition: none; } }
 #next-rows { display: flex; flex-direction: column; gap: 18px; }

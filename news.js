@@ -53,7 +53,8 @@ function when(iso) {
   return shortFmt.format(t);
 }
 function tickClock() {
-  $('clock').textContent = clockFmt.format(new Date());
+  const [h, m] = clockFmt.format(new Date()).split(':');
+  $('hh').textContent = h; $('mm').textContent = m;   // only the digits change, so the colon keeps pulsing smoothly
   $('date').textContent = cap(dayFmt.format(new Date()));
 }
 
