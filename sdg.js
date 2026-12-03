@@ -129,6 +129,39 @@ function card(ind, count) {
 }
 const from0 = pts => (pts.length >= 2 ? pts[0][1] : 0);
 
+/* ---------- Goal statement: sized to fill its space, then typed ---------- */
+let typing = null;
+function fitText(el) {
+  const side = el.parentElement;
+  let size = 50;
+  el.style.fontSize = `${size}px`;
+  while (size > 26 && side.scrollHeight > side.clientHeight + 1) { size -= 2; el.style.fontSize = `${size}px`; }
+}
+// The web fonts can arrive after the first measure: measure again once they are there
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitText($('goal-text')));
+function typewrite(el, text) {
+  clearTimeout(typing);
+  // Largest size (46 px down to 28 px) at which the whole statement fits next to the icon
+  el.textContent = text;
+  fitText(el);
+  if (reduced) return;
+  const shown = document.createElement('span');
+  const caret = document.createElement('span'); caret.className = 'caret';
+  const rest = document.createElement('span'); rest.className = 'ghosted'; rest.textContent = text;
+  el.textContent = ''; el.append(shown, caret, rest);
+  const chars = [...text];
+  const step = Math.max(18, Math.min(45, 2600 / chars.length));
+  let i = 0;
+  const type = () => {
+    i++;
+    shown.textContent = chars.slice(0, i).join('');
+    rest.textContent = chars.slice(i).join('');
+    if (i < chars.length) typing = setTimeout(type, step * (chars[i - 1] === ',' ? 4 : 1));
+    else caret.classList.add('done');
+  };
+  typing = setTimeout(type, 550);
+}
+
 /* ---------- Slides ---------- */
 // Official SDG icons in the screen's language (sdg-icons/, copied from un.org by the workflow sdg-icons.yml)
 const iconUrl = n => `../sdg-icons/${LANG}/goal-${String(n).padStart(2, '0')}.png`;
@@ -170,7 +203,7 @@ async function show(goal) {
   $('kicker').textContent = `${T.goal} ${goal.n} ${T.of} 17`;
   $('icon').src = iconUrl(goal.n);
   $('icon').alt = `${goal.n}. ${tr(goal.title)}`;
-  $('goal-text').textContent = tr(goal.text);
+  typewrite($('goal-text'), tr(goal.text));
   void hero.offsetWidth;
   hero.classList.add('show');
   wheel();
