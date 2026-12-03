@@ -29,7 +29,7 @@ const GOAL_COLORS = ['', '#E5243B', '#DDA63A', '#4C9F38', '#C5192D', '#FF3A21', 
   '#FD9D24', '#BF8B2E', '#3F7E44', '#0A97D9', '#56C02B', '#00689D', '#19486A'];
 const UN_BLUE = '#009EDB';
 const LOW = [22, 59, 102]; // #163B66, start of the map colour ramp
-const W = 1080, H = 640;
+const W = 1080, H = 610;
 const params = new URLSearchParams(location.search);
 const STORY_MS = Math.max(30, Math.min(300, parseFloat(params.get('seconds')) || 60)) * 1000;
 
@@ -357,7 +357,7 @@ function card(m, ch) {
       const u = unit === '%' ? ` ${T.pts}` : unit;
       chip.textContent = small ? `■ ${T.same}` : `${diff > 0 ? '▲' : '▼'} ${nf(dec).format(Math.abs(diff))}${u} ${diff > 0 ? T.above : T.below}`;
       el.querySelector('.note').after(chip);
-      chip.style.marginTop = '12px';
+      chip.style.marginTop = '10px';
     } else cmp.remove();
     fillDuo(el, [T.high, T.low], hi, lo, v => fmt(ind, v));
   }

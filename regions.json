@@ -1,9 +1,9 @@
 {
-  "_help": "Focus région screens (region-fr/, region-en/, region-es/). The workflow scripts/regions.mjs reads this file: it lists each region's countries with the UN System Data Commons REST API (v2/node, containedInPlace) and reads the indicators through the MCP server, then writes regions-data.json (values) and regions-geo.json (simplified country shapes). One region per 60-second story, in this order. Indicators: dcid = Data Commons variable, goal = SDG used for the colour and icon, better = up | down, weight = pop (missing regional value = population-weighted mean of the countries) or none (plain mean), decimals, unit.",
+  "_help": "Focus région screens (region-fr/, region-en/, region-es/). The workflow scripts/regions.mjs reads this file: it lists each region's countries with the UN System Data Commons REST API (v2/node, containedInPlace) and reads the indicators through the MCP server, then writes regions-data.json (values) and regions-geo.json (simplified country shapes). One region per 60-second story, in this order. add / remove correct the list of countries the graph gives, to match the UN M49 regions (the graph puts the Congo in Western Africa and leaves out Denmark). Indicators: dcid = Data Commons variable, goal = SDG used for the colour and icon, better = up | down, weight = pop (missing regional value = population-weighted mean of the countries) or none (plain mean), decimals, unit.",
   "regions": [
     { "dcid": "NorthernAfrica", "name": { "fr": "Afrique du Nord", "en": "Northern Africa", "es": "África septentrional" } },
-    { "dcid": "WesternAfrica", "name": { "fr": "Afrique de l’Ouest", "en": "Western Africa", "es": "África occidental" } },
-    { "dcid": "MiddleAfrica", "name": { "fr": "Afrique centrale", "en": "Middle Africa", "es": "África central" } },
+    { "dcid": "WesternAfrica", "remove": ["country/COG"], "name": { "fr": "Afrique de l’Ouest", "en": "Western Africa", "es": "África occidental" } },
+    { "dcid": "MiddleAfrica", "add": ["country/COG"], "name": { "fr": "Afrique centrale", "en": "Middle Africa", "es": "África central" } },
     { "dcid": "EasternAfrica", "name": { "fr": "Afrique de l’Est", "en": "Eastern Africa", "es": "África oriental" } },
     { "dcid": "SouthernAfrica", "name": { "fr": "Afrique australe", "en": "Southern Africa", "es": "África meridional" } },
     { "dcid": "LatinAmericaAndCaribbean", "name": { "fr": "Amérique latine et Caraïbes", "en": "Latin America and the Caribbean", "es": "América Latina y el Caribe" } },
@@ -13,7 +13,7 @@
     { "dcid": "SouthEasternAsia", "name": { "fr": "Asie du Sud-Est", "en": "South-eastern Asia", "es": "Asia sudoriental" } },
     { "dcid": "SouthernAsia", "name": { "fr": "Asie du Sud", "en": "Southern Asia", "es": "Asia meridional" } },
     { "dcid": "WesternAsia", "name": { "fr": "Asie de l’Ouest", "en": "Western Asia", "es": "Asia occidental" } },
-    { "dcid": "NorthernEurope", "name": { "fr": "Europe du Nord", "en": "Northern Europe", "es": "Europa septentrional" } },
+    { "dcid": "NorthernEurope", "add": ["country/DNK"], "name": { "fr": "Europe du Nord", "en": "Northern Europe", "es": "Europa septentrional" } },
     { "dcid": "WesternEurope", "name": { "fr": "Europe de l’Ouest", "en": "Western Europe", "es": "Europa occidental" } },
     { "dcid": "EasternEurope", "name": { "fr": "Europe de l’Est", "en": "Eastern Europe", "es": "Europa oriental" } },
     { "dcid": "SouthernEurope", "name": { "fr": "Europe du Sud", "en": "Southern Europe", "es": "Europa meridional" } },

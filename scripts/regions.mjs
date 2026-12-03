@@ -142,8 +142,10 @@ const members = {};
 for (const r of cfg.regions) {
   try {
     const d = await node([r.dcid], '<-containedInPlace{typeOf:Country}');
-    const list = arcNodes(d, r.dcid, 'containedInPlace').map(n => n.dcid).filter(x => x.startsWith('country/')).sort();
-    if (!list.length) throw new Error('no country');
+    const found = arcNodes(d, r.dcid, 'containedInPlace').map(n => n.dcid).filter(x => x.startsWith('country/'));
+    if (!found.length) throw new Error('no country');
+    // Corrections to the UN M49 list, set in regions.json (add / remove)
+    const list = [...new Set([...found, ...(r.add || [])])].filter(c => !(r.remove || []).includes(c)).sort();
     members[r.dcid] = list;
   } catch (e) {
     log('kept previous members of', r.dcid, '-', e.message);
@@ -211,6 +213,12 @@ for (const r of cfg.regions) {
       const kids = rowsOf(await tool('get_child_observations', { variable_dcid: v, parent_place_dcid: r.dcid, child_place_type: 'Country', date: 'latest' }));
       const vals = {};
       for (const [c, date, value] of kids) if (set.has(c)) vals[c] = [String(date), value];
+      // Countries added in regions.json are not children of the region in the graph: read them one by one
+      for (const c of r.add || []) {
+        if (vals[c]) continue;
+        const x = rowsOf(await tool('get_observations', { variable_dcid: v, place_dcid: c, date: 'latest' }))[0];
+        if (x) vals[c] = [String(x[1]), x[2]];
+      }
       out.values[v] = vals;
       ok++;
     } catch (e) {
