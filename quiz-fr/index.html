@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Le quiz des Objectifs</title>
+<link rel="stylesheet" href="../undata.css?v=2">
+<link rel="stylesheet" href="../fun.css?v=1">
+</head>
+<body>
+<div id="stage">
+  <div class="bubbles"><i></i><i></i><i></i><i></i><i></i></div>
+  <header class="head">
+    <div class="brand">
+      <img class="emblem" src="../un-emblem.png" alt="">
+      <div class="wordmark" id="wordmark"></div>
+      <span class="divider"></span>
+      <div class="service"><h1 id="title"></h1><p id="tagline"></p></div>
+    </div>
+    <div class="dateline"><p class="date" id="date"></p><p class="clock"><b><span id="hh">--</span><span class="colon">:</span><span id="mm">--</span></b><span id="city"></span></p></div>
+  </header>
+
+  <main class="quiz" id="quiz">
+    <section class="q-top">
+      <img class="q-icon" id="q-icon" alt="">
+      <div class="q-meta"><p class="q-num" id="q-num"></p><p class="q-goal" id="q-goal"></p></div>
+      <div class="ring" id="ring">
+        <svg viewBox="0 0 190 190"><circle class="track" cx="95" cy="95" r="80"/><circle class="arc" id="ring-arc" cx="95" cy="95" r="80"/></svg>
+        <div class="sec" id="ring-sec"></div>
+        <div class="done"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#4CD3A5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+    </section>
+    <section class="q-card" id="q-card"><p id="q-text"></p></section>
+    <section class="q-answers" id="q-answers"></section>
+    <section class="q-fact" id="q-fact">
+      <div class="bars">
+        <h3 id="f-title"></h3><p class="single" id="f-single"></p>
+        <div class="row"><span id="f-y0"></span><div class="bar"><i id="f-b0"></i><b id="f-v0"></b></div></div>
+        <div class="row now"><span id="f-y1"></span><div class="bar"><i id="f-b1"></i><b id="f-v1"></b></div></div>
+      </div>
+      <div class="qr" id="f-qr"></div>
+    </section>
+    <div class="splash" id="splash">
+      <div class="big"><span>Q</span><span>U</span><span>I</span><span>Z</span></div>
+      <h2 id="splash-title"></h2>
+      <p id="splash-rules"></p>
+      <div class="dots"><i></i><i></i><i></i></div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="src"><b id="src"></b><span id="src-detail">UN System Data Commons</span></div>
+    <div class="upd"><span id="upd-text"></span></div>
+  </footer>
+  <canvas class="confetti"></canvas>
+</div>
+<script src="../qrcode.js"></script>
+<script src="../undata-common.js?v=2"></script>
+<script src="../quiz.js?v=1"></script>
+</body>
+</html>

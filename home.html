@@ -111,7 +111,13 @@ const SCREENS = [
   { name: 'Objetivos Mundiales (ES)', desc: 'Les 17 ODD en espagnol.', url: `${BASE}/signage/sdg-es/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/sdg-es/config.json', status: undataStatus },
   { name: 'Population mondiale (FR)', desc: 'Compteur en temps réel, naissances et décès du jour.', url: `${BASE}/signage/population-fr/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/sdg-goals.json', status: undataStatus },
   { name: 'World Population (EN)', desc: 'Compteur mondial en anglais.', url: `${BASE}/signage/population-en/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/sdg-goals.json', status: undataStatus },
-  { name: 'Población mundial (ES)', desc: 'Compteur mondial en espagnol.', url: `${BASE}/signage/population-es/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/sdg-goals.json', status: undataStatus }
+  { name: 'Población mundial (ES)', desc: 'Compteur mondial en espagnol.', url: `${BASE}/signage/population-es/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/sdg-goals.json', status: undataStatus },
+  { name: 'Quiz ODD (FR)', desc: 'Devinez le chiffre : 3 réponses, 10 secondes, puis la bonne réponse avec confettis.', url: `${BASE}/signage/quiz-fr/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/quiz.json', status: undataStatus },
+  { name: 'Global Goals quiz (EN)', desc: 'Le quiz en anglais.', url: `${BASE}/signage/quiz-en/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/quiz.json', status: undataStatus },
+  { name: 'Quiz de los Objetivos (ES)', desc: 'Le quiz en espagnol.', url: `${BASE}/signage/quiz-es/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/quiz.json', status: undataStatus },
+  { name: 'Pendant que vous lisez ceci… (FR)', desc: 'Six compteurs qui partent de zéro : naissances, CO₂, internautes, eau, électricité, forêt.', url: `${BASE}/signage/counters-fr/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/counters.js', status: undataStatus },
+  { name: 'While you read this… (EN)', desc: 'Les compteurs en anglais.', url: `${BASE}/signage/counters-en/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/counters.js', status: undataStatus },
+  { name: 'Mientras lees esto… (ES)', desc: 'Les compteurs en espagnol.', url: `${BASE}/signage/counters-es/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/counters.js', status: undataStatus }
 ];
 
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };

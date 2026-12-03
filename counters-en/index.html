@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The world, live</title>
+<link rel="stylesheet" href="../undata.css?v=2">
+<link rel="stylesheet" href="../fun.css?v=1">
+</head>
+<body>
+<div id="stage" style="--goal:#009EDB">
+  <div class="bubbles"><i></i><i></i><i></i><i></i><i></i></div>
+  <header class="head">
+    <div class="brand">
+      <img class="emblem" src="../un-emblem.png" alt="">
+      <div class="wordmark" id="wordmark"></div>
+      <span class="divider"></span>
+      <div class="service"><h1 id="title"></h1><p id="tagline"></p></div>
+    </div>
+    <div class="dateline"><p class="date" id="date"></p><p class="clock"><b><span id="hh">--</span><span class="colon">:</span><span id="mm">--</span></b><span id="city"></span></p></div>
+  </header>
+
+  <main class="live">
+    <section class="live-hero">
+      <h2 id="hero"></h2>
+      <div class="watch">
+        <svg viewBox="0 0 230 230"><circle class="track" cx="115" cy="115" r="100"/><circle class="arc" id="watch-arc" cx="115" cy="115" r="100"/></svg>
+        <div class="t"><b id="watch-t">0:00</b><span id="watch-l"></span></div>
+      </div>
+    </section>
+    <section class="grid" id="grid"></section>
+    <section class="live-bar"><span id="note"></span><div class="track"><i id="bar-fill"></i></div><span id="reset-in"></span></section>
+    <div class="again" id="again"><h2 id="again-h"></h2><p id="again-p"></p><div class="n" id="again-n"></div></div>
+  </main>
+
+  <footer class="foot">
+    <div class="src"><b id="src"></b><span id="src-detail">UN System Data Commons</span></div>
+    <div class="upd"><span id="upd-text"></span></div>
+  </footer>
+</div>
+<script src="../undata-common.js?v=2"></script>
+<script src="../counters.js?v=1"></script>
+</body>
+</html>
