@@ -130,6 +130,10 @@ function card(ind, count) {
 const from0 = pts => (pts.length >= 2 ? pts[0][1] : 0);
 
 /* ---------- Slides ---------- */
+// Official SDG icons in the screen's language (sdg-icons/, copied from un.org by the workflow sdg-icons.yml)
+const iconUrl = n => `../sdg-icons/${LANG}/goal-${String(n).padStart(2, '0')}.png`;
+function preloadIcon(n) { const i = new Image(); i.src = iconUrl(n); }
+
 function wheel() {
   const w = $('wheel');
   if (w.children.length !== 17) {
@@ -164,11 +168,8 @@ async function show(goal) {
   $('tint').style.backgroundColor = goal.color;
   wipe.classList.remove('go');
   $('kicker').textContent = `${T.goal} ${goal.n} ${T.of} 17`;
-  $('n').textContent = goal.n;
-  $('ghost').textContent = goal.n;
-  const title = tr(goal.short) || tr(goal.title);
-  $('goal-title').textContent = title;
-  $('goal-title').classList.toggle('long', title.length > 24);
+  $('icon').src = iconUrl(goal.n);
+  $('icon').alt = `${goal.n}. ${tr(goal.title)}`;
   $('goal-text').textContent = tr(goal.text);
   void hero.offsetWidth;
   hero.classList.add('show');
@@ -191,6 +192,7 @@ async function next() {
   pos = (pos + 1) % order.length;
   const secs = await show(order[pos]);
   timer = setTimeout(next, secs * 1000);
+  preloadIcon(order[(pos + 1) % order.length].n);
 }
 
 /* ---------- Start ---------- */
