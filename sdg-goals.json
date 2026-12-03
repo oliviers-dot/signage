@@ -1,0 +1,164 @@
+{
+  "_help": "The 17 SDG screens (sdg-fr/, sdg-en/, sdg-es/) and the workflow scripts/undata.mjs read this file. Each indicator is a UN System Data Commons variable for the World (dcid Earth). better: up | down | null (null = no judgement). scale multiplies the value (1e-9 turns tonnes into gigatonnes).",
+  "population": ["undata/unicef/DM_POP", "undata/unicef/DM_BRTS", "undata/who/LIFE_EXPECT.AGE--Y0"],
+  "goals": [
+    { "n": 1, "color": "#E5243B",
+      "title": { "fr": "Pas de pauvreté", "en": "No poverty", "es": "Fin de la pobreza" },
+      "text": { "fr": "Éliminer la pauvreté sous toutes ses formes et partout dans le monde.", "en": "End poverty in all its forms everywhere.", "es": "Poner fin a la pobreza en todas sus formas en todo el mundo." },
+      "indicators": [
+        { "dcid": "undata/sdg/SI_POV_DAY1", "unit": "%", "decimals": 1, "better": "down",
+          "label": { "fr": "Population vivant sous le seuil international de pauvreté", "en": "People living below the international poverty line", "es": "Población por debajo del umbral internacional de pobreza" } },
+        { "dcid": "undata/sdg/SI_COV_BENFTS", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Population couverte par au moins une prestation sociale", "en": "People covered by at least one social protection benefit", "es": "Población cubierta por al menos una prestación social" } }
+      ] },
+    { "n": 2, "color": "#DDA63A",
+      "title": { "fr": "Faim « zéro »", "en": "Zero hunger", "es": "Hambre cero" },
+      "text": { "fr": "Éliminer la faim, assurer la sécurité alimentaire, améliorer la nutrition et promouvoir l’agriculture durable.", "en": "End hunger, achieve food security and improved nutrition and promote sustainable agriculture.", "es": "Poner fin al hambre, lograr la seguridad alimentaria y la mejora de la nutrición y promover la agricultura sostenible." },
+      "indicators": [
+        { "dcid": "undata/sdg/SN_ITK_DEFC", "unit": "%", "decimals": 1, "better": "down",
+          "label": { "fr": "Prévalence de la sous-alimentation", "en": "Prevalence of undernourishment", "es": "Prevalencia de la subalimentación" } },
+        { "dcid": "undata/sdg/SH_STA_STNT.AGE--Y0T4", "unit": "%", "decimals": 1, "better": "down",
+          "label": { "fr": "Enfants de moins de 5 ans présentant un retard de croissance", "en": "Children under 5 who are stunted", "es": "Niños menores de 5 años con retraso del crecimiento" } }
+      ] },
+    { "n": 3, "color": "#4C9F38",
+      "title": { "fr": "Bonne santé et bien-être", "en": "Good health and well-being", "es": "Salud y bienestar" },
+      "text": { "fr": "Permettre à tous de vivre en bonne santé et promouvoir le bien-être de tous à tout âge.", "en": "Ensure healthy lives and promote well-being for all at all ages.", "es": "Garantizar una vida sana y promover el bienestar para todos en todas las edades." },
+      "indicators": [
+        { "dcid": "undata/sdg/SH_STA_MORT.SEX--F", "unit": "", "decimals": 0, "better": "down",
+          "label": { "fr": "Décès maternels pour 100 000 naissances vivantes", "en": "Maternal deaths per 100,000 live births", "es": "Muertes maternas por cada 100.000 nacidos vivos" } },
+        { "dcid": "undata/who/MORT_NEONATAL_RATE.AGE--D0T27__EST_BASIS--MODEL", "unit": "", "decimals": 1, "better": "down",
+          "label": { "fr": "Décès de nouveau-nés pour 1 000 naissances vivantes", "en": "Newborn deaths per 1,000 live births", "es": "Muertes neonatales por cada 1.000 nacidos vivos" } },
+        { "dcid": "undata/who/LIFE_EXPECT.AGE--Y0", "unit": { "fr": " ans", "en": " years", "es": " años" }, "decimals": 1, "better": "up",
+          "label": { "fr": "Espérance de vie à la naissance", "en": "Life expectancy at birth", "es": "Esperanza de vida al nacer" } }
+      ] },
+    { "n": 4, "color": "#C5192D",
+      "title": { "fr": "Éducation de qualité", "en": "Quality education", "es": "Educación de calidad" },
+      "text": { "fr": "Assurer l’accès de tous à une éducation de qualité, sur un pied d’égalité, et promouvoir les possibilités d’apprentissage tout au long de la vie.", "en": "Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all.", "es": "Garantizar una educación inclusiva, equitativa y de calidad y promover oportunidades de aprendizaje durante toda la vida para todos." },
+      "indicators": [
+        { "dcid": "undata/sdg/SE_PRE_PARTN", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Enfants scolarisés un an avant l’entrée en primaire", "en": "Children in organized learning one year before primary school", "es": "Niños en aprendizaje organizado un año antes de la primaria" } },
+        { "dcid": "undata/sdg/SE_TOT_PRFL.EDUCATION_LEVEL--ISCED11_1__SKILL--READ", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Élèves du primaire atteignant le niveau minimum en lecture", "en": "Primary pupils reaching minimum proficiency in reading", "es": "Alumnos de primaria con competencia mínima en lectura" } }
+      ] },
+    { "n": 5, "color": "#FF3A21",
+      "title": { "fr": "Égalité entre les sexes", "en": "Gender equality", "es": "Igualdad de género" },
+      "text": { "fr": "Parvenir à l’égalité des sexes et autonomiser toutes les femmes et les filles.", "en": "Achieve gender equality and empower all women and girls.", "es": "Lograr la igualdad entre los géneros y empoderar a todas las mujeres y las niñas." },
+      "indicators": [
+        { "dcid": "undata/sdg/SG_GEN_PARL.SEX--F", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Sièges occupés par des femmes dans les parlements nationaux", "en": "Seats held by women in national parliaments", "es": "Escaños ocupados por mujeres en los parlamentos nacionales" } },
+        { "dcid": "undata/sdg/SP_DYN_MRBF18.AGE--Y20T24__SEX--F", "unit": "%", "decimals": 1, "better": "down",
+          "label": { "fr": "Femmes de 20 à 24 ans mariées avant 18 ans", "en": "Women aged 20–24 married before 18", "es": "Mujeres de 20 a 24 años casadas antes de los 18" } }
+      ] },
+    { "n": 6, "color": "#26BDE2",
+      "title": { "fr": "Eau propre et assainissement", "en": "Clean water and sanitation", "es": "Agua limpia y saneamiento" },
+      "text": { "fr": "Garantir l’accès de tous à des services d’alimentation en eau et d’assainissement gérés de façon durable.", "en": "Ensure availability and sustainable management of water and sanitation for all.", "es": "Garantizar la disponibilidad de agua y su gestión sostenible y el saneamiento para todos." },
+      "indicators": [
+        { "dcid": "undata/sdg/SH_H2O_SAFE", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Population disposant d’une eau potable gérée en toute sécurité", "en": "People using safely managed drinking water", "es": "Población con agua potable gestionada de forma segura" } },
+        { "dcid": "undata/sdg/SH_SAN_SAFE", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Population disposant d’un assainissement géré en toute sécurité", "en": "People using safely managed sanitation", "es": "Población con saneamiento gestionado de forma segura" } }
+      ] },
+    { "n": 7, "color": "#FCC30B",
+      "title": { "fr": "Énergie propre et d’un coût abordable", "en": "Affordable and clean energy", "es": "Energía asequible y no contaminante" },
+      "text": { "fr": "Garantir l’accès de tous à des services énergétiques fiables, durables et modernes, à un coût abordable.", "en": "Ensure access to affordable, reliable, sustainable and modern energy for all.", "es": "Garantizar el acceso a una energía asequible, segura, sostenible y moderna para todos." },
+      "indicators": [
+        { "dcid": "undata/sdg/EG_ACS_ELEC", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Population ayant accès à l’électricité", "en": "People with access to electricity", "es": "Población con acceso a la electricidad" } },
+        { "dcid": "undata/sdg/EG_FEC_RNEW", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Part des renouvelables dans la consommation finale d’énergie", "en": "Renewables in final energy consumption", "es": "Renovables en el consumo final de energía" } }
+      ] },
+    { "n": 8, "color": "#A21942",
+      "title": { "fr": "Travail décent et croissance économique", "en": "Decent work and economic growth", "es": "Trabajo decente y crecimiento económico" },
+      "text": { "fr": "Promouvoir une croissance économique soutenue, partagée et durable, le plein emploi productif et un travail décent pour tous.", "en": "Promote sustained, inclusive and sustainable economic growth, full and productive employment and decent work for all.", "es": "Promover el crecimiento económico sostenido, inclusivo y sostenible, el empleo pleno y productivo y el trabajo decente para todos." },
+      "indicators": [
+        { "dcid": "undata/sdg/FB_BNK_ACCSS.AGE--Y_GE15", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Adultes ayant un compte bancaire ou mobile", "en": "Adults with a bank or mobile-money account", "es": "Adultos con cuenta bancaria o de dinero móvil" } },
+        { "dcid": "undata/unicef/PT_CHLD_LBR_ECON.AGE--Y5T17", "unit": "%", "decimals": 1, "better": "down",
+          "label": { "fr": "Enfants de 5 à 17 ans astreints au travail", "en": "Children aged 5–17 in child labour", "es": "Niños de 5 a 17 años en trabajo infantil" } },
+        { "dcid": "undata/sdg/SL_EMP_PCAP.AGE--Y_GE15", "unit": "%", "decimals": 1, "better": null, "sign": true,
+          "label": { "fr": "Croissance annuelle du PIB réel par personne employée", "en": "Annual growth of real GDP per employed person", "es": "Crecimiento anual del PIB real por persona empleada" } }
+      ] },
+    { "n": 9, "color": "#FD6925",
+      "title": { "fr": "Industrie, innovation et infrastructure", "en": "Industry, innovation and infrastructure", "es": "Industria, innovación e infraestructura" },
+      "text": { "fr": "Bâtir une infrastructure résiliente, promouvoir une industrialisation durable qui profite à tous et encourager l’innovation.", "en": "Build resilient infrastructure, promote inclusive and sustainable industrialization and foster innovation.", "es": "Construir infraestructuras resilientes, promover la industrialización inclusiva y sostenible y fomentar la innovación." },
+      "indicators": [
+        { "dcid": "undata/sdg/IT_MOB_4GNTWK", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Population couverte par un réseau mobile 4G", "en": "People covered by a 4G mobile network", "es": "Población con cobertura de red móvil 4G" } },
+        { "dcid": "undata/sdg/EN_ATM_CO2GDP", "unit": " kg", "decimals": 2, "better": "down",
+          "label": { "fr": "CO₂ émis par dollar de PIB (PPA)", "en": "CO₂ emitted per dollar of GDP (PPP)", "es": "CO₂ emitido por dólar de PIB (PPA)" } }
+      ] },
+    { "n": 10, "color": "#DD1367",
+      "title": { "fr": "Inégalités réduites", "en": "Reduced inequalities", "es": "Reducción de las desigualdades" },
+      "text": { "fr": "Réduire les inégalités dans les pays et d’un pays à l’autre.", "en": "Reduce inequality within and among countries.", "es": "Reducir la desigualdad en los países y entre ellos." },
+      "indicators": [
+        { "dcid": "undata/sdg/SI_RMT_COST", "unit": "%", "decimals": 2, "better": "down",
+          "label": { "fr": "Coût d’un envoi de 200 $ par un travailleur migrant", "en": "Cost of sending $200 home for a migrant worker", "es": "Costo de enviar 200 dólares para un trabajador migrante" } },
+        { "dcid": "undata/sdg/SM_POP_REFG_OR", "unit": "", "decimals": 0, "better": "down",
+          "label": { "fr": "Réfugiés pour 100 000 habitants", "en": "Refugees per 100,000 people", "es": "Refugiados por cada 100.000 habitantes" } }
+      ] },
+    { "n": 11, "color": "#FD9D24",
+      "title": { "fr": "Villes et communautés durables", "en": "Sustainable cities and communities", "es": "Ciudades y comunidades sostenibles" },
+      "text": { "fr": "Faire en sorte que les villes et les établissements humains soient ouverts à tous, sûrs, résilients et durables.", "en": "Make cities and human settlements inclusive, safe, resilient and sustainable.", "es": "Lograr que las ciudades y los asentamientos humanos sean inclusivos, seguros, resilientes y sostenibles." },
+      "indicators": [
+        { "dcid": "undata/sdg/EN_LND_SLUM.URBANIZATION--DOU_U", "unit": "%", "decimals": 1, "better": "down",
+          "label": { "fr": "Citadins vivant dans des bidonvilles", "en": "Urban residents living in slums", "es": "Población urbana que vive en barrios marginales" } },
+        { "dcid": "undata/sdg/EN_ATM_PM25", "unit": " µg/m³", "decimals": 1, "better": "down",
+          "label": { "fr": "Particules fines (PM2,5) dans l’air, moyenne annuelle", "en": "Fine particulate matter (PM2.5), annual mean", "es": "Partículas finas (PM2,5), media anual" } }
+      ] },
+    { "n": 12, "color": "#BF8B2E",
+      "title": { "fr": "Consommation et production responsables", "en": "Responsible consumption and production", "es": "Producción y consumo responsables" },
+      "text": { "fr": "Établir des modes de consommation et de production durables.", "en": "Ensure sustainable consumption and production patterns.", "es": "Garantizar modalidades de consumo y producción sostenibles." },
+      "indicators": [
+        { "dcid": "undata/sdg/EN_MAT_FTPRPC", "unit": " t", "decimals": 1, "better": "down",
+          "label": { "fr": "Empreinte matérielle par habitant et par an", "en": "Material footprint per person per year", "es": "Huella material por persona y año" } },
+        { "dcid": "undata/sdg/ER_FFS_CMPT_GDP", "unit": "%", "decimals": 2, "better": "down",
+          "label": { "fr": "Subventions aux combustibles fossiles, en part du PIB", "en": "Fossil-fuel subsidies, share of GDP", "es": "Subsidios a los combustibles fósiles, porcentaje del PIB" } }
+      ] },
+    { "n": 13, "color": "#3F7E44",
+      "title": { "fr": "Mesures relatives à la lutte contre les changements climatiques", "en": "Climate action", "es": "Acción por el clima" },
+      "short": { "fr": "Lutte contre les changements climatiques" },
+      "text": { "fr": "Prendre d’urgence des mesures pour lutter contre les changements climatiques et leurs répercussions.", "en": "Take urgent action to combat climate change and its impacts.", "es": "Adoptar medidas urgentes para combatir el cambio climático y sus efectos." },
+      "indicators": [
+        { "dcid": "undata/sdg/EN_ATM_CO2", "unit": " Gt", "decimals": 1, "scale": 1e-9, "better": "down",
+          "label": { "fr": "Émissions mondiales de CO₂ dues à la combustion", "en": "Global CO₂ emissions from fuel combustion", "es": "Emisiones mundiales de CO₂ por combustión" } },
+        { "dcid": "undata/sdg/SG_DSR_SFDRR", "unit": "", "decimals": 0, "better": "up",
+          "label": { "fr": "Pays dotés d’une stratégie de réduction des risques de catastrophe", "en": "Countries with a disaster risk reduction strategy", "es": "Países con una estrategia de reducción del riesgo de desastres" } }
+      ] },
+    { "n": 14, "color": "#0A97D9",
+      "title": { "fr": "Vie aquatique", "en": "Life below water", "es": "Vida submarina" },
+      "text": { "fr": "Conserver et exploiter de manière durable les océans, les mers et les ressources marines aux fins du développement durable.", "en": "Conserve and sustainably use the oceans, seas and marine resources for sustainable development.", "es": "Conservar y utilizar sosteniblemente los océanos, los mares y los recursos marinos para el desarrollo sostenible." },
+      "indicators": [
+        { "dcid": "undata/sdg/ER_H2O_FWTL", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Stocks de poissons exploités à un niveau durable", "en": "Fish stocks within biologically sustainable levels", "es": "Poblaciones de peces en niveles biológicamente sostenibles" } },
+        { "dcid": "undata/sdg/ER_MRN_MPA", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Zones marines clés pour la biodiversité qui sont protégées", "en": "Key marine biodiversity areas under protection", "es": "Zonas marinas clave para la biodiversidad protegidas" } }
+      ] },
+    { "n": 15, "color": "#56C02B",
+      "title": { "fr": "Vie terrestre", "en": "Life on land", "es": "Vida de ecosistemas terrestres" },
+      "text": { "fr": "Préserver et restaurer les écosystèmes terrestres, gérer durablement les forêts, lutter contre la désertification et mettre fin à l’appauvrissement de la biodiversité.", "en": "Protect, restore and promote sustainable use of terrestrial ecosystems, sustainably manage forests, combat desertification and halt biodiversity loss.", "es": "Proteger, restablecer y promover el uso sostenible de los ecosistemas terrestres, gestionar los bosques, luchar contra la desertificación y detener la pérdida de biodiversidad." },
+      "indicators": [
+        { "dcid": "undata/sdg/AG_LND_FRST", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Part des terres couvertes de forêts", "en": "Share of land covered by forest", "es": "Porcentaje de la tierra cubierto por bosques" } },
+        { "dcid": "undata/sdg/ER_RSK_LST", "unit": "", "decimals": 3, "better": "up",
+          "label": { "fr": "Indice Liste rouge (1 = aucune espèce menacée)", "en": "Red List Index (1 = no species threatened)", "es": "Índice de la Lista Roja (1 = ninguna especie amenazada)" } }
+      ] },
+    { "n": 16, "color": "#00689D",
+      "title": { "fr": "Paix, justice et institutions efficaces", "en": "Peace, justice and strong institutions", "es": "Paz, justicia e instituciones sólidas" },
+      "text": { "fr": "Promouvoir l’avènement de sociétés pacifiques et ouvertes à tous, assurer l’accès de tous à la justice et mettre en place des institutions efficaces, responsables et ouvertes à tous.", "en": "Promote peaceful and inclusive societies, provide access to justice for all and build effective, accountable and inclusive institutions at all levels.", "es": "Promover sociedades pacíficas e inclusivas, facilitar el acceso a la justicia para todos y construir instituciones eficaces, responsables e inclusivas." },
+      "indicators": [
+        { "dcid": "undata/sdg/VC_IHR_PSRC", "unit": "", "decimals": 1, "better": "down",
+          "label": { "fr": "Victimes d’homicide pour 100 000 habitants", "en": "Homicide victims per 100,000 people", "es": "Víctimas de homicidio por cada 100.000 habitantes" } },
+        { "dcid": "undata/sdg/SG_REG_BRTH.AGE--Y0T4", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Enfants de moins de 5 ans dont la naissance est enregistrée", "en": "Children under 5 whose birth is registered", "es": "Niños menores de 5 años con nacimiento registrado" } }
+      ] },
+    { "n": 17, "color": "#19486A",
+      "title": { "fr": "Partenariats pour la réalisation des objectifs", "en": "Partnerships for the goals", "es": "Alianzas para lograr los objetivos" },
+      "text": { "fr": "Renforcer les moyens de mettre en œuvre le Partenariat mondial pour le développement durable et le revitaliser.", "en": "Strengthen the means of implementation and revitalize the Global Partnership for Sustainable Development.", "es": "Fortalecer los medios de implementación y revitalizar la Alianza Mundial para el Desarrollo Sostenible." },
+      "indicators": [
+        { "dcid": "undata/sdg/IT_USE_ii99", "unit": "%", "decimals": 1, "better": "up",
+          "label": { "fr": "Personnes utilisant Internet", "en": "People using the Internet", "es": "Personas que usan Internet" } },
+        { "dcid": "undata/sdg/IT_NET_BBND", "unit": "", "decimals": 1, "better": "up",
+          "label": { "fr": "Abonnements au haut débit fixe pour 100 habitants", "en": "Fixed broadband subscriptions per 100 people", "es": "Suscripciones de banda ancha fija por cada 100 habitantes" } }
+      ] }
+  ]
+}
