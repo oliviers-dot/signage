@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-02T21:46:56.351Z",
+ "fetched_at": "2026-12-03T21:06:05.737Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542242",
+   "title": "El Niño, Cisjordania, Ucrania, baterías… Las noticias del jueves",
+   "summary": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027. Cisjordania: Un abuelo muere tiroteado en su casa por un soldado israelí. Al menos 33 muertos y 217 heridos en tres días de ataques rusos con drones en Ucrania. El 43% de las baterías desechadas no llega a plantas de tratamiento adecuadas",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542242",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-07-2025-UNDP-Peru-agrobiodiversity-06.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542243",
+   "title": "Un nuevo plan coloca a las personas con discapacidad en el corazón de la respuesta humanitaria",
+   "summary": "Pese a los recortes de la ayuda humanitaria de Estados Unidos y otros países, la ONU asegura que no dará la espalda a las personas que ya enfrentan enormes barreras para obtener la ayuda y la protección que necesitan.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542243",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/06-11-2026-EducAid-Gaza-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542241",
+   "title": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027",
+   "summary": "El mundo acaba de registrar diez días consecutivos con temperaturas medias superiores en más de 2°C a los niveles preindustriales. La excepcionalidad de el Niño “va a hacer daño”, aseguran los científicos. América Latina y el Caribe ya sufre sequías, inundaciones y escasez de agua que amenazan las cosechas, podrían encarecer los alimentos y comprometer el suministro de energía.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542241",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542240",
+   "title": "Yemen: la escalada de los combates aboca al país a una catástrofe humanitaria",
+   "summary": "La reanudación de los enfrentamientos entre los hutíes y las fuerzas gubernamentales ha puesto fin a cuatro años de relativa calma en Yemen. Desde agosto, más de 380.000 personas se han visto obligadas a abandonar sus hogares, mientras más de 18 millones padecen inseguridad alimentaria aguda. El enviado especial de la ONU advierte del riesgo de que se prolongue el conflicto y se alejen las posibilidades de una solución política.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542240",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-UNOCHA-Yemen-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-02T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542237",
    "title": "Tragedia en el Atlántico, hambruna en África, Cisjordania, conservación marina… Las noticias del miércoles",
@@ -13,12 +45,44 @@
    "published": "2026-12-02T12:00:00.000Z"
   },
   {
+   "id": "https://news.un.org/es/story/2026/12/1542238",
+   "title": "Riesgo de una nueva hambruna en el Cuerno de África",
+   "summary": "Millones de personas en Sudán, Sudán del Sur y Somalia están al borde de una catástrofe alimentaria. Los conflictos armados, los fenómenos climáticos extremos y el encarecimiento de los alimentos agravan una crisis que amenaza con convertirse en hambruna, mientras disminuye la financiación para atenderla.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542238",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
+   "published": "2026-12-02T12:00:00.000Z"
+  },
+  {
    "id": "https://news.un.org/es/story/2026/12/1542236",
    "title": "El lago Baikal, reflejo del convulso estado del clima",
    "summary": "Una exposición en la ONU con exposición conmemora los 30 años desde la inscripción del Baikal, un lago con 25 millones de años, en la Lista del Patrimonio Mundial y su importancia a la hora de investigar las condiciones climáticas del planeta.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542236",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg",
    "published": "2026-12-02T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542235",
+   "title": "Una nueva tragedia marítima en África Occidental deja más de 100 muertos",
+   "summary": "Una patera que partió de Mauritania rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542235",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
+   "published": "2026-12-02T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542233",
+   "title": "El número de desplazados en Haití alcanza un triste récord de un millón y medio de desplazados en Haití",
+   "summary": "A pesar de ello, muchos haitianos todavía ven su futuro en sus propias comunidades. Por eso debemos invertir no solo en asistencia humanitaria, sino en estabilización, recuperación comunitaria y soluciones a más largo plazo.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542233",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-12-2024_IOM_Haiti-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-01T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542232",
+   "title": "El Líbano: El Alto Comisionado pide a Israel rendir cuentas por crímenes de guerra y posibles crímenes de lesa humanidad",
+   "summary": "Un nuevo informe de Derechos Humanos de la ONU señala que existen motivos razonables para creer que Israel cometió crímenes de guerra y que algunas de sus acciones podrían constituir crímenes de lesa humanidad en el Líbano. La investigación también documenta crímenes de guerra cometidos por Hezbolá contra civiles en el norte de Israel. El Alto Comisionado reclama justicia y reparaciones para las víctimas y el regreso seguro de los desplazados.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542232",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/18-08-2026-Gaza-Tyre-UNHCR-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-01T12:00:00.000Z"
   },
   {
    "id": "https://news.un.org/es/story/2026/12/1542230",
@@ -37,11 +101,27 @@
    "published": "2026-12-01T12:00:00.000Z"
   },
   {
+   "id": "https://news.un.org/es/story/2026/11/1542227",
+   "title": "Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario",
+   "summary": "El año ha pasado, pero la paz de Gaza sigue en construcción. Israel autorizó la entrada de los primeros efectivos internacionales de la Fuerza de Estabilización con una sola misión, desarmar a Hamás, y firmó el pacto que abre su despliegue. Pero en el Consejo de Seguridad, la ONU avisa de que los bombardeos y bloqueos de Israel a la ayuda humanitaria son casi diario, persiste el hambre y ningún hospital está en pleno funcionamiento.",
+   "link": "https://news.un.org/feed/view/es/story/2026/11/1542227",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_3.jpg/image560x340cropped.jpg",
+   "published": "2026-11-30T12:00:00.000Z"
+  },
+  {
    "id": "https://news.un.org/es/story/2026/11/1542226",
    "title": "Ecuador, Gaza, ébola, trata de personas… Las noticias del lunes",
    "summary": "El Niño y la inseguridad agravan el hambre en Ecuador: 2,9 millones de personas afectadas. Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario. El ébola supera los 6000 muertos en RD Congo y casi la mitad de los infectados fallece. Los criminales sacan partido a la IA para alimentar la trata de personas.",
    "link": "https://news.un.org/feed/view/es/story/2026/11/1542226",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/20-03-2025_UNFPA_Ecuador1.jpg/image560x340cropped.jpg",
+   "published": "2026-11-30T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/11/1542225",
+   "title": "Ébola en la República Democrática del Congo: se supera la barrera de los 6000 muertos",
+   "summary": "Nunca había sido tan letal. Medio año después de declararse la epidemia, el ébola en el país africano deja más 12.254 casos, casi el doble que el peor brote anterior y con una tasa de mortalidad de casi el 50 %. Sin vacuna homologada ni tratamiento contra la cepa causante, los ataques armados en el este del país dificultan la respuesta sanitaria. Esta semana arrancan, por fin, los ensayos de dos vacunas experimentales.",
+   "link": "https://news.un.org/feed/view/es/story/2026/11/1542225",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/26-08-2026-UNOCHA-DR-Congo-ebola-02.jpg/image560x340cropped.jpg",
    "published": "2026-11-30T12:00:00.000Z"
   },
   {
@@ -51,6 +131,14 @@
    "link": "https://news.un.org/feed/view/es/story/2026/11/1542224",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-03-2026_UNODC.jpg/image560x340cropped.jpg",
    "published": "2026-11-30T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/11/1542221",
+   "title": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
+   "summary": "El Tribunal del Derecho del Mar rechaza la solicitud de paralizar el proyecto petrolero Sea Lion, al norte de las Malvinas, al considerar que el caso no puede separarse de la disputa sobre la soberanía del archipiélago. Las empresas implicadas aseguran que mantienen sus planes para comenzar a extraer petróleo a principios de 2028.",
+   "link": "https://news.un.org/feed/view/es/story/2026/11/1542221",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/30-06-23%20C24%20FALKLANDS.jpg/image560x340cropped.jpg",
+   "published": "2026-11-28T12:00:00.000Z"
   },
   {
    "id": "https://news.un.org/es/story/2026/11/1542220",
@@ -75,94 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/11/1542218",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/27-11-2026-UNHCR-Sudan-GBV.jpg/image560x340cropped.jpg",
    "published": "2026-11-27T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542217",
-   "title": "El comercio marítimo mundial se estanca y amenaza con encarecer el costo de la vida",
-   "summary": "Los conflictos armados, las restricciones provocadas por la sequía y la incertidumbre comercial están frenando el transporte marítimo mundial. Un nuevo informe de las Naciones Unidas advierte de que el encarecimiento del combustible y del transporte podría reducir el poder adquisitivo de millones de personas, con un impacto casi dos veces mayor en los países menos adelantados que en el resto del mundo.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542217",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/13-12-2022_Unsplash_Singapore.jpg/image560x340cropped.jpg",
-   "published": "2026-11-26T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542215",
-   "title": "Mpox en las Américas, comercio marítimo, Haití, conflicto y ébola…Las noticias del jueves",
-   "summary": "La Organización Panamericana de la Salud alerta de un aumento de los casos de mpox en las Américas; el comercio marítimo mundial se estanca en 2026 y el aumento de los costes del transporte amenaza con encarecer los alimentos y la energía; solo uno de cada cuatro centros sanitarios funciona plenamente en Haití; y los cascos azules refuerzan la protección de civiles y trabajadores sanitarios en una provincia afectada por el ébola en la RD Congo.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542215",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/12-09-2024-WHO-DRC-Mpox-03.jpg/image560x340cropped.jpg",
-   "published": "2026-11-26T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542211",
-   "title": "Palestina, violencia de género, estrecho de Ormuz, Nepal… Las noticias del miércoles",
-   "summary": "El Alto Comisionado para los Derechos Humanos alerta del creciente riesgo de crímenes atroces contra el pueblo palestino; los recortes de ayuda dejan a las mujeres migrantes sin protección frente a la violencia; un nadador cruza el estrecho de Ormuz para denunciar el impacto ambiental de la guerra; y la llegada del invierno amenaza a miles de niños afectados por las inundaciones en Nepal.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542211",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_UNNews_ChildDay_Gaza_04.jpg/image560x340cropped.jpg",
-   "published": "2026-11-25T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542208",
-   "title": "Violencia sexual: el hijo mayor de Gisèle Pelicot quiere acabar con el silencio de los hombres",
-   "summary": "Si su madre luchó por romper el silencio vergonzoso de las mujeres, él quiere romper el silencio encubridor de los hombres: «Hay muchos hombres que saben, que callan y que nunca han dicho nada», asegura David Pelicot.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542208",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/24-11-2026-UN-David-Pelicot.jpg/image560x340cropped.jpg",
-   "published": "2026-11-25T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542207",
-   "title": "47.000 feminicidios en 2025: América Latina entre las regiones más golpeadas",
-   "summary": "Cada hora mueren cinco mujeres a manos de parejas o familiares en el mundo. En América Latina 24 al día son víctimas de la violencia. Un dato preocupante muestra la violencia de género de forma reveladora en la región: entre 2010 y 2025, los homicidios en general bajaron, casi el doble de rápido que los feminicidios.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542207",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/24-11-2026-UN-Women-GBV-03.jpg/image560x340cropped.jpg",
-   "published": "2026-11-24T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542206",
-   "title": "Proceso de paz en Colombia, violencia contra las mujeres, IA y guerras, gripe aviar… Las noticias del martes",
-   "summary": "Guterres pide redoblar los esfuerzos por la paz en Colombia. El brote de ébola agrava la violencia contra las mujeres en la República Democrática del Congo. Cinco mujeres y niñas son asesinadas cada hora por sus parejas o familiares. El Secretario General alerta de los riesgos de la inteligencia artificial en los conflictos armados. Estados Unidos registra la primera muerte por gripe aviar vinculada al ganado lechero.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542206",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/11-07-2024_UNVMC_peace.jpg/image560x340cropped.jpg",
-   "published": "2026-11-24T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542202",
-   "title": "Guterres advierte que la IA traerá un cambio histórico de poder",
-   "summary": "La IA no debería ampliar las desigualdades globales, sino estar moldeada por la humanidad, con la humanidad y para toda la humanidad. Las empresas deben pagar por los daños de sus sistemas y crear un «botón de apagado» para emergencias.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542202",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/22-06-2026-Adobe-artificial-intelligence-02.jpg/image560x340cropped.jpg",
-   "published": "2026-11-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542201",
-   "title": "Ataques contra civiles en Ucrania, IA, violencia machista… las noticias del lunes",
-   "summary": "La guerra en Ucrania se intensifica: un ataque con drones contra un bloque de viviendas deja once muertos y los apagones se extienden por todo el país. En Barbados, el Secretario General pide un marco multilateral para gestionar los riesgos de la inteligencia artificial. Y ONU Mujeres alerta: solo el 7 % de las mujeres víctimas de violencia lo denuncia a la policía.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542201",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/23-11-2026-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
-   "published": "2026-11-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542199",
-   "title": "La COP31 termina sin pacto climático por la división sobre los combustibles fósiles",
-   "summary": "El titular de la ONU califica el fracaso como un revés “profundamente decepcionante” y advierte que \"no hay ambigüedad en la ciencia\". \"No podemos apagar el fuego mientras le echamos combustible\", dijo, acusando a los poderosos intereses de los combustibles fósiles de obstruir la acción climática mientras siguen lucrándose.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542199",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/22-11-2026_COP31-Close1.jpg/image560x340cropped.jpg",
-   "published": "2026-11-22T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542198",
-   "title": "Discordia en la COP31, Ucrania, Afganistán y hambre global: las noticias del viernes",
-   "summary": "Discordia en el último día de la cumbre del clima contra el borrador del acuerdo. Ucrania registra el máximo de niños muertos en casi cuatro años. En Afganistán, la mitad de las organizaciones de mujeres anuncia que tendrá que cerrar sus servicios por falta de dinero. El Programa Mundial de Alimentos advierte de una posible tercera crisis alimentaria mundial en seis años.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542198",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_COP31.jpg/image560x340cropped.jpg",
-   "published": "2026-11-20T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542196",
-   "title": "COP31: Sin mención a los combustibles fósiles, no habrá acuerdo, aseguran varios países",
-   "summary": "Los países definieron seis prioridades que deseaban ver reflejadas en el acuerdo: la necesidad de una transición, decidir con la ciencia en la mano, obligar a pagar a quienes contaminan, electrificar los países con base en las energías limpias, reducir las emisiones de metano y fortalecer la cooperación internacional. Mientras la sociedad civil habla de “vergüenza”.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542196",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/55662349225_208649f008_k.jpg/image560x340cropped.jpg",
-   "published": "2026-11-20T12:00:00.000Z"
   }
  ]
 }

@@ -1,12 +1,60 @@
 {
- "fetched_at": "2026-12-02T21:19:59.013Z",
+ "fetched_at": "2026-12-03T21:06:05.724Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
   {
+   "id": "https://news.un.org/en/story/2026/12/1168924",
+   "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+   "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded in conflict-affected waters and shaken the trade that carries the world’s food and energy. At a high-level open debate under the presidential gavel of Liberia on Thursday, the Security Council is examining how to better protect civilian seafarers endangered by maritime conflict.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/16-04-2026-Unsplash-Malaysia-tanker.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168923",
+   "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+   "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/03-12-2026-sudan-OCHA-4.jpeg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168922",
+   "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+   "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168921",
+   "title": "New plan centres persons with disabilities at heart of aid response",
+   "summary": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168912",
+   "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+   "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168912",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/11-11-2026_UNESCO_Mexico-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-02T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168920",
+   "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+   "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026_FAO_Diet_Healthy.jpg/image560x340cropped.jpg",
+   "published": "2026-12-02T12:00:00.000Z"
+  },
+  {
    "id": "https://news.un.org/en/story/2026/12/1168919",
-   "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+   "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
    "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
@@ -115,54 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/11/1168900",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-03-2026_UNODC.jpg/image560x340cropped.jpg",
    "published": "2026-11-30T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168899",
-   "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-   "summary": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in tents.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/16-09-2026_UNNews_Gaza_Collapsed_Building_Children.jpg/image560x340cropped.jpg",
-   "published": "2026-11-30T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168898",
-   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-   "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168898",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/22-12-2021_WFP_Yemen-01.jpg/image560x340cropped.jpg",
-   "published": "2026-11-30T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168897",
-   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-   "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
-   "published": "2026-11-30T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168890",
-   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-   "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168890",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
-   "published": "2026-11-29T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168896",
-   "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-   "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNNews-Gaza-sewage.jpg/image560x340cropped.jpg",
-   "published": "2026-11-29T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168892",
-   "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-   "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168892",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image560x340cropped.jpg",
-   "published": "2026-11-29T12:00:00.000Z"
   }
  ]
 }
