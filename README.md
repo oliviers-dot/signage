@@ -32,3 +32,14 @@ En haut du script dans `index.html` : fréquence de rafraîchissement, durée d'
 - Si le flux ne répond pas, le fichier précédent est gardé ; le pied de page passe en orange quand les données ont plus de 3 heures.
 - Réglages dans `news-*/config.json` : `slide_seconds` (durée par article), `max_items`, `max_age_days`, `show_up_next`, `up_next_count`, `show_logo`, `title`.
 - Le style et le script sont partagés : `news.css` et `news.js` à la racine.
+
+## Écrans UN Data Commons : les 17 ODD et la population mondiale
+
+- `sdg-fr/`, `sdg-en/`, `sdg-es/` : les 17 objectifs de développement durable en rotation, un par écran, dans sa couleur officielle, avec 2 ou 3 indicateurs mondiaux, leur courbe depuis 2000 et la tendance (vert = progrès, rouge = recul).
+- `population-fr/`, `population-en/`, `population-es/` : compteur de la population mondiale en temps réel, naissances et décès en direct, totaux du jour (heure de New York) et courbe depuis 2000.
+- Adresses AbleSign : `https://oliviers-dot.github.io/signage/sdg-fr/` (ou `-en`, `-es`) et `https://oliviers-dot.github.io/signage/population-fr/` (ou `-en`, `-es`).
+- Les données viennent du serveur MCP UN System Data Commons (`https://unsd-datacommons.gcp.un-icc.cloud/mcp`, sans clé). Le workflow « UN Data Commons screens » (`scripts/undata.mjs`) les lit chaque matin et réécrit `undata.json` seulement si une valeur a changé. Si le serveur ne répond pas, le fichier précédent est gardé.
+- Indicateurs, couleurs et textes des objectifs : `sdg-goals.json` (chaque indicateur = une variable Data Commons pour le Monde, `Earth`). Après une modification, le workflow relit les données tout seul.
+- Réglages dans `sdg-*/config.json` : `slide_seconds` (durée par objectif, +3 s quand il y a 3 indicateurs) et `goals` (liste d'objectifs à montrer, vide = les 17). Pour tester un seul objectif : `.../sdg-fr/?goal=7`.
+- Le compteur part de la population au 1er juillet de la dernière année publiée et avance au rythme de la croissance annuelle (naissances moins décès) : c'est une estimation, comme les compteurs de l'ONU.
+- Style et scripts partagés : `undata.css`, `undata-common.js`, `sdg.js`, `population.js` (chargés avec `?v=1` : augmenter le numéro à chaque modification).

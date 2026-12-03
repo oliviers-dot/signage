@@ -105,7 +105,13 @@ const SCREENS = [
   { name: 'Réunions', desc: 'Official meetings du jour, d\'après le Journal des Nations Unies.', url: `${BASE}/signage/meetings/`, editor: `${BASE}/signage/meetings/editor.html`, status: meetingsStatus },
   { name: 'UN News (EN)', desc: 'Dernières actualités de UN News en anglais, avec QR code vers l\'article.', url: `${BASE}/signage/news-en/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-en/config.json', status: () => newsStatus('news-en') },
   { name: 'ONU Info (FR)', desc: 'Dernières actualités d\'ONU Info en français, avec QR code vers l\'article.', url: `${BASE}/signage/news-fr/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-fr/config.json', status: () => newsStatus('news-fr') },
-  { name: 'Noticias ONU (ES)', desc: 'Dernières actualités de Noticias ONU en espagnol, avec QR code vers l\'article.', url: `${BASE}/signage/news-es/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-es/config.json', status: () => newsStatus('news-es') }
+  { name: 'Noticias ONU (ES)', desc: 'Dernières actualités de Noticias ONU en espagnol, avec QR code vers l\'article.', url: `${BASE}/signage/news-es/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/news-es/config.json', status: () => newsStatus('news-es') },
+  { name: 'Objectifs mondiaux (FR)', desc: 'Les 17 ODD en rotation, avec 2 ou 3 indicateurs mondiaux et leur tendance.', url: `${BASE}/signage/sdg-fr/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/sdg-fr/config.json', status: undataStatus },
+  { name: 'Global Goals (EN)', desc: 'Les 17 ODD en anglais.', url: `${BASE}/signage/sdg-en/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/sdg-en/config.json', status: undataStatus },
+  { name: 'Objetivos Mundiales (ES)', desc: 'Les 17 ODD en espagnol.', url: `${BASE}/signage/sdg-es/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/sdg-es/config.json', status: undataStatus },
+  { name: 'Population mondiale (FR)', desc: 'Compteur en temps réel, naissances et décès du jour.', url: `${BASE}/signage/population-fr/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/sdg-goals.json', status: undataStatus },
+  { name: 'World Population (EN)', desc: 'Compteur mondial en anglais.', url: `${BASE}/signage/population-en/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/sdg-goals.json', status: undataStatus },
+  { name: 'Población mundial (ES)', desc: 'Compteur mondial en espagnol.', url: `${BASE}/signage/population-es/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/sdg-goals.json', status: undataStatus }
 ];
 
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
@@ -142,6 +148,15 @@ async function newsStatus(folder) {
     const late = Date.now() - when > 3 * 3600000;
     return [late ? 'err' : 'ok', late ? `Pas de mise à jour depuis ${fmt(when)}` : `${d.items.length} articles, flux lu à ${fmt(when)}`];
   } catch (_) { return ['err', 'Fichier news.json introuvable']; }
+}
+
+async function undataStatus() {
+  try {
+    const d = await getJSON(`${BASE}/signage/undata.json`);
+    const n = Object.keys(d.series || {}).length;
+    const when = new Date(d.fetched_at);
+    return [n ? 'ok' : 'warn', `${n} séries UN Data Commons, lues le ${when.toLocaleDateString('fr-FR')}`];
+  } catch (_) { return ['err', 'Fichier undata.json introuvable']; }
 }
 
 const box = document.getElementById('screens');

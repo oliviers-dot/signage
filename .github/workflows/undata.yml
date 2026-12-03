@@ -1,0 +1,43 @@
+name: UN Data Commons screens
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [sdg-goals.json]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: undata
+  cancel-in-progress: false
+
+jobs:
+  undata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Read the world series from UN System Data Commons
+        run: node scripts/undata.mjs
+
+      - name: Save undata.json
+        run: |
+          if [ -n "$(git status --porcelain undata.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add undata.json
+            git commit -m "Update UN Data Commons series"
+            git pull --rebase --autostash
+            git push
+          else
+            echo "Nothing to save."
+          fi

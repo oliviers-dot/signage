@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Población mundial</title>
+<link rel="stylesheet" href="../undata.css?v=1">
+</head>
+<body>
+<div id="stage">
+  <div class="glow"></div>
+  <header class="head">
+    <div class="brand">
+      <img class="emblem" src="../un-emblem.png" alt="">
+      <div class="wordmark" id="wordmark"></div>
+      <span class="divider"></span>
+      <div class="service"><h1 id="title"></h1><p id="tagline"></p></div>
+    </div>
+    <div class="dateline"><p class="date" id="date"></p><p class="clock"><b><span id="hh">--</span><span class="colon">:</span><span id="mm">--</span></b><span id="city"></span></p></div>
+  </header>
+
+  <main class="pop">
+    <section class="pop-hero">
+      <p class="kick" id="kick"></p>
+      <div class="counter" id="counter"></div>
+      <p class="rate" id="rate"></p>
+    </section>
+    <section class="field"><canvas id="field-canvas"></canvas><div class="legend"><span id="lg-birth"></span><span class="death" id="lg-death"></span></div></section>
+    <section class="today">
+      <div class="tile"><p id="l-births"></p><b id="t-births">–</b></div>
+      <div class="tile"><p id="l-deaths"></p><b id="t-deaths">–</b></div>
+      <div class="tile"><p id="l-growth"></p><b id="t-growth">–</b></div>
+    </section>
+    <section class="trendbox" id="trendbox">
+      <h3><b id="trend-title"></b><span id="trend-life"></span></h3>
+      <div class="plot" id="trend-plot"></div>
+      <div class="ends"><span id="end-a"></span><span id="end-b"></span></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="src"><b id="src"></b><span>UNICEF · UN DESA World Population Prospects</span></div>
+    <div class="upd"><span id="upd-text"></span></div>
+  </footer>
+</div>
+<script src="../undata-common.js?v=1"></script>
+<script src="../population.js?v=1"></script>
+</body>
+</html>
