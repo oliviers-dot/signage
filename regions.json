@@ -1,0 +1,41 @@
+{
+  "_help": "Focus région screens (region-fr/, region-en/, region-es/). The workflow scripts/regions.mjs reads this file: it lists each region's countries with the UN System Data Commons REST API (v2/node, containedInPlace) and reads the indicators through the MCP server, then writes regions-data.json (values) and regions-geo.json (simplified country shapes). One region per 60-second story, in this order. Indicators: dcid = Data Commons variable, goal = SDG used for the colour and icon, better = up | down, weight = pop (missing regional value = population-weighted mean of the countries) or none (plain mean), decimals, unit.",
+  "regions": [
+    { "dcid": "NorthernAfrica", "name": { "fr": "Afrique du Nord", "en": "Northern Africa", "es": "África septentrional" } },
+    { "dcid": "WesternAfrica", "name": { "fr": "Afrique de l’Ouest", "en": "Western Africa", "es": "África occidental" } },
+    { "dcid": "MiddleAfrica", "name": { "fr": "Afrique centrale", "en": "Middle Africa", "es": "África central" } },
+    { "dcid": "EasternAfrica", "name": { "fr": "Afrique de l’Est", "en": "Eastern Africa", "es": "África oriental" } },
+    { "dcid": "SouthernAfrica", "name": { "fr": "Afrique australe", "en": "Southern Africa", "es": "África meridional" } },
+    { "dcid": "LatinAmericaAndCaribbean", "name": { "fr": "Amérique latine et Caraïbes", "en": "Latin America and the Caribbean", "es": "América Latina y el Caribe" } },
+    { "dcid": "undata-geo/G00136000", "name": { "fr": "Amérique du Nord", "en": "Northern America", "es": "América del Norte" } },
+    { "dcid": "CentralAsia", "name": { "fr": "Asie centrale", "en": "Central Asia", "es": "Asia central" } },
+    { "dcid": "EasternAsia", "name": { "fr": "Asie de l’Est", "en": "Eastern Asia", "es": "Asia oriental" } },
+    { "dcid": "SouthEasternAsia", "name": { "fr": "Asie du Sud-Est", "en": "South-eastern Asia", "es": "Asia sudoriental" } },
+    { "dcid": "SouthernAsia", "name": { "fr": "Asie du Sud", "en": "Southern Asia", "es": "Asia meridional" } },
+    { "dcid": "WesternAsia", "name": { "fr": "Asie de l’Ouest", "en": "Western Asia", "es": "Asia occidental" } },
+    { "dcid": "NorthernEurope", "name": { "fr": "Europe du Nord", "en": "Northern Europe", "es": "Europa septentrional" } },
+    { "dcid": "WesternEurope", "name": { "fr": "Europe de l’Ouest", "en": "Western Europe", "es": "Europa occidental" } },
+    { "dcid": "EasternEurope", "name": { "fr": "Europe de l’Est", "en": "Eastern Europe", "es": "Europa oriental" } },
+    { "dcid": "SouthernEurope", "name": { "fr": "Europe du Sud", "en": "Southern Europe", "es": "Europa meridional" } },
+    { "dcid": "oceania", "name": { "fr": "Océanie", "en": "Oceania", "es": "Oceanía" } },
+    { "dcid": "undata-geo/G00404000", "group": true, "name": { "fr": "Pays les moins avancés", "en": "Least developed countries", "es": "Países menos adelantados" } },
+    { "dcid": "undata-geo/G00403000", "group": true, "name": { "fr": "Pays en développement sans littoral", "en": "Landlocked developing countries", "es": "Países en desarrollo sin litoral" } },
+    { "dcid": "undata-geo/G00405000", "group": true, "name": { "fr": "Petits États insulaires en développement", "en": "Small island developing States", "es": "Pequeños Estados insulares en desarrollo" } }
+  ],
+  "context": ["country/GRL", "country/TWN"],
+  "population": "undata/unicef/DM_POP",
+  "births": "undata/unicef/DM_BRTS",
+  "indicators": [
+    { "dcid": "undata/who/LIFE_EXPECT.AGE--Y0", "goal": 3, "better": "up", "weight": "pop", "decimals": 1,
+      "unit": { "fr": " ans", "en": " years", "es": " años" },
+      "label": { "fr": "Espérance de vie à la naissance", "en": "Life expectancy at birth", "es": "Esperanza de vida al nacer" } },
+    { "dcid": "undata/sdg/EG_ACS_ELEC", "goal": 7, "better": "up", "weight": "pop", "decimals": 1, "unit": "%",
+      "label": { "fr": "Population ayant accès à l’électricité", "en": "People with access to electricity", "es": "Población con acceso a la electricidad" } },
+    { "dcid": "undata/sdg/IT_USE_ii99", "goal": 9, "better": "up", "weight": "pop", "decimals": 1, "unit": "%",
+      "label": { "fr": "Personnes utilisant Internet", "en": "People using the Internet", "es": "Personas que usan Internet" } },
+    { "dcid": "undata/sdg/SG_GEN_PARL.SEX--F", "goal": 5, "better": "up", "weight": "none", "decimals": 1, "unit": "%",
+      "label": { "fr": "Sièges occupés par des femmes au parlement", "en": "Seats held by women in parliament", "es": "Escaños ocupados por mujeres en el parlamento" } },
+    { "dcid": "undata/sdg/AG_LND_FRST", "goal": 15, "better": "up", "weight": "none", "decimals": 1, "unit": "%",
+      "label": { "fr": "Part des terres couvertes de forêts", "en": "Share of land covered by forest", "es": "Porcentaje de la tierra cubierto por bosques" } }
+  ]
+}
