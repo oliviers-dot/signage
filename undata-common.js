@@ -6,9 +6,9 @@ const LANG = ['fr', 'es'].includes(document.documentElement.lang) ? document.doc
 const LOCALE = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES' }[LANG];
 const TZ = 'America/New_York';
 const COMMON = {
-  fr: { org: 'Nations<br>Unies', source: 'Source : UN System Data Commons', updated: 'Données lues le', city: 'New York' },
-  en: { org: 'United<br>Nations', source: 'Source: UN System Data Commons', updated: 'Data read on', city: 'New York' },
-  es: { org: 'Naciones<br>Unidas', source: 'Fuente: UN System Data Commons', updated: 'Datos leídos el', city: 'Nueva York' }
+  fr: { org: 'Nations<br>Unies', source: 'Source : data.un.org', updated: 'Données lues le', city: 'New York' },
+  en: { org: 'United<br>Nations', source: 'Source: data.un.org', updated: 'Data read on', city: 'New York' },
+  es: { org: 'Naciones<br>Unidas', source: 'Fuente: data.un.org', updated: 'Datos leídos el', city: 'Nueva York' }
 }[LANG];
 
 // Missing elements never stop the screen (e.g. a cached page and a newer script)
