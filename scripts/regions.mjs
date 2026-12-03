@@ -15,23 +15,25 @@ const UA = { 'User-Agent': 'signage-screens/1.0' };
 const log = (...a) => console.log('[regions]', ...a);
 
 /* ---------- REST ---------- */
-// The REST API answers 403 when asked too fast: one request at a time, with a pause
+// POST rather than GET: the gateway refuses some GET addresses (country/GRC, country/SVN, country/ESH…)
 let lastRest = 0;
 async function node(nodes, property) {
-  const q = new URLSearchParams();
-  for (const n of nodes) q.append('nodes', n);
-  q.append('property', property);
   for (let attempt = 1; ; attempt++) {
-    const wait = lastRest + 700 - Date.now();
+    const wait = lastRest + 300 - Date.now();
     if (wait > 0) await new Promise(r => setTimeout(r, wait));
     lastRest = Date.now();
     try {
-      const res = await fetch(`${REST}?${q}`, { headers: UA, signal: AbortSignal.timeout(60000) });
+      const res = await fetch(REST, {
+        method: 'POST',
+        headers: { ...UA, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ nodes, property }),
+        signal: AbortSignal.timeout(60000)
+      });
       if (!res.ok) throw new Error(`REST ${property}: HTTP ${res.status}`);
       return (await res.json()).data || {};
     } catch (e) {
-      if (attempt >= 5) throw e;
-      await new Promise(r => setTimeout(r, 4000 * attempt));
+      if (attempt >= 3) throw e;
+      await new Promise(r => setTimeout(r, 3000 * attempt));
     }
   }
 }
