@@ -15,18 +15,23 @@ const UA = { 'User-Agent': 'signage-screens/1.0' };
 const log = (...a) => console.log('[regions]', ...a);
 
 /* ---------- REST ---------- */
+// The REST API answers 403 when asked too fast: one request at a time, with a pause
+let lastRest = 0;
 async function node(nodes, property) {
   const q = new URLSearchParams();
   for (const n of nodes) q.append('nodes', n);
   q.append('property', property);
   for (let attempt = 1; ; attempt++) {
+    const wait = lastRest + 700 - Date.now();
+    if (wait > 0) await new Promise(r => setTimeout(r, wait));
+    lastRest = Date.now();
     try {
       const res = await fetch(`${REST}?${q}`, { headers: UA, signal: AbortSignal.timeout(60000) });
       if (!res.ok) throw new Error(`REST ${property}: HTTP ${res.status}`);
       return (await res.json()).data || {};
     } catch (e) {
-      if (attempt >= 3) throw e;
-      await new Promise(r => setTimeout(r, 2000 * attempt));
+      if (attempt >= 5) throw e;
+      await new Promise(r => setTimeout(r, 4000 * attempt));
     }
   }
 }
@@ -82,10 +87,11 @@ function dp(pts, tol) { // Douglas-Peucker
   while (stack.length) {
     const [a, b] = stack.pop();
     const [ax, ay] = pts[a], [bx, by] = pts[b];
-    const dx = bx - ax, dy = by - ay, L = Math.hypot(dx, dy) || 1e-12;
+    const dx = bx - ax, dy = by - ay, L = Math.hypot(dx, dy);
     let best = -1, bi = -1;
     for (let i = a + 1; i < b; i++) {
-      const d = Math.abs(dy * (pts[i][0] - ax) - dx * (pts[i][1] - ay)) / L;
+      // A closed ring starts and ends on the same point: distance to that point
+      const d = L < 1e-9 ? Math.hypot(pts[i][0] - ax, pts[i][1] - ay) : Math.abs(dy * (pts[i][0] - ax) - dx * (pts[i][1] - ay)) / L;
       if (d > best) { best = d; bi = i; }
     }
     if (best > tol) { keep[bi] = 1; stack.push([a, bi], [bi, b]); }
