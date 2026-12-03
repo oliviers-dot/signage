@@ -12,17 +12,17 @@ const T = {
         countries: n => `${n} pays`, inhabitants: 'habitants', pop: 'Habitants', popShare: 'de la population mondiale',
         births: n => `≈ ${n} naissances par jour`, most: 'Le plus peuplé', least: 'Le moins peuplé', high: 'Le plus haut', low: 'Le plus bas',
         region: 'Région', grp: 'Groupe', world: 'Monde', above: 'au-dessus du niveau mondial', below: 'en dessous du niveau mondial', same: 'au niveau mondial',
-        pts: 'pts', meanPop: 'moyenne des pays pondérée par la population', mean: 'moyenne des pays', data: 'Données', loading: 'Chargement des données…' },
+        pts: 'pts', since: 'depuis', meanPop: 'moyenne des pays pondérée par la population', mean: 'moyenne des pays', data: 'Données', loading: 'Chargement des données…' },
   en: { title: 'Regional focus', tagline: 'One region of the world in numbers', kick: 'Regional focus', group: 'Group of countries',
         countries: n => `${n} ${n > 1 ? 'countries' : 'country'}`, inhabitants: 'people', pop: 'Population', popShare: 'of the world population',
         births: n => `≈ ${n} births a day`, most: 'Most populous', least: 'Least populous', high: 'Highest', low: 'Lowest',
         region: 'Region', grp: 'Group', world: 'World', above: 'above the world level', below: 'below the world level', same: 'at the world level',
-        pts: 'pts', meanPop: 'population-weighted mean of the countries', mean: 'mean of the countries', data: 'Data', loading: 'Loading data…' },
+        pts: 'pts', since: 'since', meanPop: 'population-weighted mean of the countries', mean: 'mean of the countries', data: 'Data', loading: 'Loading data…' },
   es: { title: 'Enfoque regional', tagline: 'Una región del mundo en cifras', kick: 'Enfoque regional', group: 'Grupo de países',
         countries: n => `${n} ${n > 1 ? 'países' : 'país'}`, inhabitants: 'habitantes', pop: 'Habitantes', popShare: 'de la población mundial',
         births: n => `≈ ${n} nacimientos al día`, most: 'El más poblado', least: 'El menos poblado', high: 'El más alto', low: 'El más bajo',
         region: 'Región', grp: 'Grupo', world: 'Mundo', above: 'por encima del nivel mundial', below: 'por debajo del nivel mundial', same: 'al nivel mundial',
-        pts: 'pts', meanPop: 'media de los países ponderada por la población', mean: 'media de los países', data: 'Datos', loading: 'Cargando datos…' }
+        pts: 'pts', since: 'desde', meanPop: 'media de los países ponderada por la población', mean: 'media de los países', data: 'Datos', loading: 'Cargando datos…' }
 }[LANG];
 
 const GOAL_COLORS = ['', '#E5243B', '#DDA63A', '#4C9F38', '#C5192D', '#FF3A21', '#26BDE2', '#FCC30B', '#A21942', '#FD6925', '#DD1367',
@@ -55,13 +55,15 @@ async function loadNewest(file) {
 }
 
 /* ---------- Names and numbers ---------- */
+const ISO2 = { 'country/SSD': 'SS', 'country/BES': 'BQ', 'country/ALA': 'AX', 'country/XKS': 'XK' };
 let DN = null;
 try { DN = new Intl.DisplayNames([LOCALE], { type: 'region' }); } catch (_) {}
 function cname(c) {
   const k = data.countries && data.countries[c];
   let n = '';
-  try { if (DN && k && k.iso2) n = DN.of(k.iso2); } catch (_) {}
-  return (n && n !== (k && k.iso2)) ? n : ((k && k.name) || c.replace('country/', ''));
+  const iso = (k && k.iso2) || ISO2[c];
+  try { if (DN && iso) n = DN.of(iso); } catch (_) {}
+  return (n && n !== iso) ? n : ((k && k.name) || c.replace('country/', ''));
 }
 const compact = new Intl.NumberFormat(LOCALE, { notation: 'compact', compactDisplay: 'long', maximumFractionDigits: 1 });
 // Splits "465,4 millions" into the number (465.4, 1 decimal) and the word ("millions")
@@ -101,7 +103,8 @@ function buildModel(r) {
   const worldPop = data.world && data.world[cfg.population] && data.world[cfg.population][1];
   const chapters = [];
   if (total) {
-    chapters.push({ kind: 'pop', color: UN_BLUE, vals: popVals, value: total, births, share: worldPop ? (total / worldPop) * 100 : null,
+    const trend = (d.trend || []).map(([y, v]) => [parseInt(y, 10), v]).filter(p => Number.isFinite(p[0]) && Number.isFinite(p[1]));
+    chapters.push({ kind: 'pop', color: UN_BLUE, vals: popVals, value: total, births, trend, share: worldPop ? (total / worldPop) * 100 : null,
       year: d.agg[cfg.population] ? d.agg[cfg.population][0] : '' });
   }
   for (const ind of cfg.indicators) {
@@ -117,6 +120,9 @@ function buildModel(r) {
       year = String(Math.max(...Object.values(vals).map(x => parseInt(x[0], 10) || 0)));
     }
     if (value === null || n < 1) continue;
+    // Every country at the same level (e.g. 100 % with electricity): nothing to tell, the other chapters get the time
+    const vs = Object.values(vals).map(x => x[1]);
+    if (vs.length > 1 && Math.max(...vs) - Math.min(...vs) < Math.pow(10, -(ind.decimals ?? 1)) * 5) continue;
     const world = data.world && data.world[ind.dcid] ? data.world[ind.dcid][1] : null;
     chapters.push({ kind: 'ind', ind, color: GOAL_COLORS[ind.goal] || UN_BLUE, vals, value, year, computed, world });
   }
@@ -270,13 +276,24 @@ function pins(groups, ch, hi, lo) {
   };
   const fv = ch.kind === 'pop' ? v => compact.format(v) : v => fmt(ch.ind, v);
   if (hi) add(hi[0], 'high', cname(hi[0]), fv(hi[1][1]));
-  if (lo && lo[0] !== (hi && hi[0])) {
-    const p = add(lo[0], 'low', cname(lo[0]), fv(lo[1][1]));
-    // Two tags too close: the second one goes under its point
-    if (p && made.length === 2 && Math.abs(made[0].o.cx - made[1].o.cx) < 320 && Math.abs(made[0].o.cy - made[1].o.cy) < 150) {
-      if (made[0].p.classList.contains('below')) made[0].p.classList.remove('below');
-      p.classList.toggle('below', !made[0].p.classList.contains('below'));
-      if (made[1].o.cy > H - 140) { p.classList.remove('below'); made[0].p.classList.add('below'); }
+  if (lo && lo[0] !== (hi && hi[0])) add(lo[0], 'low', cname(lo[0]), fv(lo[1][1]));
+  // Two tags too close: the higher point keeps its tag above, the lower one goes under; side by side when level
+  if (made.length === 2) {
+    const [A, B] = made;
+    const dx = Math.abs(A.o.cx - B.o.cx), dy = Math.abs(A.o.cy - B.o.cy);
+    if (dx < 340 && dy < 180) {
+      const [up, down] = A.o.cy <= B.o.cy ? [A, B] : [B, A];
+      if (dy >= 60 && down.o.cy < H - 130 && up.o.cy > 130) { up.p.classList.remove('below'); down.p.classList.add('below'); }
+      else {
+        const [l, r] = A.o.cx <= B.o.cx ? [A, B] : [B, A];
+        l.p.classList.remove('right'); l.p.classList.add('left');
+        r.p.classList.remove('left'); r.p.classList.add('right');
+        if (dy < 60) {
+          const below = Math.min(l.o.cy, r.o.cy) < 130;
+          [l, r].forEach(x => x.p.classList.toggle('below', below));
+          l.p.classList.add('pair-l'); r.p.classList.add('pair-r');
+        }
+      }
     }
   }
   return made.map(x => x.p);
@@ -306,17 +323,47 @@ function card(m, ch) {
       <div class="duo"><div class="t"><p></p><b></b><span></span></div><div class="t low"><p></p><b></b><span></span></div></div>`;
     el.querySelector('.lbl').textContent = T.pop + (ch.year ? ` · ${ch.year}` : '');
     el.querySelector('.val small').textContent = cp.word || '';
-    el.querySelector('.note').textContent = ch.births ? T.births(nf(0).format(Math.round(ch.births / 365 / 100) * 100)) : '';
-    const cmp = el.querySelector('.cmp');
-    if (share) {
-      cmp.children[0].textContent = T.world;
-      cmp.querySelector('.bar span').textContent = `${nf(share < 10 ? 1 : 0).format(share)} % ${T.popShare}`;
-      cmp.dataset.w = String(Math.max(1.5, Math.min(100, share)));
-    } else cmp.remove();
+    const notes = [];
+    if (ch.births) notes.push(T.births(nf(0).format(Math.round(ch.births / 365 / 100) * 100)));
+    if (share) notes.push(`${nf(share < 10 ? 1 : 0).format(share)} % ${T.popShare}`);
+    el.querySelector('.note').textContent = notes.join(' · ');
+    el.querySelector('.cmp').remove();
     const num = el.querySelector('.num');
     num.textContent = nf(cp.dec).format(cp.n);
     el._count = () => countUp(num, 0, cp.n, 1600, v => nf(cp.dec).format(v));
     fillDuo(el, [T.most, T.least], hi, lo, v => compact.format(v));
+    // Population since 2000: line and change
+    const tp = ch.trend;
+    if (tp.length >= 2) {
+      const [y0, v0] = tp[0], [y1, v1] = tp[tp.length - 1];
+      const rel = ((v1 - v0) / v0) * 100;
+      const chip = document.createElement('span');
+      chip.className = 'trend';
+      chip.textContent = `${rel >= 0 ? '▲ +' : '▼ −'}${nf(Math.abs(rel) < 10 ? 1 : 0).format(Math.abs(rel))} % ${T.since} ${y0}`;
+      chip.style.marginTop = '10px';
+      el.querySelector('.note').after(chip);
+      const sw = 860, sh = 74;
+      const lo2 = Math.min(...tp.map(p => p[1])), hi2 = Math.max(...tp.map(p => p[1]));
+      const X = y => ((y - y0) / Math.max(1, y1 - y0)) * sw, Y = v => sh - 4 - ((v - lo2) / Math.max(1, hi2 - lo2)) * (sh - 12);
+      const dLine = tp.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)} ${Y(p[1]).toFixed(1)}`).join('');
+      const box = document.createElement('div');
+      box.className = 'spark';
+      const svg = svgEl('svg', { viewBox: `0 0 ${sw} ${sh}`, preserveAspectRatio: 'none' });
+      const defs = svgEl('defs', {});
+      const grad = svgEl('linearGradient', { id: 'sparkfill', x1: 0, y1: 0, x2: 0, y2: 1 });
+      grad.append(svgEl('stop', { offset: 0, 'stop-color': UN_BLUE, 'stop-opacity': .45 }), svgEl('stop', { offset: 1, 'stop-color': UN_BLUE, 'stop-opacity': 0 }));
+      defs.appendChild(grad);
+      const area = svgEl('path', { class: 'area', d: `${dLine}L${sw} ${sh}L0 ${sh}Z`, fill: 'url(#sparkfill)' });
+      const line = svgEl('path', { class: 'line', d: dLine });
+      svg.append(defs, area, line);
+      const yrs = document.createElement('div');
+      yrs.className = 'yrs';
+      yrs.innerHTML = `<span>${y0} · ${compact.format(v0)}</span><span>${y1} · ${compact.format(v1)}</span>`;
+      box.append(svg, yrs);
+      el.querySelector('.duo').before(box);
+      const prev = el._count;
+      el._count = () => { prev(); drawPath(line, 1800, 300); };
+    }
   } else {
     const ind = ch.ind;
     const unit = unitOf(ind);
@@ -446,7 +493,7 @@ function playRegion(m) {
   name.style.fontSize = '';
   // Long names (groupings) get smaller to stay on two lines at most
   const len = name.textContent.length;
-  name.style.fontSize = len > 34 ? '68px' : len > 24 ? '80px' : '96px';
+  name.style.fontSize = len > 30 ? '64px' : len > 22 ? '80px' : '96px';
   const popTxt = m.total ? ` · <b>${compact.format(m.total)}</b> ${T.inhabitants}` : '';
   $('sub').innerHTML = `<b>${T.countries(m.members.length)}</b>${popTxt}`;
   $('chap').innerHTML = '';

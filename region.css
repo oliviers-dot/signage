@@ -36,6 +36,8 @@
 .pin.below .tag { bottom: auto; top: 22px; }
 .pin.left .tag { transform: translateX(-88%); }
 .pin.right .tag { transform: translateX(-12%); }
+.pin.pair-l .tag { transform: translateX(calc(-100% + 4px)); }
+.pin.pair-r .tag { transform: translateX(-4px); }
 .rg-legend { position: absolute; right: 64px; bottom: 8px; display: flex; align-items: center; gap: 12px; font-size: 21px; color: var(--muted); opacity: 0; transition: opacity .6s ease; }
 .rg-legend.on { opacity: 1; }
 .rg-legend i { display: block; width: 180px; height: 14px; border-radius: 7px; background: linear-gradient(90deg, #163B66, var(--chap)); }
@@ -75,3 +77,12 @@
 .rg-steps i b { position: absolute; inset: 0; width: 0; background: var(--soft); border-radius: 4px; }
 .rg-steps i.done b { width: 100%; }
 .rg-steps i.run b { width: 100%; transition: width linear; }
+
+/* Population since 2000 (first chapter) */
+.spark { margin-top: 16px; }
+.spark svg { display: block; width: 100%; height: 74px; overflow: visible; }
+.spark .line { fill: none; stroke: var(--un-blue); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.spark .area { opacity: 0; transition: opacity 1.2s ease .8s; }
+.chap.in .spark .area { opacity: 1; }
+.spark .yrs { display: flex; justify-content: space-between; font-size: 21px; color: var(--muted); margin-top: 8px; font-variant-numeric: tabular-nums; }
+.rg-legend { background: rgba(4, 17, 42, .7); padding: 6px 14px; border-radius: 20px; }
