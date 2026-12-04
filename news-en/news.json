@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-03T21:06:05.724Z",
+ "fetched_at": "2026-12-04T10:39:43.856Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168929",
+   "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+   "summary": "Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168929",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168928",
+   "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+   "summary": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_08.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168924",
    "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
@@ -146,22 +162,6 @@
    "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
    "link": "https://news.un.org/feed/view/en/story/2026/11/1168904",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/27-07-2026-UNICEF-Mali.jpg/image560x340cropped.jpg",
-   "published": "2026-11-30T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168903",
-   "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
-   "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-03-2024-Bikini-Atoll-nuclear-test.jpg/image560x340cropped.jpg",
-   "published": "2026-11-30T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168900",
-   "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
-   "summary": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168900",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-03-2026_UNODC.jpg/image560x340cropped.jpg",
    "published": "2026-11-30T12:00:00.000Z"
   }
  ]

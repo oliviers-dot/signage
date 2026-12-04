@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-03T21:06:05.737Z",
+ "fetched_at": "2026-12-04T10:39:43.890Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542246",
+   "title": "El reciclaje de baterías: una oportunidad de 32.000 millones de dólares para proteger el planeta",
+   "summary": "El mundo utiliza más del doble de baterías que hace 15 años, pero no está suficientemente preparado para gestionar sus residuos. Un nuevo informe de la ONU revela el enorme potencial económico y ambiental de recuperar los minerales que contienen estos productos y advierte de importantes deficiencias en su gestión, particularmente en América Latina y el Caribe.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542246",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/12-06-2026-Adobe-lithium.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542245",
+   "title": "Del mar Negro al estrecho de Ormuz, los marinos civiles pagan el precio de las guerras",
+   "summary": "Miles de marinos han quedado atrapados por los conflictos armados en 2026, mientras que el aumento de los ataques contra buques mercantes desordena el comercio mundial. Varios funcionarios piden ante el Consejo de Seguridad reforzar la protección de estos trabajadores, de los que depende el abastecimiento de buena parte de la humanidad.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542245",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/09-08-2021_US-Navy_Somalia_piracy.jpg/image560x340cropped.jpg",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542242",
    "title": "El Niño, Cisjordania, Ucrania, baterías… Las noticias del jueves",
@@ -63,7 +79,7 @@
   {
    "id": "https://news.un.org/es/story/2026/12/1542235",
    "title": "Una nueva tragedia marítima en África Occidental deja más de 100 muertos",
-   "summary": "Una patera que partió de Mauritania rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
+   "summary": "Una patera que partió de Senegal rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542235",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
    "published": "2026-12-02T12:00:00.000Z"
@@ -146,22 +162,6 @@
    "summary": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño. Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia. Comité de expertos insta a Costa Rica a permitir la entrada de Francesca Albanese. Un experto pide a España que garantice los derechos de los mayores.",
    "link": "https://news.un.org/feed/view/es/story/2026/11/1542220",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WFP-Honduras-drought-02.jpg/image560x340cropped.jpg",
-   "published": "2026-11-27T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542219",
-   "title": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño",
-   "summary": "El fenómeno de El Niño ha situado al Corredor Seco de América Central y a África austral entre los nuevos focos de hambre del mundo. En total, 16 zonas podrían sufrir un deterioro significativo de la inseguridad alimentaria aguda entre diciembre de 2026 y mayo de 2027, según advierten la FAO y el PMA.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542219",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2026_WFP_Haiti-03.jpg/image560x340cropped.jpg",
-   "published": "2026-11-27T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542218",
-   "title": "Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia",
-   "summary": "Los drásticos recortes presupuestarios están debilitando gravemente los servicios de protección para mujeres y niñas refugiadas y apátridas, así como para otras personas expuestas a la violencia de género. Entre ellas está Mariam, que sobrevivió a una década de cautiverio y violaciones a manos de la milicia Boko Haram.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542218",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/27-11-2026-UNHCR-Sudan-GBV.jpg/image560x340cropped.jpg",
    "published": "2026-11-27T12:00:00.000Z"
   }
  ]
