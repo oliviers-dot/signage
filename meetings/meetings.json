@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T10:40:41.954Z",
+ "fetched_at": "2026-12-04T19:28:30.668Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -115,7 +115,7 @@
      "showTo": true,
      "intergov": true,
      "closed": false,
-     "cancelled": false,
+     "cancelled": true,
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/ff47ab12-0fc1-4d30-a0ba-f550a0b2e52d/2026-12-04"
@@ -221,6 +221,25 @@
      "link": "https://journal.un.org/en/meeting/Officials/dbb7fa64-8b00-4866-b574-c3b969893d18/2026-12-07"
     },
     {
+     "id": "228c0ef5-6591-45b0-ad27-3fa684c815e4",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-07T10:00:00",
+     "to": "2026-12-07T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/228c0ef5-6591-45b0-ad27-3fa684c815e4/2026-12-07"
+    },
+    {
      "id": "de400e39-a242-4b89-b53c-25491bb671bb",
      "body": "General Assembly",
      "bodyFull": "General Assembly",
@@ -257,6 +276,25 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/37521178-fd39-484d-840b-c370bd383b37/2026-12-07"
+    },
+    {
+     "id": "c42883b9-3c13-4553-ac72-328035965ffc",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-07T15:00:00",
+     "to": "2026-12-07T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/c42883b9-3c13-4553-ac72-328035965ffc/2026-12-07"
     }
    ]
   }
