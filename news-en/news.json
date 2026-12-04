@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-04T10:39:43.856Z",
+ "fetched_at": "2026-12-04T19:28:52.321Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168934",
+   "title": "Gaza: Suspected meningitis cases quadruple",
+   "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/13-08-2026-UNICEF-Gaza-04.jpg/image560x340cropped.jpg",
+   "published": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168932",
+   "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+   "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168931",
+   "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+   "summary": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Geneva.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026-UNHCR-Tarek-Lamloum-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168930",
+   "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+   "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-04T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168929",
    "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168908",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/06-05-2025-IIMP-%20Syria2.JPG/image560x340cropped.jpg",
    "published": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168907",
-   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-   "summary": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-12-2024_IOM_Haiti-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168906",
-   "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-   "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/10-06-2026-UNICEF-Lebanon-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168905",
-   "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-   "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earlier this month that Myanmar had committed genocide.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168905",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-11-2024-UNICEF-Myanmar.JPG/image560x340cropped.jpg",
-   "published": "2026-11-30T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/11/1168904",
-   "title": "Access is key to ending AIDS, UN warns, in call to action",
-   "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168904",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/27-07-2026-UNICEF-Mali.jpg/image560x340cropped.jpg",
-   "published": "2026-11-30T12:00:00.000Z"
   }
  ]
 }

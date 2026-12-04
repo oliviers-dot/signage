@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-04T10:39:43.874Z",
+ "fetched_at": "2026-12-04T19:28:52.342Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159954",
+   "title": "Engrais, carburants, El Niño : les menaces s’accumulent sur les récoltes de 2027",
+   "summary": "Alors que les prix alimentaires mondiaux ont reculé en novembre, la hausse des coûts de production agricole et la menace d’un puissant épisode El Niño assombrissent les perspectives pour 2027. L’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) s’inquiète des conséquences sur les semis de blé dans plusieurs grands pays producteurs.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159954",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/13-07-2022-FAO-Ukraine-grain-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159952",
+   "title": "Gaza : les cas de méningite quadruplent, les nourrissons en première ligne",
+   "summary": "Les cas de méningite connaissent une forte hausse dans la bande de Gaza, où les conditions de vie désastreuses favorisent la propagation de la maladie, a alerté vendredi l’Organisation mondiale de la santé (OMS). Le nombre de cas présumés a été multiplié par quatre depuis la mi-octobre, les nourrissons étant particulièrement touchés.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159952",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNNews-Gaza-meningitis-3.jpg/image560x340cropped.jpg",
+   "published": "2026-12-04T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159947",
    "title": "Libye : le prix Nansen récompense le combat à haut risque d’un défenseur des réfugiés",
@@ -146,22 +162,6 @@
    "summary": "Des milliards de personnes n’ont toujours pas accès à une eau potable salubre ni à des services d’assainissement dignes de ce nom. Face à cette urgence, dirigeants, experts et organisations de la société civile se retrouveront à Abou Dabi, du 8 au 10 décembre, pour une conférence des Nations Unies consacrée à l’eau. À quatre ans de l’échéance des Objectifs de développement durable (ODD), l’enjeu est de transformer les engagements internationaux en actions concrètes.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159930",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159929",
-   "title": "Armes nucléaires : l’ONU sonne l’alarme face au risque d’une nouvelle course aux armements",
-   "summary": "La menace nucléaire gagne du terrain, sur fond d’affaiblissement des mécanismes internationaux de désarmement. C’est dans ce contexte préoccupant que s’est ouverte lundi, au siège de l’ONU à New York, la première conférence d’examen du Traité sur l’interdiction des armes nucléaires (TIAN). Le Secrétaire général des Nations Unies, António Guterres, a appelé tous les pays qui ne l’ont pas encore fait à rejoindre cet instrument, soulignant que l’élimination des arsenaux nucléaires était la seule garantie contre leur utilisation.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159929",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-03-2024-Bikini-Atoll-nuclear-test.jpg/image560x340cropped.jpg",
-   "published": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159928",
-   "title": "De Khartoum à Kharkiv, la lutte contre le VIH ne désarme pas",
-   "summary": "Au Soudan, la guerre fait vaciller le système de santé et menace l'accès aux traitements contre le VIH. En Ukraine, un ancien combattant séropositif raconte comment il a tenu sur le front sans jamais renoncer à se soigner. De Khartoum à Kharkiv, deux conflits, deux trajectoires, un même combat : empêcher la guerre de condamner les personnes vivant avec le VIH.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159928",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026-WHO-Sudan.jpg/image560x340cropped.jpg",
    "published": "2026-12-01T12:00:00.000Z"
   }
  ]
