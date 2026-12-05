@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-05T10:41:35.066Z",
+ "fetched_at": "2026-12-05T18:59:04.593Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159961",
+   "title": "À l’ONU, les divisions entre grandes puissances bloquent la succession d’António Guterres",
+   "summary": "À moins d’un mois de la fin de son mandat, le Secrétaire général des Nations Unies a déploré, samedi, l’incapacité du Conseil de sécurité à s’entendre sur le nom de son successeur. En cause, selon lui, les fractures géopolitiques qui paralysent l’institution et fragilisent le droit international.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159961",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
+   "published": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159955",
+   "title": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie",
+   "summary": "Nour Khalifa a tout juste accouché la veille. Elle tient son nouveau-né dans ses bras, au milieu des eaux de pluie qui ont envahi la tente où elle vit avec ses enfants, dans un camp de déplacés à l’ouest de Gaza-ville.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159955",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-05T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159960",
    "title": "Yémen : un premier convoi humanitaire de l’ONU se dirige vers Taëz encerclée",
@@ -146,22 +162,6 @@
    "summary": "Le monde produit plus de nourriture que jamais, mais la faim persiste. En vingt-cinq ans, le volume des échanges agricoles a plus que doublé. Dans le même temps, les gains de productivité ont ralenti et les prix alimentaires ont augmenté en termes réels. Dans son rapport annuel sur l’alimentation et l’agriculture, la FAO examine comment les marchés sont organisés, qui y détient le pouvoir et ce que cela change pour les producteurs et les consommateurs.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159935",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/11-04-2025-Agriculture-Brazil-2.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159938",
-   "title": "Corne de l’Afrique : Guterres alerte sur un risque de famine imminent",
-   "summary": "Face à la multiplication des signaux d’alerte de famine dans la Corne de l’Afrique, le Secrétaire général de l’ONU, António Guterres, a appelé mercredi la communauté internationale à agir sans attendre pour éviter une catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159938",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159934",
-   "title": "Plus de 100 migrants seraient morts de faim et de soif sur la route des Canaries",
-   "summary": "Plus de 100 migrants auraient péri en mer alors qu'ils tentaient de rejoindre les îles Canaries depuis l'Afrique de l'Ouest. Selon les premiers témoignages de survivants recueillis en Mauritanie, leur embarcation aurait dérivé pendant plusieurs jours, ses passagers ayant épuisé leurs réserves d’eau et de nourriture. L’Organisation internationale pour les migrations (OIM) évoque une nouvelle tragédie sur l’une des routes migratoires les plus meurtrières vers l’Europe.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159934",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
    "published": "2026-12-02T12:00:00.000Z"
   }
  ]
