@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-05T18:59:04.610Z",
+ "fetched_at": "2026-12-06T00:56:29.953Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542255",
+   "title": "La parálisis del Consejo de Seguridad retrasa la elección del próximo Secretario General de la ONU",
+   "summary": "Las divisiones entre las grandes potencias han paralizado al Consejo de Seguridad y dificultan la elección del próximo Secretario General de la ONU, advierte António Guterres. A pocas semanas de concluir su mandato, el titular de las Naciones Unidas insiste en que su sucesor debe ser independiente y señala la falta de acción frente al cambio climático como su mayor pesar.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542255",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
+   "published": "2026-12-05T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542253",
    "title": "¡Cuidado! Su chocolate puede llevar un metal venenoso: el cadmio",
@@ -155,14 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542229",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/02-06-2026-UNHCR-Lebanon-03.jpg/image560x340cropped.jpg",
    "published": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/11/1542227",
-   "title": "Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario",
-   "summary": "El año ha pasado, pero la paz de Gaza sigue en construcción. Israel autorizó la entrada de los primeros efectivos internacionales de la Fuerza de Estabilización con una sola misión, desarmar a Hamás, y firmó el pacto que abre su despliegue. Pero en el Consejo de Seguridad, la ONU avisa de que los bombardeos y bloqueos de Israel a la ayuda humanitaria son casi diario, persiste el hambre y ningún hospital está en pleno funcionamiento.",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542227",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_3.jpg/image560x340cropped.jpg",
-   "published": "2026-11-30T12:00:00.000Z"
   }
  ]
 }
