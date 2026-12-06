@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-06T08:48:49.898Z",
+ "fetched_at": "2026-12-06T17:49:34.401Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159939",
+   "title": "Lac Baïkal : un observatoire du changement climatique",
+   "summary": "Le lac Baïkal, véritable mer intérieure dans le sud de la Sibérie, s’invite à des milliers de kilomètres de ses rives, au siège new-yorkais des Nations Unies. Une exposition artistique consacrée au plus profond et plus ancien lac du monde, qui renferme à lui seul près d’un cinquième des réserves d’eau douce lacustre de la planète, met en lumière la singularité de son écosystème et les bouleversements que lui impose le dérèglement climatique.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159939",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg",
+   "published": "2026-12-06T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159961",
    "title": "À l’ONU, les divisions entre grandes puissances bloquent la succession d’António Guterres",
@@ -154,14 +162,6 @@
    "summary": "Un petit État insulaire, une photographe, une organisation sportive et une biologiste marine : quatre acteurs engagés dans la protection des océans ont été distingués mercredi par les Nations Unies, qui leur ont décerné le titre de « Champions de la Terre 2026 ». À travers leurs initiatives, ils contribuent à préserver la biodiversité marine, à lutter contre la pollution et à mobiliser les populations face aux menaces qui pèsent sur les écosystèmes marins.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159941",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-UNEP-Cristina-Mittermeier.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159935",
-   "title": "Agroalimentaire : 25 ans de progrès, mais la faim persiste",
-   "summary": "Le monde produit plus de nourriture que jamais, mais la faim persiste. En vingt-cinq ans, le volume des échanges agricoles a plus que doublé. Dans le même temps, les gains de productivité ont ralenti et les prix alimentaires ont augmenté en termes réels. Dans son rapport annuel sur l’alimentation et l’agriculture, la FAO examine comment les marchés sont organisés, qui y détient le pouvoir et ce que cela change pour les producteurs et les consommateurs.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159935",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/11-04-2025-Agriculture-Brazil-2.jpg/image560x340cropped.jpg",
    "published": "2026-12-02T12:00:00.000Z"
   }
  ]
