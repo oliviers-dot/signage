@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-06T17:49:34.417Z",
+ "fetched_at": "2026-12-07T00:08:41.992Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542234",
+   "title": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua",
+   "summary": "Líderes, expertos y ONG se reunirán del 8 al 10 de diciembre en Abu Dabi, en la tercera Conferencia del Agua de la ONU, coorganizada con Senegal. La urgencia es real: 2100 millones de personas carecen de agua potable segura, 3400 millones carecen de saneamiento.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542234",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-06T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542255",
    "title": "La parálisis del Consejo de Seguridad retrasa la elección del próximo Secretario General de la ONU",
@@ -154,14 +162,6 @@
    "summary": "El deterioro de la naturaleza y la ruptura de los vínculos entre las personas amenazan las posibilidades de desarrollo de la humanidad. En un mundo cada vez más polarizado, desigual y afectado por el cambio climático, un nuevo informe de la ONU propone replantear nuestra relación con el planeta para recuperar el progreso.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542230",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/19-08-2026-Beira-Cyclone-Moz.jpg/image560x340cropped.jpg",
-   "published": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542229",
-   "title": "Líbano, desarrollo humano, dietas saludables, Haití… Las noticias del martes",
-   "summary": "Líbano: ONU Derechos Humanos encuentra indicios de crímenes de guerra y de lesa humanidad por parte de Israel. El progreso mundial del desarrollo humano se frena a mínimos históricos. La FAO pide cambios en las políticas agrícolas para garantizar una alimentación saludable para todos. Haití registra un récord de desplazados internos .",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542229",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/02-06-2026-UNHCR-Lebanon-03.jpg/image560x340cropped.jpg",
    "published": "2026-12-01T12:00:00.000Z"
   }
  ]

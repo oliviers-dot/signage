@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-06T17:49:34.379Z",
+ "fetched_at": "2026-12-07T00:08:41.952Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168941",
+   "title": "Deadly fighting derails Ebola response in DR Congo",
+   "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health Organization (WHO) said on Sunday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/10-09-2026-WFP_DRC_Ebola_Truck_Support.jpg/image560x340cropped.jpg",
+   "published": "2026-12-06T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168940",
    "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
@@ -154,14 +162,6 @@
    "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168916",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168915",
-   "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-   "summary": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues across the country.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168915",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-04-2025-UNICEF-Myanmar_EQ.JPG/image560x340cropped.jpg",
    "published": "2026-12-02T12:00:00.000Z"
   }
  ]
