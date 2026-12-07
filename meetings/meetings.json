@@ -1,12 +1,8 @@
 {
- "fetched_at": "2026-12-07T04:40:05.991Z",
+ "fetched_at": "2026-12-07T16:22:46.689Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
-  {
-   "date": "2026-12-06",
-   "meetings": []
-  },
   {
    "date": "2026-12-07",
    "meetings": [
@@ -85,6 +81,106 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/c42883b9-3c13-4553-ac72-328035965ffc/2026-12-07"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "meetings": [
+    {
+     "id": "32f008b4-935c-46db-8322-83c76f80dd4e",
+     "body": "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies",
+     "bodyFull": "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies",
+     "title": "Dedicated thematic group meeting",
+     "session": "",
+     "room": "Conference Room 1",
+     "roomCode": "1",
+     "from": "2026-12-08T10:00:00",
+     "to": "2026-12-08T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/32f008b4-935c-46db-8322-83c76f80dd4e/2026-12-08"
+    },
+    {
+     "id": "672576ed-b76e-4447-804e-78949ab4755b",
+     "body": "General Assembly",
+     "bodyFull": "General Assembly",
+     "title": "48th plenary meeting",
+     "session": "Eighty-first session",
+     "room": "General Assembly Hall",
+     "roomCode": "GA",
+     "from": "2026-12-08T10:00:00",
+     "to": "2026-12-08T13:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/672576ed-b76e-4447-804e-78949ab4755b/2026-12-08"
+    },
+    {
+     "id": "4f9bf99a-78e4-496b-9db5-0e39dfd0a51d",
+     "body": "Peacebuilding Commission",
+     "bodyFull": "Peacebuilding Commission",
+     "title": "Ambassadorial-level meeting with the Peacebuilding Fund Advisory Group",
+     "session": "",
+     "room": "Trusteeship Council Chamber",
+     "roomCode": "TRI",
+     "from": "2026-12-08T10:00:00",
+     "to": "2026-12-08T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/4f9bf99a-78e4-496b-9db5-0e39dfd0a51d/2026-12-08"
+    },
+    {
+     "id": "8d18d55b-c618-458f-87ff-d3f8cd17a474",
+     "body": "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies",
+     "bodyFull": "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies",
+     "title": "Dedicated thematic group meeting",
+     "session": "",
+     "room": "Conference Room 1",
+     "roomCode": "1",
+     "from": "2026-12-08T15:00:00",
+     "to": "2026-12-08T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/8d18d55b-c618-458f-87ff-d3f8cd17a474/2026-12-08"
+    },
+    {
+     "id": "41e19cf2-6cf9-4aa2-b3f4-7295b79fba54",
+     "body": "General Assembly",
+     "bodyFull": "General Assembly",
+     "title": "",
+     "session": "Eighty-first session",
+     "room": "General Assembly Hall",
+     "roomCode": "GA",
+     "from": "2026-12-08T15:00:00",
+     "to": "2026-12-08T18:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/41e19cf2-6cf9-4aa2-b3f4-7295b79fba54/2026-12-08"
     }
    ]
   }
