@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-07T08:46:32.890Z",
+ "fetched_at": "2026-12-07T22:10:33.054Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542257",
+   "title": "Myanmar, patrimonio de América Latina, Ecuador, Perú… Las noticias del lunes",
+   "summary": "El Alto Comisionado pide que Myanmar cumpla el fallo que reconoce el genocidio contra los rohinyás. América Latina recupera más de 37.000 bienes culturales en nueve años. Ecuador presidirá el Consejo de Derechos Humanos de la ONU en 2027. Perú: Expertos piden liberar al expresidente Pedro Castillo.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542257",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_PGA_Rohingya_visit-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542258",
+   "title": "La ONU pide 37.000 millones de dólares para responder a las crisis humanitarias en 2027",
+   "summary": "Los conflictos, los desastres naturales y los brotes de enfermedades siguen aumentando las necesidades humanitarias en el mundo. La ONU y sus socios esperan asistir a 148 millones de personas en 41 países el próximo año, 13 millones más que en 2026. El Territorio Palestino Ocupado, Sudán, Siria y Ucrania concentran las mayores solicitudes de fondos.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542258",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/20-08-2026-WFP-Gaza-nutrition-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542256",
+   "title": "América Latina, en busca de su patrimonio perdido",
+   "summary": "América Latina y el Caribe ha recuperado más de 37.000 bienes culturales entre 2015 y 2023, y con ellos, parte de su historia e identidad. Según un informe pionero de la UNESCO, México y Perú concentran dos tercios de las piezas recuperadas. Sin embargo, parte del patrimonio de la región sigue vendiéndose ilegalmente en casas de subastas y plataformas de internet.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542256",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_Adobe_Colombia.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542234",
    "title": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542235",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
    "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542233",
-   "title": "El número de desplazados en Haití alcanza un triste récord de un millón y medio de desplazados en Haití",
-   "summary": "A pesar de ello, muchos haitianos todavía ven su futuro en sus propias comunidades. Por eso debemos invertir no solo en asistencia humanitaria, sino en estabilización, recuperación comunitaria y soluciones a más largo plazo.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542233",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-12-2024_IOM_Haiti-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542232",
-   "title": "El Líbano: El Alto Comisionado pide a Israel rendir cuentas por crímenes de guerra y posibles crímenes de lesa humanidad",
-   "summary": "Un nuevo informe de Derechos Humanos de la ONU señala que existen motivos razonables para creer que Israel cometió crímenes de guerra y que algunas de sus acciones podrían constituir crímenes de lesa humanidad en el Líbano. La investigación también documenta crímenes de guerra cometidos por Hezbolá contra civiles en el norte de Israel. El Alto Comisionado reclama justicia y reparaciones para las víctimas y el regreso seguro de los desplazados.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542232",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/18-08-2026-Gaza-Tyre-UNHCR-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542230",
-   "title": "El desarrollo humano se estanca y el mundo revierte tres décadas de avances",
-   "summary": "El deterioro de la naturaleza y la ruptura de los vínculos entre las personas amenazan las posibilidades de desarrollo de la humanidad. En un mundo cada vez más polarizado, desigual y afectado por el cambio climático, un nuevo informe de la ONU propone replantear nuestra relación con el planeta para recuperar el progreso.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542230",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/19-08-2026-Beira-Cyclone-Moz.jpg/image560x340cropped.jpg",
-   "published": "2026-12-01T12:00:00.000Z"
   }
  ]
 }

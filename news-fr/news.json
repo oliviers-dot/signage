@@ -1,9 +1,65 @@
 {
- "fetched_at": "2026-12-07T08:46:32.881Z",
+ "fetched_at": "2026-12-07T22:10:33.047Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159968",
+   "title": "« Pour nos enfants et petits-enfants » : au Mexique, des communautés affrontent le changement climatique",
+   "summary": "Dans l'État de Tabasco, au Mexique, des communautés locales restaurent les écosystèmes côtiers afin de renforcer leur résilience et de réduire les risques de catastrophe.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159968",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/11-11-2026_UNESCO_Mexico-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159966",
+   "title": "EN DIRECT | Réunion du Conseil de sécurité sur le nucléaire iranien",
+   "summary": "Depuis les frappes israélo-américaines de juin 2025 contre les installations nucléaires iraniennes, l’Agence internationale de l’énergie atomique (AIEA) a perdu la trace des stocks d’uranium précédemment déclarés par Téhéran. Lundi après-midi, le Conseil de sécurité fait le point sur le dossier nucléaire iranien.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159966",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159967",
+   "title": "Liban : rentrer chez soi ne signifie pas encore pouvoir reconstruire sa vie",
+   "summary": "Dans le sud du Liban, les salles de classe se remplissent à nouveau, malgré les murs éventrés par les bombardements. À Zawtar al-Gharbiyeh, les écoliers sont impatients de rattraper les cours perdus pendant la guerre entre le Hezbollah et Israël. Mais derrière ce retour à une apparente normalité, des milliers de familles restent confrontées aux destructions, au manque de services essentiels et à l’incertitude.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159967",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-2026_RCO_UNIC_Chaqra.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159963",
+   "title": "Ebola en RDC : l’ONU réclame un cessez-le-feu face aux violences",
+   "summary": "L’intensification des violences dans l’est de la République démocratique du Congo (RDC) menace directement la riposte contre l’épidémie d’Ebola. L’Organisation mondiale de la santé (OMS) appelle à un « cessez-le-feu immédiat », alors que les affrontements entravent les opérations sanitaires en Ituri, dans le Haut-Uélé et au Nord-Kivu, où sont signalés plus de 95 % des nouveaux cas d'Ebola.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159963",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/10-09-2026-WFP_DRC_Ebola_Truck_Support.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159962",
+   "title": "Conflits, épidémies, climat : l’ONU sollicite 37 milliards de dollars pour l’aide humanitaire en 2027",
+   "summary": "Face aux conflits, aux crises climatiques et aux épidémies, l’ONU et ses partenaires sollicitent 37 milliards de dollars pour financer l’aide humanitaire en 2027 à travers le monde. Cette enveloppe, en hausse de 4 milliards sur un an, vise à soutenir 148 millions de personnes dans 41 pays, à travers 29 plans d’intervention.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159962",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/29-09-2026-UNOCHA-Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159965",
+   "title": "Génocide des Rohingya : le Conseil de sécurité à l’épreuve du verdict de La Haye",
+   "summary": "Près de trois semaines après la condamnation du Myanmar pour génocide par la Cour internationale de justice, plusieurs hauts responsables de l'ONU appellent le Conseil de sécurité à traduire ce jugement en actes. Alors que les bombardements de la junte s’intensifient, les efforts diplomatiques régionaux peinent à enrayer la violence.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159965",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/25-08-2025-UNICEF-Rohingya-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159964",
+   "title": "Guterres dénonce un « assaut total » contre le droit humanitaire",
+   "summary": "Le monde est confronté à un « assaut total » contre le droit international humanitaire, les règles censées protéger les populations en temps de guerre. Le Secrétaire général de l’ONU, Antonio Guterres, a lancé lundi un avertissement face à la multiplication des violations de ces principes, dénonçant les attaques contre les civils et les travailleurs humanitaires ainsi que la destruction des infrastructures essentielles.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159964",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/08-04-2024-UNRWA-Gaza-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159939",
    "title": "Lac Baïkal : un observatoire du changement climatique",
@@ -107,62 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159949",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026-UNESCO-Congo-Brazzaville.jpg/image560x340cropped.jpg",
    "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159948",
-   "title": "« Venez tout de suite » : à Samarcande, un centre de crise aide les femmes à fuir la violence",
-   "summary": "À Samarcande, en Ouzbékistan, le centre Rahmdillik (« Compassion ») accueille depuis 30 ans des femmes qui fuient la violence. On leur offre un toit, une aide juridique et une formation. L'équipe les accompagne jusqu'à ce qu'elles reprennent pied.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159948",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_Samarkand_Rahmdillik%204.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159945",
-   "title": "Soudan : une attaque de drone vise une résidence accueillant du personnel humanitaire",
-   "summary": "Une attaque présumée de drone a visé une résidence humanitaire à Nyala, dans l’État du Darfour du Sud, au Soudan, alors que des membres du personnel des Nations Unies et d’organisations humanitaires s’y trouvaient, a dénoncé jeudi la coordinatrice résidente et humanitaire de l’ONU au Soudan. Cet incident intervient dans un contexte de recours croissant aux drones dans le conflit soudanais, avec des conséquences dévastatrices pour les populations civiles.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159945",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-04-2026-UNOCHA-Sudan-Darfur-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159946",
-   "title": "De la mer Noire au détroit d’Ormuz, les marins civils paient le prix des guerres",
-   "summary": "Des dizaines de milliers de marins ont été pris au piège en raison des conflits armés en 2026, tandis que la multiplication des attaques contre les navires marchands désorganise le commerce mondial. Réunis jeudi au Conseil de sécurité de l’ONU, plusieurs haut responsables ont appelé à renforcer la protection de ces travailleurs dont dépend l’approvisionnement d’une grande partie de l’humanité.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159946",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/09-08-2021_US-Navy_Somalia_piracy.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159944",
-   "title": "Climat : le super El Niño va continuer de bouleverser la planète",
-   "summary": "D’une intensité inédite depuis le début des relevés modernes, El Niño devrait atteindre son pic en décembre-janvier, mais ses effets continueront de se faire sentir au moins jusqu’en mars 2027, a averti jeudi l’ONU. Ce phénomène climatique, qui accentue le réchauffement et perturbe les régimes de précipitations, pourrait entraîner des sécheresses, des inondations et des épisodes de chaleur extrême dans de nombreuses régions du monde.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159944",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/27-08-2026-Adobe-Stock-drought.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159940",
-   "title": "De Baltimore au Tadjikistan, une jeune inventrice recycle les eaux grises en eau potable",
-   "summary": "En 2020, alors qu'elle était bénévole lors de distributions d'eau et de nourriture à Baltimore, aux États-Unis, Noemi Florea a été témoin d'une crise largement ignorée dans l'un des pays les plus riches du monde : des quartiers entiers n'avaient pas accès à l'eau potable.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159940",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159942",
-   "title": "A Bagdad, l’ONU appelle à sortir les victimes du terrorisme de l’oubli",
-   "summary": "Plus de 20 ans après l’attentat contre le siège des Nations Unies à Bagdad, la capitale iraquienne a accueilli, les 1er et 2 décembre, une conférence internationale consacrée aux victimes du terrorisme. Alors que leurs droits sont de mieux en mieux reconnus, l’accès à la justice, aux soins et aux réparations demeure, dans de nombreux pays, un parcours semé d’obstacles.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159942",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-06-2023_UNICEF_Iraq-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159941",
-   "title": "Océans : quatre champions de la protection des mers récompensés par l’ONU",
-   "summary": "Un petit État insulaire, une photographe, une organisation sportive et une biologiste marine : quatre acteurs engagés dans la protection des océans ont été distingués mercredi par les Nations Unies, qui leur ont décerné le titre de « Champions de la Terre 2026 ». À travers leurs initiatives, ils contribuent à préserver la biodiversité marine, à lutter contre la pollution et à mobiliser les populations face aux menaces qui pèsent sur les écosystèmes marins.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159941",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-UNEP-Cristina-Mittermeier.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
   }
  ]
 }

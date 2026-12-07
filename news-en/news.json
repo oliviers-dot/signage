@@ -1,9 +1,81 @@
 {
- "fetched_at": "2026-12-07T08:46:32.870Z",
+ "fetched_at": "2026-12-07T22:10:33.030Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168949",
+   "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+   "summary": "The Security Council will hear a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/03-03-2026-Unsplash-Iran-Tehran-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168950",
+   "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+   "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-08-2025-UNRWA-Gaza-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168947",
+   "title": "Live: Myanmar crisis in the spotlight",
+   "summary": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-05-2026-WFP-Myanmar-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168946",
+   "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+   "summary": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-2026_RCO_UNIC_Chaqra.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168945",
+   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights Commission said on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/28-01-2026_WFP_DRC.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168944",
+   "title": "Guterres: International humanitarian law under serious attack worldwide",
+   "summary": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_1.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168943",
+   "title": "Humanitarians seek $37 billion for aid operations in 2027",
+   "summary": "The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries next year as conflicts, disasters and disease outbreaks continue to drive up needs.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/29-09-2026-UNOCHA-Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168939",
+   "title": "Malawi: From surviving child marriage to running a business",
+   "summary": "In a small village in the Ntchisi district, about 90 minutes from Malawi’s capital of Lilongwe, 22-year-old Anesi gives a tour of her flourishing livestock business, something she thought was impossible five years ago.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168939",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026-Spotlight-Initiative-Malawi-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-06T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168942",
+   "title": "When harmony crosses borders",
+   "summary": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026-UNHCR-India-Ricky-Kej.jpg/image560x340cropped.jpg",
+   "published": "2026-12-06T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168941",
    "title": "Deadly fighting derails Ebola response in DR Congo",
@@ -14,7 +86,7 @@
   },
   {
    "id": "https://news.un.org/en/story/2026/12/1168940",
-   "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+   "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
    "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168940",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-indonesia-HIV.png/image560x340cropped.jpg",
@@ -30,8 +102,8 @@
   },
   {
    "id": "https://news.un.org/en/story/2026/12/1168937",
-   "title": "‘Paralysed’ Security Council stalls UN chief election",
-   "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
+   "title": "‘Paralysed’ Security Council stalls UN chief selection",
+   "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to select a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168937",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
    "published": "2026-12-05T12:00:00.000Z"
@@ -91,78 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_08.jpg/image560x340cropped.jpg",
    "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168924",
-   "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-   "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded in conflict-affected waters and shaken the trade that carries the world’s food and energy. At a high-level open debate under the presidential gavel of Liberia on Thursday, the Security Council is examining how to better protect civilian seafarers endangered by maritime conflict.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168924",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/16-04-2026-Unsplash-Malaysia-tanker.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168923",
-   "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-   "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/03-12-2026-sudan-OCHA-4.jpeg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168922",
-   "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
-   "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168922",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168921",
-   "title": "New plan centres persons with disabilities at heart of aid response",
-   "summary": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168921",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168912",
-   "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
-   "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168912",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/11-11-2026_UNESCO_Mexico-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168920",
-   "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-   "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026_FAO_Diet_Healthy.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168919",
-   "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-   "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168917",
-   "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-   "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies warn is getting worse by the week. Follow below for live coverage.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168916",
-   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-   "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
   }
  ]
 }
