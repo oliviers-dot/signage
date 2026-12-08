@@ -1,9 +1,49 @@
 {
- "fetched_at": "2026-12-08T07:49:24.852Z",
+ "fetched_at": "2026-12-08T20:19:54.768Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159970",
+   "title": "Ukraine : l’hiver de tous les dangers pour les enfants",
+   "summary": "Frappes de drones, bombardements des infrastructures énergétiques, coupures d’électricité et de chauffage : l’hiver qui s’annonce pourrait être le plus meurtrier pour les enfants ukrainiens depuis le début de l’invasion russe de grande ampleur en 2022. Alors que les attaques s’intensifient et que les températures chutent, des millions de personnes vivent sous la menace permanente des bombardements. « La peur règne dans tout le pays », alerte l’UNICEF.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159970",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/03-11-2026-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159974",
+   "title": "Iran : un an après le mouvement social contre la vie chère, la répression s’intensifie",
+   "summary": "A l’approche du premier anniversaire des manifestations déclenchées par la crise économique en Iran, le chef des droits humains des Nations Unies a dénoncé mardi le durcissement de la répression dans le pays. Au moins 770 personnes ont été exécutées depuis le début de l’année, tandis que l’inflation a atteint son plus haut niveau depuis huit décennies.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159974",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-06-2025_UN_Iran.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159971",
+   "title": "Est de la RDC : les violences fragilisent la riposte contre Ebola",
+   "summary": "Populations déplacées, soignants contraints de fuir, plus de 1.000 contacts perdus de vue : dans l’est de la République démocratique du Congo (RDC), l’insécurité compromet de plus en plus la lutte contre Ebola. Plusieurs zones sanitaires sont désormais quasiment coupées des équipes d’intervention. L’Organisation mondiale de la santé (OMS) redoute une recrudescence de l’épidémie dans des territoires où la situation semblait pourtant maîtrisée.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159971",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/07-12-2026-UNOCHA-DR-Congo-ebola.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159973",
+   "title": "Un quart de la planète privée d’eau potable : à Abou Dabi, l’ONU appelle à l'action",
+   "summary": "L’eau est au fondement de toute vie et chacun doit pouvoir y accéder, en tant que « moteur de développement, de justice et de paix ». C’est le message lancé mardi par le Secrétaire général de l’ONU, António Guterres, à l’ouverture de la Conférence des Nations Unies sur l’eau, organisée conjointement par les Émirats arabes unis et le Sénégal à Abou Dabi.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159973",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/07/21-07-26_UNICEF_India_Handpumps.jpeg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159972",
+   "title": "L’Afrique, nouvelle plaque tournante du narcotrafic mondial",
+   "summary": "Trois saisies de stupéfiants en l’espace de quelques semaines illustrent l’ampleur prise par le narcotrafic en Afrique. Longtemps considéré comme une zone de transit entre les grands marchés mondiaux de la drogue, le continent est devenu un centre de production, de consommation et de redistribution de stupéfiants.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159972",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2016/06/24736/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159968",
    "title": "« Pour nos enfants et petits-enfants » : au Mexique, des communautés affrontent le changement climatique",
@@ -123,46 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159954",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/13-07-2022-FAO-Ukraine-grain-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159952",
-   "title": "Gaza : les cas de méningite quadruplent, les nourrissons en première ligne",
-   "summary": "Les cas de méningite connaissent une forte hausse dans la bande de Gaza, où les conditions de vie désastreuses favorisent la propagation de la maladie, a alerté vendredi l’Organisation mondiale de la santé (OMS). Le nombre de cas présumés a été multiplié par quatre depuis la mi-octobre, les nourrissons étant particulièrement touchés.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159952",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNNews-Gaza-meningitis-3.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159947",
-   "title": "Libye : le prix Nansen récompense le combat à haut risque d’un défenseur des réfugiés",
-   "summary": "Le Haut-Commissariat des Nations Unies pour les réfugiés (HCR) a décerné, jeudi, sa plus haute distinction au Libyen Tarek Lamloum, qui dénonce depuis plus de 10 ans les exactions commises contre les migrants et les demandeurs d’asile dans son pays. Quatre autres figures de l’action humanitaire seront récompensées le 8 décembre à Genève, alors que la Convention relative au statut des réfugiés fête cette année ses 75 ans.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159947",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026-UNHCR-Tarek-Lamloum.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159951",
-   "title": "Gaza : les inondations aggravent la détresse des Palestiniens, alerte Guterres",
-   "summary": "Les intempéries qui frappent la bande de Gaza aggravent encore les conditions de vie déjà désastreuses de la population palestinienne. Plus de 2.800 abris ont été inondés ou endommagés par les dernières pluies et les vents violents, laissant des milliers de personnes exposées au froid et aux intempéries, a alerté jeudi le Secrétaire général de l’ONU, António Guterres.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159951",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_08.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159950",
-   "title": "L'ONU veut placer les personnes vivant avec un handicap au cœur de l'aide humanitaire",
-   "summary": "Les personnes vivant avec un handicap doivent être au cœur de l'action humanitaire. C'est le message lancé jeudi par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA), en présentant une nouvelle initiative pour leur inclusion, alors que les coupes budgétaires menacent l'aide aux plus vulnérables.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159950",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159949",
-   "title": "Fête viticole française, technique malienne de teinture et danse congolaise au patrimoine immatériel de l’humanité",
-   "summary": "La fête viticole du Biou d’Arbois en France, le Bôgôlan, une technique traditionnelle de teinture au Mali, et le Kiebe-Kiebe, une danse initiatique du Congo-Brazzaville : ces trois traditions figurent parmi les nouveaux éléments inscrits par l’UNESCO sur la Liste représentative du patrimoine culturel immatériel de l’humanité.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159949",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026-UNESCO-Congo-Brazzaville.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
   }
  ]
 }

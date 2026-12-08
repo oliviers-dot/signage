@@ -1,9 +1,73 @@
 {
- "fetched_at": "2026-12-08T07:49:24.831Z",
+ "fetched_at": "2026-12-08T20:19:54.749Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168962",
+   "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+   "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026_UNFPA_Afghanistan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168961",
+   "title": "Nearly 4 million Syrians return home two years after political transition",
+   "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168959",
+   "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+   "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/26-08-2026-UNOCHA-DR-Congo-ebola-07.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168958",
+   "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+   "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and how best to fight the growing scourge.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/20-06-2025-UNODC-Kenya.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168957",
+   "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+   "summary": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/03-11-2026-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168955",
+   "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+   "summary": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UN-Youth-Townhall-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168954",
+   "title": "Aiming Higher initiative increases education opportunities for young refugees",
+   "summary": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026_UNHCR_Aiming_Higher_Odile.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168952",
+   "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+   "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UN-Abu-Dhabi-UAE-water-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168951",
    "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
@@ -99,70 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168940",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-indonesia-HIV.png/image560x340cropped.jpg",
    "published": "2026-12-05T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168938",
-   "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
-   "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168938",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_UNICEF_Burundi_Refugees_Busuma_Children.jpg/image560x340cropped.jpg",
-   "published": "2026-12-05T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168937",
-   "title": "‘Paralysed’ Security Council stalls UN chief selection",
-   "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to select a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168937",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
-   "published": "2026-12-05T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168936",
-   "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-   "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168936",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_FAO_DRC.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168934",
-   "title": "Gaza: Suspected meningitis cases quadruple",
-   "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/13-08-2026-UNICEF-Gaza-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168932",
-   "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-   "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168931",
-   "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-   "summary": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Geneva.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168931",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026-UNHCR-Tarek-Lamloum-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168930",
-   "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-   "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168929",
-   "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
-   "summary": "Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168929",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
   }
  ]
 }

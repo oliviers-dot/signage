@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-08T07:49:24.871Z",
+ "fetched_at": "2026-12-08T20:19:54.789Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542263",
+   "title": "El mundo sigue lejos de garantizar el acceso universal al agua potable",
+   "summary": "Con 2100 millones de personas sin acceso a agua potable segura y 3400 millones sin servicios adecuados de saneamiento, la Conferencia de las Naciones Unidas sobre el Agua arrancó este martes en Abu Dabi con un llamamiento a acelerar las inversiones y la cooperación internacional. El cambio climático, los conflictos y la creciente demanda de agua, incluida la de los centros de datos de inteligencia artificial, agravan la crisis.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542263",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/07-12-2026-UN-Abu-Dhabi-UAE-water-04.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542261",
    "title": "La Asamblea General reafirma su apoyo a la «insustituible» agencia para los refugiados palestinos UNRWA",
@@ -154,14 +162,6 @@
    "summary": "Una nueva tragedia en África Occidental deja más de 100 muertos. Guterres: nuevo riesgo de hambruna en el Cuerno de África. La ONU condena los ataques contra iglesias en Cisjordania. La mexicana Cristina Mittermeier, galardonada por sus fotografías marinas.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542237",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/21-07-2026-Wikipedia-Mauritania.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542238",
-   "title": "Riesgo de una nueva hambruna en el Cuerno de África",
-   "summary": "Millones de personas en Sudán, Sudán del Sur y Somalia están al borde de una catástrofe alimentaria. Los conflictos armados, los fenómenos climáticos extremos y el encarecimiento de los alimentos agravan una crisis que amenaza con convertirse en hambruna, mientras disminuye la financiación para atenderla.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542238",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
    "published": "2026-12-02T12:00:00.000Z"
   }
  ]
