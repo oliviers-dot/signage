@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-07T22:10:33.054Z",
+ "fetched_at": "2026-12-08T07:49:24.871Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542261",
+   "title": "La Asamblea General reafirma su apoyo a la «insustituible» agencia para los refugiados palestinos UNRWA",
+   "summary": "El órgano más democrático de la ONU prorroga el mandato de la agencia por 148 votos a favor frente a los 11 en contra, entre ellos los de Israel, la potencia ocupante, EE. UU. y Argentina. La resolución, que exige a Israel levantar las restricciones a la UNRWA, llega con la agencia en números rojos: déficit crónico de financiación amenaza los servicios que sostienen a más de seis millones de refugiados palestinos desde hace 77 años.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542261",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-08-2025-UNRWA-Gaza-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542259",
+   "title": "El océano cubre el 70% del planeta, pero los países destinan menos del 1% de su inversión científica a estudiarlo",
+   "summary": "El océano regula el clima, proporciona alimentos y sostiene una economía que sería la quinta más grande del mundo si fuera un país. Sin embargo, la inversión en estudiarlo es insuficiente y los recursos científicos se concentran en unas pocas naciones. Un nuevo informe de la UNESCO alerta además de la persistencia de prácticas científicas neocoloniales que marginan a los investigadores de los países en desarrollo.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542259",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-05-2026-Ocean-Image-Bank-Philippines.jpg/image560x340cropped.jpg",
+   "published": "2026-12-07T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542257",
    "title": "Myanmar, patrimonio de América Latina, Ecuador, Perú… Las noticias del lunes",
@@ -146,22 +162,6 @@
    "summary": "Millones de personas en Sudán, Sudán del Sur y Somalia están al borde de una catástrofe alimentaria. Los conflictos armados, los fenómenos climáticos extremos y el encarecimiento de los alimentos agravan una crisis que amenaza con convertirse en hambruna, mientras disminuye la financiación para atenderla.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542238",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542236",
-   "title": "El lago Baikal, reflejo del convulso estado del clima",
-   "summary": "Una exposición en la ONU con exposición conmemora los 30 años desde la inscripción del Baikal, un lago con 25 millones de años, en la Lista del Patrimonio Mundial y su importancia a la hora de investigar las condiciones climáticas del planeta.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542236",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542235",
-   "title": "Una nueva tragedia marítima en África Occidental deja más de 100 muertos",
-   "summary": "Una patera que partió de Senegal rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542235",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
    "published": "2026-12-02T12:00:00.000Z"
   }
  ]
