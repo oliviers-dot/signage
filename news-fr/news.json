@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-09T04:57:47.062Z",
+ "fetched_at": "2026-12-09T18:53:11.326Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159982",
+   "title": "Mozambique : une nouvelle flambée de violences déplace des dizaines de milliers de personnes",
+   "summary": "Près de 55 000 personnes ont été contraintes de fuir leur domicile dans le nord du Mozambique entre le 28 novembre et le 7 décembre, à la suite d’une série d’attaques attribuées à des groupes armés non étatiques. Les violences, qui touchent plusieurs districts de la province de Cabo Delgado, ont également provoqué des déplacements vers les provinces voisines de Niassa et de Nampula, aggravant une situation humanitaire déjà précaire, alerte mercredi l'ONU.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159982",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/02-12-25-UNHCR-Mozambique-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159980",
+   "title": "Paludisme : les décès repartent à la hausse, la lutte menacée par le manque de financements",
+   "summary": "Le paludisme a fait 634.000 morts dans le monde en 2025, soit environ 6.000 de plus qu’en 2024, tandis que le nombre de cas a également progressé, atteignant 287 millions. Dans son dernier rapport publié mercredi, l’Organisation mondiale de la santé (OMS) met en garde contre un ralentissement, voire un recul, des progrès face à la maladie, sous l’effet conjugué des conflits, des chocs climatiques, de la résistance aux traitements et d’un déficit de financement de près de 6 milliards de dollars.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159980",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159984",
+   "title": "Un robinet plutôt que six heures de marche : le pari de Matt Damon",
+   "summary": "En Zambie, une écolière rêvait de devenir infirmière. Mais sans un puits à proximité de son village, elle aurait passé ses journées à marcher pour aller chercher de l’eau, au lieu d’aller en classe. Cette rencontre a profondément marqué l’acteur américain Matt Damon, qui a raconté son histoire mercredi à Abou Dabi, lors de la Conférence des Nations Unies sur l’eau. Cofondateur de l’organisation Water.org, il défend un nouveau modèle de financement destiné à faciliter l’accès à l’eau potable pour les populations les plus vulnérables.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159984",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/Embargoed%202/28-02-2023-UNICEF-Zambia-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159983",
+   "title": "Ebola en RDC : face à une épidémie hors de contrôle, l’OMS réclame six mois de trêve",
+   "summary": "Plus de 6 300 personnes ont succombé au virus Ebola en République démocratique du Congo depuis le mois de mai. Le chef de l’Organisation mondiale de la santé réclame une cessation des hostilités d’au moins six mois pour permettre aux équipes médicales d’enrayer une épidémie dont la propagation est désormais étroitement liée à la poursuite des combats.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159983",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/17-08-2026-UNOCHA-DR-Congo-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159977",
    "title": "L’enseignement supérieur, un horizon encore inaccessible pour 90 % des jeunes réfugiés",
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159939",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg",
    "published": "2026-12-06T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159961",
-   "title": "À l’ONU, les divisions entre grandes puissances bloquent la succession d’António Guterres",
-   "summary": "À moins d’un mois de la fin de son mandat, le Secrétaire général des Nations Unies a déploré, samedi, l’incapacité du Conseil de sécurité à s’entendre sur le nom de son successeur. En cause, selon lui, les fractures géopolitiques qui paralysent l’institution et fragilisent le droit international.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159961",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
-   "published": "2026-12-05T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159955",
-   "title": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie",
-   "summary": "Nour Khalifa a tout juste accouché la veille. Elle tient son nouveau-né dans ses bras, au milieu des eaux de pluie qui ont envahi la tente où elle vit avec ses enfants, dans un camp de déplacés à l’ouest de Gaza-ville.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159955",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-05T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159960",
-   "title": "Yémen : un premier convoi humanitaire de l’ONU se dirige vers Taëz encerclée",
-   "summary": "Un premier convoi humanitaire organisé par les Nations Unies depuis l’escalade des hostilités entre les rebelles houthistes et les forces progouvernementales au Yémen a quitté vendredi Aden en direction de Taëz, dans le sud-ouest du pays, s’est félicité un porte-parole du Secrétaire général de l’ONU.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159960",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/16-09-2026_IOM_Yemen.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159953",
-   "title": "Cannabis fumé : un lien possible avec certaines tumeurs du testicule",
-   "summary": "Fumer du cannabis sans tabac est « probablement cancérogène », selon une évaluation du Centre international de recherche sur le cancer (CIRC). Ce classement s’appuie sur des preuves solides concernant les mécanismes biologiques du cancer, ainsi que sur des données encore limitées en faveur d’un lien avec certaines tumeurs du testicule. Le risque individuel dépend du niveau et des modalités d’exposition.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159953",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/27-06-2022_Unsplash_cannabis-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
   }
  ]
 }

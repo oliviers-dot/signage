@@ -1,16 +1,32 @@
 {
- "fetched_at": "2026-12-09T04:57:47.070Z",
+ "fetched_at": "2026-12-09T18:53:11.337Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
   {
-   "id": "https://news.un.org/es/story/2026/12/1542264",
-   "title": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
-   "summary": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de la represión en Irán.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542264",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
+   "id": "https://news.un.org/es/story/2026/12/1542270",
+   "title": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",
+   "summary": "Expertos de las Naciones Unidas alertan sobre la vulneración de las garantías judiciales en los procesos colectivos contra presuntos miembros de pandillas en El Salvador. Advierten que nadie debería ser condenado únicamente por sus tatuajes, el lugar donde vive o sus vínculos familiares.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542270",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/10-01-2020_UNHCR_El-Salvador.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542269",
+   "title": "«Me vi reflejado en esa niña»: Matt Damon se suma al impulso de la ONU para el acceso universal al agua",
+   "summary": "El famoso actor norteamericano se suma a los esfuerzos del Banco Mundial por crear infraestructuras hídricas que faciliten el acceso del agua a los 2100 millones que aún no lo tienen, lo que impide su normal desarrollo.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542269",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026-UN-Matt-Damon.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542262",
+   "title": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
+   "summary": "En Tabasco, México, la UNESCO trabaja con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542262",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
   },
   {
    "id": "https://news.un.org/es/story/2026/12/1542266",
@@ -18,6 +34,14 @@
    "summary": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro del país, enfermeras y organizaciones locales trabajan con el apoyo de la ONU para salvar sus vidas.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542266",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542264",
+   "title": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
+   "summary": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de la represión en Irán.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542264",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
    "published": "2026-12-08T12:00:00.000Z"
   },
   {
@@ -138,30 +162,6 @@
    "summary": "El mundo utiliza más del doble de baterías que hace 15 años, pero no está suficientemente preparado para gestionar sus residuos. Un nuevo informe de la ONU revela el enorme potencial económico y ambiental de recuperar los minerales que contienen estos productos y advierte de importantes deficiencias en su gestión, particularmente en América Latina y el Caribe.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542246",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/12-06-2026-Adobe-lithium.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542245",
-   "title": "Del mar Negro al estrecho de Ormuz, los marinos civiles pagan el precio de las guerras",
-   "summary": "Miles de marinos han quedado atrapados por los conflictos armados en 2026, mientras que el aumento de los ataques contra buques mercantes desordena el comercio mundial. Varios funcionarios piden ante el Consejo de Seguridad reforzar la protección de estos trabajadores, de los que depende el abastecimiento de buena parte de la humanidad.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542245",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/09-08-2021_US-Navy_Somalia_piracy.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542242",
-   "title": "El Niño, Cisjordania, Ucrania, baterías… Las noticias del jueves",
-   "summary": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027. Cisjordania: Un abuelo muere tiroteado en su casa por un soldado israelí. Al menos 33 muertos y 217 heridos en tres días de ataques rusos con drones en Ucrania. El 43% de las baterías desechadas no llega a plantas de tratamiento adecuadas",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542242",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-07-2025-UNDP-Peru-agrobiodiversity-06.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542243",
-   "title": "Un nuevo plan coloca a las personas con discapacidad en el corazón de la respuesta humanitaria",
-   "summary": "Pese a los recortes de la ayuda humanitaria de Estados Unidos y otros países, la ONU asegura que no dará la espalda a las personas que ya enfrentan enormes barreras para obtener la ayuda y la protección que necesitan.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542243",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/06-11-2026-EducAid-Gaza-01.jpg/image560x340cropped.jpg",
    "published": "2026-12-03T12:00:00.000Z"
   }
  ]
