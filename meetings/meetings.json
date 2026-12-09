@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T17:01:58.872Z",
+ "fetched_at": "2026-12-09T02:39:10.675Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -183,23 +183,23 @@
      "link": "https://journal.un.org/en/meeting/Officials/f551895d-0882-4693-b340-48a26668c457/2026-12-09"
     },
     {
-     "id": "a787aaeb-07b4-45ff-85a0-3a96c47150ac",
-     "body": "General Assembly",
-     "bodyFull": "General Assembly",
-     "title": "50th plenary meeting",
-     "session": "Eighty-first session",
-     "room": "General Assembly Hall",
-     "roomCode": "GA",
+     "id": "b9798508-0fd3-4dec-8644-9e0191aeb826",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "Meeting (to be held via video-teleconference)",
+     "session": "",
+     "room": "Virtual meeting",
+     "roomCode": "",
      "from": "2026-12-09T10:00:00",
      "to": "2026-12-09T13:00:00",
      "showFrom": true,
-     "showTo": false,
+     "showTo": true,
      "intergov": true,
-     "closed": false,
+     "closed": true,
      "cancelled": false,
      "following": false,
      "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/a787aaeb-07b4-45ff-85a0-3a96c47150ac/2026-12-09"
+     "link": "https://journal.un.org/en/meeting/Officials/b9798508-0fd3-4dec-8644-9e0191aeb826/2026-12-09"
     },
     {
      "id": "c3d68ab0-589f-42cb-ab10-6f98a6a3b3e5",
