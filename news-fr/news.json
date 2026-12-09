@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-08T20:19:54.768Z",
+ "fetched_at": "2026-12-09T04:57:47.062Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159977",
+   "title": "L’enseignement supérieur, un horizon encore inaccessible pour 90 % des jeunes réfugiés",
+   "summary": "Seul un jeune réfugié sur dix dans le monde accède aujourd’hui à l’enseignement supérieur. Pour élargir ces perspectives, le Haut-Commissariat des Nations Unies pour les réfugiés (HCR) a lancé mardi à Genève une nouvelle initiative destinée à faciliter l’accès des jeunes déplacés aux universités, aux formations professionnelles et aux bourses d’études.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159977",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/2-4-2024_Kyrgyzstan_Refugee.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159978",
+   "title": "Haïti : une course contre la montre pour sauver les enfants de la malnutrition",
+   "summary": "Dans le centre d'Haïti, les violences armées et l'effondrement de l'économie aggravent la faim. Soutenues par le Fonds humanitaire pour Haïti, que gère le Bureau de la coordination des affaires humanitaires de l'ONU (OCHA), des infirmières se démènent pour prendre en charge des milliers d'enfants et de femmes enceintes souffrant de malnutrition.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159978",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-HAITI-MALNUTRITION.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159979",
+   "title": "Deux ans après la chute d’Al-Assad, la Syrie à l’épreuve de la justice",
+   "summary": "Les enquêteurs des Nations Unies qui ont documenté les crimes du régime de Bachar Al-Assad s’inquiètent de voir certaines de ses pratiques perdurer. Dans une déclaration publiée mardi, jour du deuxième anniversaire du renversement du dictateur syrien, ils alertent notamment sur les décès en détention, les violences intercommunautaires et le maintien en vigueur de lois contraires aux droits fondamentaux.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159979",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-2026-WFP-Syria.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159970",
    "title": "Ukraine : l’hiver de tous les dangers pour les enfants",
@@ -138,30 +162,6 @@
    "summary": "Fumer du cannabis sans tabac est « probablement cancérogène », selon une évaluation du Centre international de recherche sur le cancer (CIRC). Ce classement s’appuie sur des preuves solides concernant les mécanismes biologiques du cancer, ainsi que sur des données encore limitées en faveur d’un lien avec certaines tumeurs du testicule. Le risque individuel dépend du niveau et des modalités d’exposition.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159953",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/27-06-2022_Unsplash_cannabis-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159958",
-   "title": "Kiev sous les drones russes, l’ONU dénonce des attaques « inacceptables »",
-   "summary": "Les Nations Unies dénoncent une nouvelle intensification des frappes russes contre les grandes villes ukrainiennes, notamment Kiev, où les attaques de drones ont fait de nombreuses victimes civiles et endommagé des immeubles d’habitation, des bâtiments commerciaux et culturels ainsi que des infrastructures essentielles.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159958",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/23-11-2026-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159956",
-   "title": "Conférence d'Abou Dhabi sur l'eau : ce qui compte, « c’est ce que nous ferons après »",
-   "summary": "Les États qui participeront la semaine prochaine à la Conférence des Nations Unies sur l’eau, à Abou Dhabi, devront être prêts à prendre des engagements et à les traduire en actes à leur retour, estime le représentant permanent des Émirats arabes unis, pays co-organisateur de l’événement.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159956",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159954",
-   "title": "Engrais, carburants, El Niño : les menaces s’accumulent sur les récoltes de 2027",
-   "summary": "Alors que les prix alimentaires mondiaux ont reculé en novembre, la hausse des coûts de production agricole et la menace d’un puissant épisode El Niño assombrissent les perspectives pour 2027. L’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) s’inquiète des conséquences sur les semis de blé dans plusieurs grands pays producteurs.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159954",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/13-07-2022-FAO-Ukraine-grain-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-04T12:00:00.000Z"
   }
  ]

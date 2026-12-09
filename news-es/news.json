@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-08T20:19:54.789Z",
+ "fetched_at": "2026-12-09T04:57:47.070Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542264",
+   "title": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
+   "summary": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de la represión en Irán.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542264",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542266",
+   "title": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
+   "summary": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro del país, enfermeras y organizaciones locales trabajan con el apoyo de la ONU para salvar sus vidas.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542266",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542265",
+   "title": "Tratan a pacientes de ébola bajo fuego de las armas en la República Democrática del Congo",
+   "summary": "La doctora Catherine Smallwood, de la OMS, resume desde Beni el peor brote de ébola de la historia del Congo, con casi 13 000 casos y más de 6000 muertes desde mayo. La respuesta: 3600 recuperados, 30 000 contactos vigilados a diario. Pero esa respuesta se libra ahora entre combates, lo que deja sanitarios asesinados, centros médicos incendiados y siete zonas sanitarias cortadas por grupos armados.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542265",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026_UNICEF_DRC_Ebola_Children.jpg/image560x340cropped.jpg",
+   "published": "2026-12-08T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542263",
    "title": "El mundo sigue lejos de garantizar el acceso universal al agua potable",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542243",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/06-11-2026-EducAid-Gaza-01.jpg/image560x340cropped.jpg",
    "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542241",
-   "title": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027",
-   "summary": "El mundo acaba de registrar diez días consecutivos con temperaturas medias superiores en más de 2°C a los niveles preindustriales. La excepcionalidad de el Niño “va a hacer daño”, aseguran los científicos. América Latina y el Caribe ya sufre sequías, inundaciones y escasez de agua que amenazan las cosechas, podrían encarecer los alimentos y comprometer el suministro de energía.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542241",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542240",
-   "title": "Yemen: la escalada de los combates aboca al país a una catástrofe humanitaria",
-   "summary": "La reanudación de los enfrentamientos entre los hutíes y las fuerzas gubernamentales ha puesto fin a cuatro años de relativa calma en Yemen. Desde agosto, más de 380.000 personas se han visto obligadas a abandonar sus hogares, mientras más de 18 millones padecen inseguridad alimentaria aguda. El enviado especial de la ONU advierte del riesgo de que se prolongue el conflicto y se alejen las posibilidades de una solución política.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542240",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-UNOCHA-Yemen-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542237",
-   "title": "Tragedia en el Atlántico, hambruna en África, Cisjordania, conservación marina… Las noticias del miércoles",
-   "summary": "Una nueva tragedia en África Occidental deja más de 100 muertos. Guterres: nuevo riesgo de hambruna en el Cuerno de África. La ONU condena los ataques contra iglesias en Cisjordania. La mexicana Cristina Mittermeier, galardonada por sus fotografías marinas.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542237",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/21-07-2026-Wikipedia-Mauritania.jpg/image560x340cropped.jpg",
-   "published": "2026-12-02T12:00:00.000Z"
   }
  ]
 }
