@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-09T18:53:11.337Z",
+ "fetched_at": "2026-12-10T08:15:15.224Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542276",
+   "title": "La inseguridad es el mayor obstáculo para controlar la epidemia de ébola en la RD Congo",
+   "summary": "En las cuatro provincias de la República Democrática del Congo afectadas por el ébola donde no hay violencia se ha conseguido detener la transmisión del virus. En las otras cuatro, la epidemia continúa. Ante el riesgo de que la enfermedad se propague a otros países, la Organización Mundial de la Salud pide al Consejo de Seguridad que impulse treguas de al menos seis meses.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542276",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542271",
+   "title": "Derechos humanos, dengue y chikunguña, marineros, El Salvador… Las noticias del miércoles",
+   "summary": "Türk alerta del retroceso en la protección de los derechos humanos. El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas. La ONU exige proteger a los marineros de los ataques en zonas de guerra. El Salvador: Expertos alertan de que los juicios masivos contra presuntos pandilleros vulneran el derecho a un proceso justo.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542271",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/01-09-2026-UNICEF-Cambodia-SEA-04.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542274",
+   "title": "El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas",
+   "summary": "Las sequías y las inundaciones asociadas a El Niño pueden favorecer la proliferación de mosquitos. La agencia de salud de la ONU en la región insta a los países a reforzar las medidas de prevención ante el repunte del dengue en la región andina y la reaparición del chikunguña en zonas de Centroamérica.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542274",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-07-2024-NIAID-mosquito-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542273",
+   "title": "Los “Zapatos Rojos” de Chauvet representan la ausencia que deja el feminicidio, pero también el amor y la esperanza",
+   "summary": "Nathalie Minard",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542273",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_Women_Mexico_Feminicidios.png/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542270",
    "title": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542251",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/15-11-2021_UNICEF_HIV-syphilis-test.jpg/image560x340cropped.jpg",
    "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542249",
-   "title": "Meningitis en Gaza, Honduras, cannabis, precios de los alimentos… Las noticias del viernes",
-   "summary": "La meningitis se multiplica por cuatro en Gaza y afecta sobre todo a bebés. Orlando Bloom alerta sobre la violencia que amenaza a la infancia en Honduras. La OMS clasifica el cannabis fumado como “probablemente cancerígeno” para los seres humanos. Los precios mundiales de los alimentos bajan un 1,3% en noviembre.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542249",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542248",
-   "title": "Somalia: El Niño agrava las inundaciones y se disparan los casos sospechosos de cólera",
-   "summary": "Además de El Niño, la dejación de la ayuda humanitaria por los países donantes está causando estragos en la salud y la supervivencia de los somalíes, con hambre, enfermedades y desplazamiento.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542248",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542247",
-   "title": "Nacido entre las inundaciones de Gaza: la ONU pide eliminar las barreras a la ayuda",
-   "summary": "Más de 150.000 tiendas de campaña esperan entrar en Gaza para socorrer a una población, que tras tres años de guerra y un acuerdo de alto el fuego, sigue sufriendo no solo los bombardeos de Israel, sino también las inclemencias del tiempo, debido a que las autoridades de la potencia ocupante no permiten la entrada de ayuda humanitaria o lo hacen a cuenta gotas.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542247",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542246",
-   "title": "El reciclaje de baterías: una oportunidad de 32.000 millones de dólares para proteger el planeta",
-   "summary": "El mundo utiliza más del doble de baterías que hace 15 años, pero no está suficientemente preparado para gestionar sus residuos. Un nuevo informe de la ONU revela el enorme potencial económico y ambiental de recuperar los minerales que contienen estos productos y advierte de importantes deficiencias en su gestión, particularmente en América Latina y el Caribe.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542246",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/12-06-2026-Adobe-lithium.jpg/image560x340cropped.jpg",
-   "published": "2026-12-03T12:00:00.000Z"
   }
  ]
 }

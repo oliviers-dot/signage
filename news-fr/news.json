@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-09T18:53:11.326Z",
+ "fetched_at": "2026-12-10T08:15:15.208Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159987",
+   "title": "En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l’invasion russe",
+   "summary": "Le nombre de civils tués ou blessés dans les territoires contrôlés par Kiev a bondi de 76 % en un an, selon un nouveau rapport des Nations Unies publié mercredi. La multiplication des attaques de drones et des bombardements, conjuguée à l’intensification des frappes contre les infrastructures énergétiques, fait craindre un hiver particulièrement éprouvant pour la population.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159987",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026-UNOCHA-Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159981",
+   "title": "Du Soudan à l’Ukraine, l’ONU alerte sur l’aggravation des violences contre les civils",
+   "summary": "À la veille de la journée internationale des droits de l’homme, le chef des droits humains à l'ONU dénonce l’intensification des violences dans plusieurs zones de conflit. Au Soudan, en particulier, la sophistication croissante des drones fait craindre une escalade comparable à celle observée en Ukraine.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159981",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/08-09-2026_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-09T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159982",
    "title": "Mozambique : une nouvelle flambée de violences déplace des dizaines de milliers de personnes",
@@ -147,22 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159965",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/25-08-2025-UNICEF-Rohingya-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-07T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159964",
-   "title": "Guterres dénonce un « assaut total » contre le droit humanitaire",
-   "summary": "Le monde est confronté à un « assaut total » contre le droit international humanitaire, les règles censées protéger les populations en temps de guerre. Le Secrétaire général de l’ONU, Antonio Guterres, a lancé lundi un avertissement face à la multiplication des violations de ces principes, dénonçant les attaques contre les civils et les travailleurs humanitaires ainsi que la destruction des infrastructures essentielles.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159964",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/08-04-2024-UNRWA-Gaza-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-07T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159939",
-   "title": "Lac Baïkal : un observatoire du changement climatique",
-   "summary": "Le lac Baïkal, véritable mer intérieure dans le sud de la Sibérie, s’invite à des milliers de kilomètres de ses rives, au siège new-yorkais des Nations Unies. Une exposition artistique consacrée au plus profond et plus ancien lac du monde, qui renferme à lui seul près d’un cinquième des réserves d’eau douce lacustre de la planète, met en lumière la singularité de son écosystème et les bouleversements que lui impose le dérèglement climatique.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159939",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg",
-   "published": "2026-12-06T12:00:00.000Z"
   }
  ]
 }
