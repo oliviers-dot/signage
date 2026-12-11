@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-10T08:15:15.224Z",
+ "fetched_at": "2026-12-11T01:49:32.080Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542281",
+   "title": "La Conferencia sobre el agua logra compromisos por valor de 53.000 millones",
+   "summary": "La reunión con el objetivo de facilitar el acceso universal al líquido elemento y que cierra hoy sus puertas, logra consigue además la creación de nuevas colaboraciones e importantes nuevas iniciativas.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542281",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2015/08/22442/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542280",
+   "title": "En Afganistán, las mujeres son relegadas al encierro tras cinco años de régimen talibán",
+   "summary": "Alrededor de la mitad de las mujeres entrevistadas por ONU Mujeres en Afganistán sale de casa como máximo dos veces al mes y casi tres de cada cuatro se sienten inseguras de hacerlo solas. Las restricciones de los talibanes no solo les impiden estudiar, trabajar y participar en la vida pública, sino que también ponen en peligro su acceso a la atención médica y a la ayuda humanitaria.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542280",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542277",
+   "title": "Myanmar: la pobreza fuerza a las familias a cultivar opio",
+   "summary": "Para muchas familias en las remotas regiones montañosas, el cultivo del opio es menos para ganar dinero que para tener algo que comer.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542277",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/03-12-2025-UNODC-Myanmar-opium-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542276",
    "title": "La inseguridad es el mayor obstáculo para controlar la epidemia de ébola en la RD Congo",
@@ -55,7 +79,7 @@
   {
    "id": "https://news.un.org/es/story/2026/12/1542262",
    "title": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
-   "summary": "En Tabasco, México, la UNESCO trabaja con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
+   "summary": "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542262",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg",
    "published": "2026-12-09T12:00:00.000Z"
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542234",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
    "published": "2026-12-06T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542255",
-   "title": "La parálisis del Consejo de Seguridad retrasa la elección del próximo Secretario General de la ONU",
-   "summary": "Las divisiones entre las grandes potencias han paralizado al Consejo de Seguridad y dificultan la elección del próximo Secretario General de la ONU, advierte António Guterres. A pocas semanas de concluir su mandato, el titular de las Naciones Unidas insiste en que su sucesor debe ser independiente y señala la falta de acción frente al cambio climático como su mayor pesar.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542255",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
-   "published": "2026-12-05T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542253",
-   "title": "¡Cuidado! Su chocolate puede llevar un metal venenoso: el cadmio",
-   "summary": "La próxima tableta que coma puede llevar una pizca de veneno: el árbol del cacao absorbe del suelo el cadmio, un metal pesado tóxico, y lo acumula en sus granos. Con solo el 34 % de los suelos de América Latina en un estado saludable, la ONU advierte que superar los límites de la UE podría costar 4500 millones de dólares al año a productores que sostienen el 90 % del cacao regional. Su receta: tratar el suelo como lo que es, la base de todo.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542253",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/27-04-2022-haiti-cacao.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542251",
-   "title": "La sífilis no frena en las Américas: 3,6 millones de nuevas infecciones en 2025, un 21 % más que en 2022",
-   "summary": "El 86 % de los casos se concentra en América Latina y el Caribe, donde uno de cada cinco embarazos carece de los servicios para prevenir la transmisión congénita: 61000 bebés infectados en 2025, nueve veces el umbral de eliminación. La enfermedad es prevenible y evitable.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542251",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/15-11-2021_UNICEF_HIV-syphilis-test.jpg/image560x340cropped.jpg",
-   "published": "2026-12-04T12:00:00.000Z"
   }
  ]
 }

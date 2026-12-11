@@ -1,9 +1,65 @@
 {
- "fetched_at": "2026-12-10T08:15:15.208Z",
+ "fetched_at": "2026-12-11T01:49:32.051Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159993",
+   "title": "Génocide : l’ONU alerte sur les nouveaux risques liés aux conflits et à l’IA",
+   "summary": "Face à la multiplication des conflits armés, à la montée des discours de haine et aux risques liés à l’intelligence artificielle (IA), la prévention du génocide doit devenir une priorité internationale, a averti un haut responsable des Nations Unies, appelant les États à investir davantage dans les mécanismes d’alerte précoce et à défendre le droit international.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159993",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/06-07-2026-UN-Srebrenica-memorial-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159994",
+   "title": "Guerre en Ukraine : l’ONU tente de préserver les routes du blé en mer Noire",
+   "summary": "Face à la multiplication des attaques contre les navires et infrastructures portuaires en mer Noire, l'ONU explore la possibilité d’instaurer un mécanisme de sécurisation des échanges commerciaux des belligérants. Après avoir consulté les autorités ukrainiennes, l’organisation espère engager des discussions similaires avec Moscou. Les deux pays en guerre assurent à eux seuls près d’un tiers des exportations mondiales de blé.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159994",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/20-03-2023-UNODC-BSGI-inspect-team-04.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159992",
+   "title": "Eau : après les promesses, l’ONU met les gouvernements au défi d’agir",
+   "summary": "Pour de nombreux ministres réunis cette semaine à Abou Dabi, la pénurie d’eau est un enjeu politique inscrit dans les rapports officiels. Pour Pemmy Majodina, ministre sud-africaine de l’Eau et de l’Assainissement, c’est une réalité vécue depuis l’enfance, que son village natal continue de subir. Son témoignage a illustré l’urgence de passer des engagements aux réalisations concrètes, à la clôture de la Conférence des Nations Unies sur l’eau, jeudi.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159992",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/20-10-2026_UNICEF_Ethiopia_Rawda_Clean_Water.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159988",
+   "title": "Le Soudan du Sud de nouveau menacé par la famine",
+   "summary": "Plus de la moitié de la population sud-soudanaise pourrait être confrontée à une grave insécurité alimentaire entre avril et juillet 2027. Alors que les violences s’intensifient, que les aléas climatiques compromettent les récoltes et que l’aide humanitaire recule, trois agences des Nations Unies alertent sur un risque de famine dans huit zones du pays.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159988",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/11-09-2019_UNICEF-UN0333435_SSudan-Malnutrition.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159989",
+   "title": "Myanmar : les cultures d’opium explosent sur fond de guerre",
+   "summary": "Les cultures de pavot à opium ont progressé de 9 % en un an au Myanmar, atteignant 58.100 hectares en 2026, leur plus haut niveau depuis 2003. Selon un rapport des Nations Unies, l’intensification du conflit et les déplacements de population poussent de plus en plus de ménages ruraux à dépendre de cette culture pour assurer leur subsistance.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159989",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/12-12-2023-UNODC-opium-poppy.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159990",
+   "title": "Guerres, faim, catastrophes : l’UNICEF a besoin de 7,6 milliards pour aider les enfants",
+   "summary": "Le Fonds des Nations Unies pour l’enfance (UNICEF) a lancé jeudi un appel de fonds de 7,63 milliards de dollars pour venir en aide à 73 millions d’enfants en 2027, parmi les 203 millions qui devraient avoir besoin d’une assistance humanitaire dans le monde.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159990",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Myanmar.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159991",
+   "title": "En Afghanistan, la mise à l’écart des femmes menace la survie du pays",
+   "summary": "Cinq ans après le retour au pouvoir des talibans, les restrictions imposées aux Afghanes compromettent le fonctionnement des services essentiels et l’acheminement de l’aide humanitaire. Les Nations Unies alertent sur la fragilité d’un pays où plus de 19 millions de personnes risquent de souffrir de la faim cet hiver.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159991",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159987",
    "title": "En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l’invasion russe",
@@ -107,62 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159973",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/07/21-07-26_UNICEF_India_Handpumps.jpeg/image560x340cropped.jpg",
    "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159972",
-   "title": "L’Afrique, nouvelle plaque tournante du narcotrafic mondial",
-   "summary": "Trois saisies de stupéfiants en l’espace de quelques semaines illustrent l’ampleur prise par le narcotrafic en Afrique. Longtemps considéré comme une zone de transit entre les grands marchés mondiaux de la drogue, le continent est devenu un centre de production, de consommation et de redistribution de stupéfiants.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159972",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2016/06/24736/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159968",
-   "title": "« Pour nos enfants et petits-enfants » : au Mexique, des communautés affrontent le changement climatique",
-   "summary": "Dans l'État de Tabasco, au Mexique, des communautés locales restaurent les écosystèmes côtiers afin de renforcer leur résilience et de réduire les risques de catastrophe.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159968",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/11-11-2026_UNESCO_Mexico-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-07T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159966",
-   "title": "Nucléaire iranien : le Conseil de sécurité toujours enlisé dans la querelle des sanctions",
-   "summary": "Plus d’un an après le rétablissement des sanctions internationales contre l’Iran, dont Moscou et Pékin contestent la légalité, le Conseil de sécurité de l’ONU peine à en assurer l’application. Dans le même temps, les inspecteurs internationaux restent privés d’accès aux installations nucléaires iraniennes les plus sensibles, sans pouvoir établir ce qu’il est advenu des stocks d’uranium hautement enrichi.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159966",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2015/04/21544/image560x340cropped.jpg",
-   "published": "2026-12-07T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159967",
-   "title": "Liban : rentrer chez soi ne signifie pas encore pouvoir reconstruire sa vie",
-   "summary": "Dans le sud du Liban, les salles de classe se remplissent à nouveau, malgré les murs éventrés par les bombardements. À Zawtar al-Gharbiyeh, les écoliers sont impatients de rattraper les cours perdus pendant la guerre entre le Hezbollah et Israël. Mais derrière ce retour à une apparente normalité, des milliers de familles restent confrontées aux destructions, au manque de services essentiels et à l’incertitude.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159967",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-2026_RCO_UNIC_Chaqra.jpg/image560x340cropped.jpg",
-   "published": "2026-12-07T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159963",
-   "title": "Ebola en RDC : l’ONU réclame un cessez-le-feu face aux violences",
-   "summary": "L’intensification des violences dans l’est de la République démocratique du Congo (RDC) menace directement la riposte contre l’épidémie d’Ebola. L’Organisation mondiale de la santé (OMS) appelle à un « cessez-le-feu immédiat », alors que les affrontements entravent les opérations sanitaires en Ituri, dans le Haut-Uélé et au Nord-Kivu, où sont signalés plus de 95 % des nouveaux cas d'Ebola.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159963",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/10-09-2026-WFP_DRC_Ebola_Truck_Support.jpg/image560x340cropped.jpg",
-   "published": "2026-12-07T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159962",
-   "title": "Conflits, épidémies, climat : l’ONU sollicite 37 milliards de dollars pour l’aide humanitaire en 2027",
-   "summary": "Face aux conflits, aux crises climatiques et aux épidémies, l’ONU et ses partenaires sollicitent 37 milliards de dollars pour financer l’aide humanitaire en 2027 à travers le monde. Cette enveloppe, en hausse de 4 milliards sur un an, vise à soutenir 148 millions de personnes dans 41 pays, à travers 29 plans d’intervention.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159962",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/29-09-2026-UNOCHA-Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-07T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159965",
-   "title": "Génocide des Rohingya : le Conseil de sécurité à l’épreuve du verdict de La Haye",
-   "summary": "Près de trois semaines après la condamnation du Myanmar pour génocide par la Cour internationale de justice, plusieurs hauts responsables de l'ONU appellent le Conseil de sécurité à traduire ce jugement en actes. Alors que les bombardements de la junte s’intensifient, les efforts diplomatiques régionaux peinent à enrayer la violence.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159965",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/25-08-2025-UNICEF-Rohingya-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-07T12:00:00.000Z"
   }
  ]
 }
