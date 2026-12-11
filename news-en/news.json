@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-11T01:49:32.027Z",
+ "fetched_at": "2026-12-11T18:02:21.939Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168984",
+   "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+   "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during mass-casualty events.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-UNICEF-Ukraine-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168983",
    "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
@@ -22,7 +30,7 @@
   },
   {
    "id": "https://news.un.org/en/story/2026/12/1168981",
-   "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+   "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
    "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six structures since last evening, including three war-damaged buildings.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168981",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image560x340cropped.jpg",
@@ -151,17 +159,9 @@
   {
    "id": "https://news.un.org/en/story/2026/12/1168961",
    "title": "Nearly 4 million Syrians return home two years after political transition",
-   "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+   "summary": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168959",
-   "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-   "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/26-08-2026-UNOCHA-DR-Congo-ebola-07.jpg/image560x340cropped.jpg",
    "published": "2026-12-08T12:00:00.000Z"
   }
  ]

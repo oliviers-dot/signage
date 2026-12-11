@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-11T01:49:32.080Z",
+ "fetched_at": "2026-12-11T18:02:21.957Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542283",
+   "title": "Jineth Bedoya: Cuando violentas a una comunicadora, le quitas la posibilidad a una comunidad de que pueda informarse",
+   "summary": "La periodista colombiana Jineth Bedoya urge a la sociedad a respetar a las mujeres que deciden alzar la voz.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542283",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_2.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542279",
+   "title": "Seguridad alimentaria, opio, explotación reproductiva, derechos humanos… Las noticias del jueves",
+   "summary": "Ocho riesgos marcarán el futuro de la seguridad alimentaria. Myanmar registra la mayor superficie de cultivo de opio en 23 años. Nepal: una experta denuncia la explotación reproductiva de tres menores. El derecho internacional sufre \"el mayor ataque hasta ahora\", advierten expertos.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542279",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/04-05-2026-Unsplash-plastic.jpg/image560x340cropped.jpg",
+   "published": "2026-12-10T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542281",
    "title": "La Conferencia sobre el agua logra compromisos por valor de 53.000 millones",
@@ -55,7 +71,7 @@
   {
    "id": "https://news.un.org/es/story/2026/12/1542273",
    "title": "Los “Zapatos Rojos” de Chauvet representan la ausencia que deja el feminicidio, pero también el amor y la esperanza",
-   "summary": "Nathalie Minard",
+   "summary": "La artista mexicana convirtió el feminicidio de su hermana en el origen de una obra colectiva que, desde el 2009, ha llegado a 27 países a través de más de 600 instalaciones. Mediante zapatos donados y pintados por ciudadanos, “Zapatos Rojos” mantiene viva la memoria de las mujeres asesinadas y reclama medidas efectivas para erradicar la violencia de género.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542273",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_Women_Mexico_Feminicidios.png/image560x340cropped.jpg",
    "published": "2026-12-09T12:00:00.000Z"
@@ -147,22 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542258",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/20-08-2026-WFP-Gaza-nutrition-01.jpg/image560x340cropped.jpg",
    "published": "2026-12-07T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542256",
-   "title": "América Latina, en busca de su patrimonio perdido",
-   "summary": "América Latina y el Caribe ha recuperado más de 37.000 bienes culturales entre 2015 y 2023, y con ellos, parte de su historia e identidad. Según un informe pionero de la UNESCO, México y Perú concentran dos tercios de las piezas recuperadas. Sin embargo, parte del patrimonio de la región sigue vendiéndose ilegalmente en casas de subastas y plataformas de internet.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542256",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_Adobe_Colombia.jpg/image560x340cropped.jpg",
-   "published": "2026-12-07T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542234",
-   "title": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua",
-   "summary": "Líderes, expertos y ONG se reunirán del 8 al 10 de diciembre en Abu Dabi, en la tercera Conferencia del Agua de la ONU, coorganizada con Senegal. La urgencia es real: 2100 millones de personas carecen de agua potable segura, 3400 millones carecen de saneamiento.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542234",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-06T12:00:00.000Z"
   }
  ]
 }
