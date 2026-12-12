@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T11:43:59.131Z",
+ "fetched_at": "2026-12-12T04:34:20.081Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -191,7 +191,7 @@
      "showTo": false,
      "intergov": true,
      "closed": true,
-     "cancelled": false,
+     "cancelled": true,
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/8e194d5d-8bad-4e74-8a21-26eb594ce78e/2026-12-11"
@@ -278,6 +278,25 @@
      "link": "https://journal.un.org/en/meeting/Officials/6d15f640-4696-4dcf-8f8c-4df6a1528bf7/2026-12-14"
     },
     {
+     "id": "c9d12060-3cd3-4f07-9613-d358226f41d6",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "Meeting (also with virtual participation)",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-14T10:00:00",
+     "to": "2026-12-14T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/c9d12060-3cd3-4f07-9613-d358226f41d6/2026-12-14"
+    },
+    {
      "id": "285ae27f-fc77-468d-be2f-1c21d83125ee",
      "body": "Fifth Committee",
      "bodyFull": "Fifth Committee",
@@ -335,6 +354,25 @@
      "link": "https://journal.un.org/en/meeting/Officials/01a2578f-cb16-7665-be14-6877098b85fb/2026-12-14"
     },
     {
+     "id": "bce872fc-62df-4cb8-9aeb-2383d0e25173",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "Meeting (also with virtual participation)",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-14T15:00:00",
+     "to": "2026-12-14T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/bce872fc-62df-4cb8-9aeb-2383d0e25173/2026-12-14"
+    },
+    {
      "id": "922b60b4-86df-4bef-9a97-f25ee9e5408b",
      "body": "Fifth Committee",
      "bodyFull": "Fifth Committee",
@@ -352,25 +390,6 @@
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/922b60b4-86df-4bef-9a97-f25ee9e5408b/2026-12-14"
-    },
-    {
-     "id": "ac321986-1a31-495c-a684-36705be4ceb1",
-     "body": "General Assembly",
-     "bodyFull": "General Assembly",
-     "title": "52nd plenary meeting",
-     "session": "Eighty-first session",
-     "room": "General Assembly Hall",
-     "roomCode": "GA",
-     "from": "2026-12-14T15:00:00",
-     "to": "2026-12-14T18:00:00",
-     "showFrom": true,
-     "showTo": false,
-     "intergov": true,
-     "closed": false,
-     "cancelled": false,
-     "following": false,
-     "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/ac321986-1a31-495c-a684-36705be4ceb1/2026-12-14"
     }
    ]
   }
