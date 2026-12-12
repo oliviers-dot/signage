@@ -117,7 +117,10 @@ const SCREENS = [
   { name: 'Quiz de los Objetivos (ES)', desc: 'Le quiz en espagnol.', url: `${BASE}/signage/quiz-es/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/quiz.json', status: undataStatus },
   { name: 'Pendant que vous lisez ceci… (FR)', desc: 'Six compteurs qui partent de zéro : naissances, CO₂, internautes, eau, électricité, forêt.', url: `${BASE}/signage/counters-fr/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/counters.js', status: undataStatus },
   { name: 'While you read this… (EN)', desc: 'Les compteurs en anglais.', url: `${BASE}/signage/counters-en/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/counters.js', status: undataStatus },
-  { name: 'Mientras lees esto… (ES)', desc: 'Les compteurs en espagnol.', url: `${BASE}/signage/counters-es/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/counters.js', status: undataStatus }
+  { name: 'Mientras lees esto… (ES)', desc: 'Les compteurs en espagnol.', url: `${BASE}/signage/counters-es/`, editor: 'https://github.com/oliviers-dot/signage/blob/main/counters.js', status: undataStatus },
+  { name: 'Focus région (FR)', desc: 'Une région du monde en 60 secondes : carte animée, population, puis espérance de vie, électricité, Internet, femmes au parlement et forêts, avec les pays en tête et en queue.', url: `${BASE}/signage/region-fr/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/regions.json', status: regionsStatus },
+  { name: 'Regional focus (EN)', desc: 'Focus région en anglais.', url: `${BASE}/signage/region-en/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/regions.json', status: regionsStatus },
+  { name: 'Enfoque regional (ES)', desc: 'Focus région en espagnol.', url: `${BASE}/signage/region-es/`, editor: 'https://github.com/oliviers-dot/signage/edit/main/regions.json', status: regionsStatus }
 ];
 
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
@@ -156,6 +159,14 @@ async function newsStatus(folder) {
   } catch (_) { return ['err', 'Fichier news.json introuvable']; }
 }
 
+async function regionsStatus() {
+  try {
+    const d = await getJSON(`${BASE}/signage/regions-data.json`);
+    const n = Object.keys(d.regions || {}).length;
+    const when = new Date(d.fetched_at);
+    return [n ? 'ok' : 'warn', `${n} régions UN Data Commons, lues le ${when.toLocaleDateString('fr-FR')}`];
+  } catch (_) { return ['err', 'Fichier regions-data.json introuvable']; }
+}
 async function undataStatus() {
   try {
     const d = await getJSON(`${BASE}/signage/undata.json`);
