@@ -1,9 +1,49 @@
 {
- "fetched_at": "2026-12-11T18:02:21.939Z",
+ "fetched_at": "2026-12-12T09:28:09.322Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168992",
+   "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+   "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168993",
+   "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+   "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-UNOCHA-Haiti-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168990",
+   "title": "Security Council LIVE: Syria’s fragile progress",
+   "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-04-2025-UNOCHA-Syria-11.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168991",
+   "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+   "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-WHO-DR-Congo-ebola-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168985",
+   "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+   "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-CAR-UNOCA.webp/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168984",
    "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
@@ -123,46 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/11-06-2026-MONUSCO-DR-Congo.jpg/image560x340cropped.jpg",
    "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168965",
-   "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
-   "summary": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168965",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168964",
-   "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-   "summary": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168964",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026-UN-Matt-Damon.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168963",
-   "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-   "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of Humanitarian Affairs (OCHA) told journalists in New York on Tuesday, briefing from the country’s capital Mogadishu.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNICEF-Somalia.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168962",
-   "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-   "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168962",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026_UNFPA_Afghanistan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168961",
-   "title": "Nearly 4 million Syrians return home two years after political transition",
-   "summary": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
   }
  ]
 }

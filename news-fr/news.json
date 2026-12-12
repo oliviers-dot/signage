@@ -1,9 +1,49 @@
 {
- "fetched_at": "2026-12-11T18:02:21.950Z",
+ "fetched_at": "2026-12-12T09:28:09.344Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160000",
+   "title": "Soudan : le Conseil de sécurité reconduit les sanctions, faute d’accord sur leur élargissement",
+   "summary": "Les armes utilisées au Soudan sont de plus en plus meurtrières et la guerre civile gagne du terrain. Mais le dispositif de sanctions de l'ONU reste inchangé. Vendredi, le Conseil de sécurité a reconduit à l’unanimité, pour deux mois, les mesures instaurées en 2005 en réponse au conflit de l'époque, au Darfour. Faute de consensus, les États-Unis, chargés de piloter les négociations, ont dû renoncer à un texte plus ambitieux.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160000",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/12-11-2026_WFP_Sudan-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159998",
+   "title": "La guerre au Soudan menace de déstabiliser l’Afrique centrale",
+   "summary": "Des frappes de drones en territoire tchadien aux incursions de groupes armés en République centrafricaine, la guerre au Soudan déborde de ses frontières. Devant le Conseil de sécurité des Nations unies, vendredi, le représentant de l’organisation pour l’Afrique centrale, Mohamed El-Amine Souef, a alerté sur les risques de propagation du conflit dans une région déjà fragilisée par la menace djihadiste et les violences intercommunautaires.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159998",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/14-10-2026-MINUSCA-CAR-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159999",
+   "title": "Santé : les pays riches dépensent 300 fois plus que les pays pauvres",
+   "summary": "Les pays à revenu élevé consacrent plus de 300 fois plus d’argent public à la santé par habitant que les pays à faible revenu, révèle un nouveau rapport de l’Organisation mondiale de la santé (OMS), publié vendredi. Un écart grandissant qui menace les progrès vers la couverture sanitaire universelle et fait peser une charge financière croissante sur les familles les plus pauvres.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159999",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/12/12-12-2018-WPRO_JAP_Healthy+Aging.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159997",
+   "title": "Au Liban, des réfugiés syriens réduits à brûler du plastique pour se chauffer",
+   "summary": "Chaque été, Sofia et ses enfants ramassent des sacs en plastique qu’ils stockent pour les brûler pendant l’hiver, faute de moyens pour acheter du fioul. Une fois cette réserve épuisée, la famille n’a d’autre recours que de superposer les couches de vêtements et de se blottir sous des couvertures. Dans cette région montagneuse du Liban, les températures hivernales peuvent descendre bien en dessous de zéro.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159997",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-Lebanon-UNHCR.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159996",
+   "title": "RDC : Ebola dépasse les 13.000 cas, les violences compliquent la riposte",
+   "summary": "L’épidémie d’Ebola continue de progresser en République démocratique du Congo (RDC), où plus de 13.000 cas confirmés et plus de 6.400 décès ont été recensés. Dans l’est du pays, notamment en Ituri et au Nord-Kivu, l’intensification des combats entrave les interventions sanitaires et menace les efforts visant à contenir la transmission du virus.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159996",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-WHO-DR-Congo-ebola-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159993",
    "title": "Génocide : l’ONU alerte sur les nouveaux risques liés aux conflits et à l’IA",
@@ -122,46 +162,6 @@
    "summary": "Dans le centre d'Haïti, les violences armées et l'effondrement de l'économie aggravent la faim. Soutenues par le Fonds humanitaire pour Haïti, que gère le Bureau de la coordination des affaires humanitaires de l'ONU (OCHA), des infirmières se démènent pour prendre en charge des milliers d'enfants et de femmes enceintes souffrant de malnutrition.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159978",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-HAITI-MALNUTRITION.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159979",
-   "title": "Deux ans après la chute d’Al-Assad, la Syrie à l’épreuve de la justice",
-   "summary": "Les enquêteurs des Nations Unies qui ont documenté les crimes du régime de Bachar Al-Assad s’inquiètent de voir certaines de ses pratiques perdurer. Dans une déclaration publiée mardi, jour du deuxième anniversaire du renversement du dictateur syrien, ils alertent notamment sur les décès en détention, les violences intercommunautaires et le maintien en vigueur de lois contraires aux droits fondamentaux.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159979",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-2026-WFP-Syria.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159970",
-   "title": "Ukraine : l’hiver de tous les dangers pour les enfants",
-   "summary": "Frappes de drones, bombardements des infrastructures énergétiques, coupures d’électricité et de chauffage : l’hiver qui s’annonce pourrait être le plus meurtrier pour les enfants ukrainiens depuis le début de l’invasion russe de grande ampleur en 2022. Alors que les attaques s’intensifient et que les températures chutent, des millions de personnes vivent sous la menace permanente des bombardements. « La peur règne dans tout le pays », alerte l’UNICEF.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159970",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/03-11-2026-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159974",
-   "title": "Iran : un an après le mouvement social contre la vie chère, la répression s’intensifie",
-   "summary": "A l’approche du premier anniversaire des manifestations déclenchées par la crise économique en Iran, le chef des droits humains des Nations Unies a dénoncé mardi le durcissement de la répression dans le pays. Au moins 770 personnes ont été exécutées depuis le début de l’année, tandis que l’inflation a atteint son plus haut niveau depuis huit décennies.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159974",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-06-2025_UN_Iran.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159971",
-   "title": "Est de la RDC : les violences fragilisent la riposte contre Ebola",
-   "summary": "Populations déplacées, soignants contraints de fuir, plus de 1.000 contacts perdus de vue : dans l’est de la République démocratique du Congo (RDC), l’insécurité compromet de plus en plus la lutte contre Ebola. Plusieurs zones sanitaires sont désormais quasiment coupées des équipes d’intervention. L’Organisation mondiale de la santé (OMS) redoute une recrudescence de l’épidémie dans des territoires où la situation semblait pourtant maîtrisée.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159971",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/07-12-2026-UNOCHA-DR-Congo-ebola.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159973",
-   "title": "Un quart de la planète privée d’eau potable : à Abou Dabi, l’ONU appelle à l'action",
-   "summary": "L’eau est au fondement de toute vie et chacun doit pouvoir y accéder, en tant que « moteur de développement, de justice et de paix ». C’est le message lancé mardi par le Secrétaire général de l’ONU, António Guterres, à l’ouverture de la Conférence des Nations Unies sur l’eau, organisée conjointement par les Émirats arabes unis et le Sénégal à Abou Dabi.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159973",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/07/21-07-26_UNICEF_India_Handpumps.jpeg/image560x340cropped.jpg",
    "published": "2026-12-08T12:00:00.000Z"
   }
  ]
