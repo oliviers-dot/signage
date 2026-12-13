@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-13T01:37:17.821Z",
+ "fetched_at": "2026-12-13T15:04:14.010Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542284",
+   "title": "Marcela de Jesús Natalia, la valentía de alzar la voz y ser defensora",
+   "summary": "La periodista y defensora indígena ñomndaa lucha con ahínco y empatía para que todas las mujeres puedan ejercer plenamente sus derechos. Una sociedad justa e incluyente es su mayor anhelo.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542284",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_4.jpg/image560x340cropped.jpg",
+   "published": "2026-12-12T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542286",
+   "title": "Ébola, hantavirus y el \"patógeno X\": quién coordina la respuesta cuando los virus traspasan fronteras",
+   "summary": "Los virus no conocen fronteras, y la respuesta a una amenaza sanitaria tampoco puede detenerse en ellas. En \"Aguas internacionales\", el tercer episodio de Sin la ONU, un pasajero atrapado en cuarentena y una epidemióloga de la OMS cuentan cómo se coordina el mundo cuando un brote no entiende de países.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542286",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Graphics%20Library/2026/12/111226-who-hantavirus-archive.jpg/image560x340cropped.jpg",
+   "published": "2026-12-12T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542291",
    "title": "\"El mundo puede cambiar\": los niños toman la palabra en el 80º aniversario de UNICEF",
@@ -146,22 +162,6 @@
    "summary": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de la represión en Irán.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542264",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542265",
-   "title": "Tratan a pacientes de ébola bajo fuego de las armas en la República Democrática del Congo",
-   "summary": "La doctora Catherine Smallwood, de la OMS, resume desde Beni el peor brote de ébola de la historia del Congo, con casi 13 000 casos y más de 6000 muertes desde mayo. La respuesta: 3600 recuperados, 30 000 contactos vigilados a diario. Pero esa respuesta se libra ahora entre combates, lo que deja sanitarios asesinados, centros médicos incendiados y siete zonas sanitarias cortadas por grupos armados.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542265",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026_UNICEF_DRC_Ebola_Children.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542263",
-   "title": "El mundo sigue lejos de garantizar el acceso universal al agua potable",
-   "summary": "Con 2100 millones de personas sin acceso a agua potable segura y 3400 millones sin servicios adecuados de saneamiento, la Conferencia de las Naciones Unidas sobre el Agua arrancó este martes en Abu Dabi con un llamamiento a acelerar las inversiones y la cooperación internacional. El cambio climático, los conflictos y la creciente demanda de agua, incluida la de los centros de datos de inteligencia artificial, agravan la crisis.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542263",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/07-12-2026-UN-Abu-Dhabi-UAE-water-04.jpg/image560x340cropped.jpg",
    "published": "2026-12-08T12:00:00.000Z"
   }
  ]
