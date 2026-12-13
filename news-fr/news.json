@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-12T09:28:09.344Z",
+ "fetched_at": "2026-12-13T01:37:17.798Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1159986",
+   "title": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
+   "summary": "Nageur d’endurance et défenseur des océans, Lewis Pugh a parcouru le mois dernier 15 kilomètres à la nage dans le détroit d’Ormuz, en trois jours, pour attirer l’attention sur les conséquences environnementales du conflit qui sévit au Moyen-Orient. Au-delà des victimes humaines, il entend dénoncer les dommages durables infligés aux écosystèmes marins par les attaques contre les navires pétroliers et gaziers.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159986",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNEP-Lewis-Pugh-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-12T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160002",
+   "title": "Syrie : quatre millions de retours, mais une transition encore fragile",
+   "summary": "Deux ans après la chute de Bachar Al-Assad, près de quatre millions de réfugiés et de déplacés internes sont rentrés chez eux en Syrie. Mais derrière ce retour à l’espoir, le pays reste confronté à des besoins humanitaires considérables, tandis que la réussite de sa transition politique dépendra de sa capacité à garantir la justice, la sécurité et une véritable inclusion de toutes ses communautés.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160002",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-04-2025-UNOCHA-Syria-11.jpg/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160003",
+   "title": "L’UNICEF a 80 ans : les enfants veulent aussi façonner le présent",
+   "summary": "Pourquoi certains enfants peuvent-ils aller à l’école quand d’autres en sont privés ? Pourquoi certains mangent-ils à leur faim tandis que d’autres souffrent de malnutrition ? Et pourquoi doivent-ils subir les conséquences de guerres qu’ils n’ont aucun pouvoir d’arrêter ? Autant de questions que Catherine Russell, la directrice générale de l’UNICEF, invite les adultes à entendre, en donnant la parole aux enfants du monde entier.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160003",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg",
+   "published": "2026-12-11T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160000",
    "title": "Soudan : le Conseil de sécurité reconduit les sanctions, faute d’accord sur leur élargissement",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159984",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/Embargoed%202/28-02-2023-UNICEF-Zambia-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159983",
-   "title": "Ebola en RDC : face à une épidémie hors de contrôle, l’OMS réclame six mois de trêve",
-   "summary": "Plus de 6 300 personnes ont succombé au virus Ebola en République démocratique du Congo depuis le mois de mai. Le chef de l’Organisation mondiale de la santé réclame une cessation des hostilités d’au moins six mois pour permettre aux équipes médicales d’enrayer une épidémie dont la propagation est désormais étroitement liée à la poursuite des combats.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159983",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/17-08-2026-UNOCHA-DR-Congo-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159977",
-   "title": "L’enseignement supérieur, un horizon encore inaccessible pour 90 % des jeunes réfugiés",
-   "summary": "Seul un jeune réfugié sur dix dans le monde accède aujourd’hui à l’enseignement supérieur. Pour élargir ces perspectives, le Haut-Commissariat des Nations Unies pour les réfugiés (HCR) a lancé mardi à Genève une nouvelle initiative destinée à faciliter l’accès des jeunes déplacés aux universités, aux formations professionnelles et aux bourses d’études.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159977",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/2-4-2024_Kyrgyzstan_Refugee.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159978",
-   "title": "Haïti : une course contre la montre pour sauver les enfants de la malnutrition",
-   "summary": "Dans le centre d'Haïti, les violences armées et l'effondrement de l'économie aggravent la faim. Soutenues par le Fonds humanitaire pour Haïti, que gère le Bureau de la coordination des affaires humanitaires de l'ONU (OCHA), des infirmières se démènent pour prendre en charge des milliers d'enfants et de femmes enceintes souffrant de malnutrition.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159978",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-HAITI-MALNUTRITION.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
   }
  ]
 }

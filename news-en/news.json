@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-12T09:28:09.322Z",
+ "fetched_at": "2026-12-13T01:37:17.774Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168987",
+   "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+   "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNNews_Firas_Market_02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-12T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168992",
    "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
@@ -154,14 +162,6 @@
    "summary": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168967",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_OHCHR_Turk.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168966",
-   "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-   "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/11-06-2026-MONUSCO-DR-Congo.jpg/image560x340cropped.jpg",
    "published": "2026-12-09T12:00:00.000Z"
   }
  ]
