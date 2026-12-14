@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-14T05:39:38.630Z",
+ "fetched_at": "2026-12-14T23:33:12.823Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160009",
+   "title": "Soudan du Sud : l’ONU appelle à un dialogue inclusif avant les premières élections",
+   "summary": "À l’approche des premières élections de son histoire, le Soudan du Sud doit impérativement renouer avec un cessez-le-feu et renforcer le dialogue politique afin de créer les conditions d’une transition pacifique, plaide l’ONU, alors que les tensions politiques, l’insécurité et la crise humanitaire s’aggravent dans le pays.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160009",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/20-10-2021_UNMISSS.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160005",
+   "title": "Soudan : des milliers de déplacés dans le Nil Bleu, les enfants frappés par la malnutrition",
+   "summary": "En six semaines, l’intensification des combats au Soudan a provoqué le déplacement de dizaines de milliers de personnes dans l’État du Nil Bleu, dont une majorité d’enfants. Pris au piège des violences, ces derniers sont également confrontés à des niveaux alarmants de malnutrition, a alerté lundi le Fonds des Nations Unies pour l’enfance (UNICEF).",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160005",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-09-2024-UNICEF-Sudan-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160007",
+   "title": "En Ukraine, la guerre s’intensifie malgré l'annonce d’une trêve de Noël",
+   "summary": "Nicole, 12 ans, avait hâte de pouvoir se rendre en famille au pied du sapin de Noël de Zaporijjia, sa ville natale dans le sud-est de l’Ukraine. Quelques jours à peine après sa rencontre avec une équipe de l’Unicef, les résidents assemblés autour de l’arbre ont été pris pour cible par une attaque de drone. Plusieurs personnes, dont une mère et ses deux enfants en bas âge, ont été blessés durant l'attaque.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160007",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160006",
+   "title": "Burundi : El Niño menace plus de deux millions d’enfants",
+   "summary": "Inondations, déplacements de populations et risques sanitaires : au Burundi, plus de deux millions d’enfants sont exposés aux conséquences d’El Niño, dans un contexte de crises humanitaires cumulées, marqué notamment par l’afflux de réfugiés de l’est de la République démocratique du Congo (RDC), une épidémie de choléra et la menace d’Ebola.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160006",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1159986",
    "title": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
@@ -130,38 +162,6 @@
    "summary": "Le nombre de civils tués ou blessés dans les territoires contrôlés par Kiev a bondi de 76 % en un an, selon un nouveau rapport des Nations Unies publié mercredi. La multiplication des attaques de drones et des bombardements, conjuguée à l’intensification des frappes contre les infrastructures énergétiques, fait craindre un hiver particulièrement éprouvant pour la population.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159987",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026-UNOCHA-Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159981",
-   "title": "Du Soudan à l’Ukraine, l’ONU alerte sur l’aggravation des violences contre les civils",
-   "summary": "À la veille de la journée internationale des droits de l’homme, le chef des droits humains à l'ONU dénonce l’intensification des violences dans plusieurs zones de conflit. Au Soudan, en particulier, la sophistication croissante des drones fait craindre une escalade comparable à celle observée en Ukraine.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159981",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/08-09-2026_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159982",
-   "title": "Mozambique : une nouvelle flambée de violences déplace des dizaines de milliers de personnes",
-   "summary": "Près de 55 000 personnes ont été contraintes de fuir leur domicile dans le nord du Mozambique entre le 28 novembre et le 7 décembre, à la suite d’une série d’attaques attribuées à des groupes armés non étatiques. Les violences, qui touchent plusieurs districts de la province de Cabo Delgado, ont également provoqué des déplacements vers les provinces voisines de Niassa et de Nampula, aggravant une situation humanitaire déjà précaire, alerte mercredi l'ONU.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159982",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/02-12-25-UNHCR-Mozambique-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159980",
-   "title": "Paludisme : les décès repartent à la hausse, la lutte menacée par le manque de financements",
-   "summary": "Le paludisme a fait 634.000 morts dans le monde en 2025, soit environ 6.000 de plus qu’en 2024, tandis que le nombre de cas a également progressé, atteignant 287 millions. Dans son dernier rapport publié mercredi, l’Organisation mondiale de la santé (OMS) met en garde contre un ralentissement, voire un recul, des progrès face à la maladie, sous l’effet conjugué des conflits, des chocs climatiques, de la résistance aux traitements et d’un déficit de financement de près de 6 milliards de dollars.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159980",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159984",
-   "title": "Un robinet plutôt que six heures de marche : le pari de Matt Damon",
-   "summary": "En Zambie, une écolière rêvait de devenir infirmière. Mais sans un puits à proximité de son village, elle aurait passé ses journées à marcher pour aller chercher de l’eau, au lieu d’aller en classe. Cette rencontre a profondément marqué l’acteur américain Matt Damon, qui a raconté son histoire mercredi à Abou Dabi, lors de la Conférence des Nations Unies sur l’eau. Cofondateur de l’organisation Water.org, il défend un nouveau modèle de financement destiné à faciliter l’accès à l’eau potable pour les populations les plus vulnérables.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159984",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/Embargoed%202/28-02-2023-UNICEF-Zambia-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-09T12:00:00.000Z"
   }
  ]

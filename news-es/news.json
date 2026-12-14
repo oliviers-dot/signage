@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-14T05:39:38.639Z",
+ "fetched_at": "2026-12-14T23:33:12.851Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542295",
+   "title": "Ucrania, agricultores, colonialismo… Las noticias del lunes",
+   "summary": "La guerra en Ucrania se intensifica pese al anuncio de una tregua navideña. Los trabajadores agrícolas cobran un 38% menos que el resto. Guterres llama a acabar definitivamente con el colonialismo y sus secuelas.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542295",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542294",
+   "title": "El Niño amenaza a más de dos millones de niños en Burundi",
+   "summary": "\"No podemos esperar a que más niños resulten afectados\", advierte Christine Jaulmes, representante interina de UNICEF en Burundi. El Niño amenaza a más de dos millones de niños con inundaciones, desplazamiento y enfermedad, mientras la llegada de refugiados congoleños y el cólera agravian la crisis. El fondo pide 7,55 millones de dólares, y que lleguen a tiempo.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542294",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542293",
+   "title": "La violencia creciente en el Nilo Azul de Sudán desplaza a miles de personas",
+   "summary": "En seis semanas, más personas han huido de sus hogares en el Nilo Azul que en los nueve meses anteriores de este año. La violencia creciente en esa región ha desplazado este año a más de 257.000 personas, de los que la mitad son niños, ha destruido hospitales y escuelas, y ha dejado sin agua segura a nueve de cada diez refugiados en los grandes campamentos.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542293",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Sudan-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542290",
    "title": "Deepfakes: Cuando demostrar la verdad es más difícil que fabricar una mentira",
@@ -138,30 +162,6 @@
    "summary": "Expertos de las Naciones Unidas alertan sobre la vulneración de las garantías judiciales en los procesos colectivos contra presuntos miembros de pandillas en El Salvador. Advierten que nadie debería ser condenado únicamente por sus tatuajes, el lugar donde vive o sus vínculos familiares.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542270",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/10-01-2020_UNHCR_El-Salvador.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542269",
-   "title": "«Me vi reflejado en esa niña»: Matt Damon se suma al impulso de la ONU para el acceso universal al agua",
-   "summary": "El famoso actor norteamericano se suma a los esfuerzos del Banco Mundial por crear infraestructuras hídricas que faciliten el acceso del agua a los 2100 millones que aún no lo tienen, lo que impide su normal desarrollo.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542269",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026-UN-Matt-Damon.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542262",
-   "title": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
-   "summary": "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542262",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542266",
-   "title": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
-   "summary": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro del país, enfermeras y organizaciones locales trabajan con el apoyo de la ONU para salvar sus vidas.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542266",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
    "published": "2026-12-09T12:00:00.000Z"
   }
  ]

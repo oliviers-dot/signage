@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-14T05:39:38.622Z",
+ "fetched_at": "2026-12-14T23:33:12.778Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168998",
+   "title": "Security Council LIVE: Ukraine under fire",
+   "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the ground in Ukraine.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168997",
+   "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+   "summary": "Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Sudan-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168996",
+   "title": "El Niño threatens more than 2 million children in Burundi",
+   "summary": "In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168995",
+   "title": "Serbia: UN official calls for investigation after deadly blast",
+   "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Serbia-WHO-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168986",
    "title": "Treating malnutrition, one child at a time in central Haiti",
@@ -38,7 +70,7 @@
   },
   {
    "id": "https://news.un.org/en/story/2026/12/1168993",
-   "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+   "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
    "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-UNOCHA-Haiti-02.jpg/image560x340cropped.jpg",
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168973",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/10-12-2026-UNODC-Myanmar-poppy-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168972",
-   "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
-   "summary": "The UN child rights agency, UNICEF, is seeking $7.63 billion to deliver lifesaving assistance to 73 million children worldwide next year.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168972",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Myanmar.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168960",
-   "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
-   "summary": "Thabisa Msakwiza was just 14 when her childhood was suddenly upended. Pregnant by a fellow student, the Malawian schoolgirl was swiftly forced into marriage – and instead of staying in school as planned, she became a wife and mother.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168960",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026-Spotlight-Initiative-Malawi-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168971",
-   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-   "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168971",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/19-05-2026-WFP-Myanmar.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168970",
-   "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-   "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/17-08-2026-UNOCHA-DR-Congo-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
   }
  ]
 }
