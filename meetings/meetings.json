@@ -1,12 +1,8 @@
 {
- "fetched_at": "2026-12-14T00:10:27.537Z",
+ "fetched_at": "2026-12-14T14:12:36.489Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
-  {
-   "date": "2026-12-13",
-   "meetings": []
-  },
   {
    "date": "2026-12-14",
    "meetings": [
@@ -142,6 +138,106 @@
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/922b60b4-86df-4bef-9a97-f25ee9e5408b/2026-12-14"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "meetings": [
+    {
+     "id": "88627b8d-88ef-432c-8c13-20c27d4d7ac9",
+     "body": "Fifth Committee",
+     "bodyFull": "Fifth Committee",
+     "title": "15th plenary meeting",
+     "session": "Eighty-first session",
+     "room": "Conference Room 3",
+     "roomCode": "3",
+     "from": "2026-12-15T10:00:00",
+     "to": "2026-12-15T11:30:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/88627b8d-88ef-432c-8c13-20c27d4d7ac9/2026-12-15"
+    },
+    {
+     "id": "ddc931f6-9288-4a0a-a210-317f0fa69a65",
+     "body": "General Assembly",
+     "bodyFull": "General Assembly",
+     "title": "Informal meeting of the plenary on “Responsible AI: A transformation that belongs to all”",
+     "session": "Eighty-first session",
+     "room": "General Assembly Hall",
+     "roomCode": "GA",
+     "from": "2026-12-15T10:00:00",
+     "to": "2026-12-15T13:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": true,
+     "link": "https://journal.un.org/en/meeting/Officials/ddc931f6-9288-4a0a-a210-317f0fa69a65/2026-12-15"
+    },
+    {
+     "id": "b3ef336e-7783-4c9c-bf66-d710dbb162c8",
+     "body": "Fifth Committee",
+     "bodyFull": "Fifth Committee",
+     "title": "Informal consultations",
+     "session": "Eighty-first session",
+     "room": "Conference Room 3",
+     "roomCode": "3",
+     "from": "2026-12-15T11:30:01",
+     "to": "2026-12-15T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": true,
+     "link": "https://journal.un.org/en/meeting/Officials/b3ef336e-7783-4c9c-bf66-d710dbb162c8/2026-12-15"
+    },
+    {
+     "id": "ea94b783-464a-4a61-956c-3619a8a6d61e",
+     "body": "Fifth Committee",
+     "bodyFull": "Fifth Committee",
+     "title": "Informal consultations",
+     "session": "Eighty-first session",
+     "room": "Conference Room 3",
+     "roomCode": "3",
+     "from": "2026-12-15T15:00:00",
+     "to": "2026-12-15T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": true,
+     "link": "https://journal.un.org/en/meeting/Officials/ea94b783-464a-4a61-956c-3619a8a6d61e/2026-12-15"
+    },
+    {
+     "id": "cb49f480-c2f8-4724-8cb8-4d942e8dd17e",
+     "body": "Steering Committee on Partnerships for Small Island Developing States",
+     "bodyFull": "Steering Committee on Partnerships for Small Island Developing States",
+     "title": "Global multi-stakeholder small island developing States partnership dialogue",
+     "session": "Eighty-first session",
+     "room": "Trusteeship Council Chamber",
+     "roomCode": "TRI",
+     "from": "2026-12-15T15:00:00",
+     "to": "2026-12-15T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/cb49f480-c2f8-4724-8cb8-4d942e8dd17e/2026-12-15"
     }
    ]
   }
