@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-13T15:04:13.982Z",
+ "fetched_at": "2026-12-14T05:39:38.622Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168986",
+   "title": "Treating malnutrition, one child at a time in central Haiti",
+   "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168986",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-13T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1168994",
+   "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
+   "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168994",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UN-Youth-Office-Germany.jpg/image560x340cropped.jpg",
+   "published": "2026-12-12T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168987",
    "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
@@ -146,22 +162,6 @@
    "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/17-08-2026-UNOCHA-DR-Congo-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168969",
-   "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-   "summary": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-12-2022-OCHA-Zaporizhzhya-Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168967",
-   "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
-   "summary": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168967",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_OHCHR_Turk.jpg/image560x340cropped.jpg",
    "published": "2026-12-09T12:00:00.000Z"
   }
  ]

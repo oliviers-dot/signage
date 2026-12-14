@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-13T15:04:14.010Z",
+ "fetched_at": "2026-12-14T05:39:38.639Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542290",
+   "title": "Deepfakes: Cuando demostrar la verdad es más difícil que fabricar una mentira",
+   "summary": "Una estudiante en una fotografía sexualmente explícita que nunca se tomó. Unos padres que reciben un video del secuestro de su hija que nunca ocurrió. Un ministro de Relaciones Exteriores que parece pronunciar palabras que jamás dijo. Bienvenidos al mundo de los ultrafalsificados (deepfakes), donde ya no basta con ver algo con nuestros propios ojos o escucharlo con nuestros propios oídos para saber si es real.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542290",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image560x340cropped.jpg",
+   "published": "2026-12-13T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542284",
    "title": "Marcela de Jesús Natalia, la valentía de alzar la voz y ser defensora",
@@ -155,14 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542266",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
    "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542264",
-   "title": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
-   "summary": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de la represión en Irán.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542264",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-08T12:00:00.000Z"
   }
  ]
 }
