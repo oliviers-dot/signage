@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-14T23:33:12.823Z",
+ "fetched_at": "2026-12-15T17:05:03.689Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160015",
+   "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
+   "summary": "Les autorités russes ont commis un crime contre l’humanité de persécution en imposant leur système éducatif et un enseignement patriotique et militaire aux enfants ukrainiens dans les territoires occupés, afin d’effacer leur identité nationale et de les rallier à la Russie. C’est la conclusion d’un nouveau rapport de la Commission internationale indépendante d’enquête des Nations Unies sur l’Ukraine, publié mardi.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160015",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/17-01-2025-UNICEF-Ukraine-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160010",
+   "title": "Le colonialisme change de visage, la lutte se poursuit",
+   "summary": "Soixante-six ans après l'adoption de la Déclaration sur l'octroi de l'indépendance aux pays et aux peuples coloniaux, l'Assemblée générale des Nations Unies a marqué lundi la deuxième Journée internationale contre le colonialisme. Au-delà des 17 territoires non autonomes* encore privés d'autodétermination, les intervenants ont largement dénoncé les formes contemporaines de domination, de l'usage de la dette comme moyen de pression aux ingérences politiques.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160010",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/20-01-2022_UNICEF_Scotland.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160012",
+   "title": "« Imparfaite, certes. Mais indispensable » : Guterres revient sur une décennie à la tête de l’ONU",
+   "summary": "L’Assemblée générale des Nations Unies a rendu un vibrant hommage, lundi, à António Guterres, saluant sa « contribution exceptionnelle » aux travaux de l’Organisation et son engagement en faveur du multilatéralisme, à l’occasion de la fin prochaine de ses dix années à la tête de l’ONU.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160012",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160011",
+   "title": "Syrie : de nouvelles découvertes révèlent l’ampleur de l’héritage chimique d’Al-Assad",
+   "summary": "Deux ans après la chute de Bachar Al-Assad, la Syrie n’en a pas fini avec l’arsenal chimique de l’ancien régime. Lundi, l’Organisation pour l’interdiction des armes chimiques (OIAC) a annoncé la découverte de deux nouvelles munitions susceptibles de contenir des agents toxiques. Forte d’une coopération sans précédent avec les autorités de Damas, l’organisation espère mesurer, d’ici à la mi-2027, l’ampleur des opérations de destruction restant à mener.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160011",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/05-01-2021-UNHCR-Aleppo-Syria.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160009",
    "title": "Soudan du Sud : l’ONU appelle à un dialogue inclusif avant les premières élections",
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159988",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/11-09-2019_UNICEF-UN0333435_SSudan-Malnutrition.jpg/image560x340cropped.jpg",
    "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159989",
-   "title": "Myanmar : les cultures d’opium explosent sur fond de guerre",
-   "summary": "Les cultures de pavot à opium ont progressé de 9 % en un an au Myanmar, atteignant 58.100 hectares en 2026, leur plus haut niveau depuis 2003. Selon un rapport des Nations Unies, l’intensification du conflit et les déplacements de population poussent de plus en plus de ménages ruraux à dépendre de cette culture pour assurer leur subsistance.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159989",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/12-12-2023-UNODC-opium-poppy.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159990",
-   "title": "Guerres, faim, catastrophes : l’UNICEF a besoin de 7,6 milliards pour aider les enfants",
-   "summary": "Le Fonds des Nations Unies pour l’enfance (UNICEF) a lancé jeudi un appel de fonds de 7,63 milliards de dollars pour venir en aide à 73 millions d’enfants en 2027, parmi les 203 millions qui devraient avoir besoin d’une assistance humanitaire dans le monde.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159990",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Myanmar.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159991",
-   "title": "En Afghanistan, la mise à l’écart des femmes menace la survie du pays",
-   "summary": "Cinq ans après le retour au pouvoir des talibans, les restrictions imposées aux Afghanes compromettent le fonctionnement des services essentiels et l’acheminement de l’aide humanitaire. Les Nations Unies alertent sur la fragilité d’un pays où plus de 19 millions de personnes risquent de souffrir de la faim cet hiver.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159991",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159987",
-   "title": "En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l’invasion russe",
-   "summary": "Le nombre de civils tués ou blessés dans les territoires contrôlés par Kiev a bondi de 76 % en un an, selon un nouveau rapport des Nations Unies publié mercredi. La multiplication des attaques de drones et des bombardements, conjuguée à l’intensification des frappes contre les infrastructures énergétiques, fait craindre un hiver particulièrement éprouvant pour la population.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159987",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026-UNOCHA-Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
   }
  ]
 }

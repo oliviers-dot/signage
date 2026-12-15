@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-14T23:33:12.778Z",
+ "fetched_at": "2026-12-15T17:05:03.675Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169003",
+   "title": "Child homicide rates in Latin America and Caribbean triple global average",
+   "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169002",
+   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+   "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169001",
+   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+   "summary": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UNHRC-Volker-Turk.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169000",
+   "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
+   "summary": "As he prepares to step down after a decade at the helm of the United Nations, Secretary-General António Guterres addressed the General Assembly on Monday, reflecting on his work, the state of the world and the future of the Organization.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169000",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "published": "2026-12-14T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1168998",
    "title": "Security Council LIVE: Ukraine under fire",
@@ -130,38 +162,6 @@
    "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six structures since last evening, including three war-damaged buildings.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168981",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168980",
-   "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-   "summary": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_FAO_South_Sudan_IPC.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168977",
-   "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
-   "summary": "For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper. For Pemmy Majodina, it is something she grew up with – and her home village still lives with it.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168977",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2015/08/22442/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168975",
-   "title": "Security Council LIVE: Afghanistan in the spotlight",
-   "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on Thursday, with briefings by top UN officials and civil society on the current situation on the ground.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168973",
-   "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
-   "summary": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent. Buying food is the main reason farmers give for growing opium.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168973",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/10-12-2026-UNODC-Myanmar-poppy-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-10T12:00:00.000Z"
   }
  ]
