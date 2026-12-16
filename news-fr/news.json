@@ -1,9 +1,65 @@
 {
- "fetched_at": "2026-12-15T17:05:03.689Z",
+ "fetched_at": "2026-12-16T08:01:34.312Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160022",
+   "title": "Faire la paix sans les jeunes ? L’ONU appelle à changer la donne",
+   "summary": "Onze ans après l’adoption de la résolution fondatrice sur les jeunes et la paix et la sécurité, leur participation aux processus de paix progresse, mais leur influence réelle sur les décisions reste limitée. Devant le Conseil de sécurité, mardi, plusieurs hauts responsables de l’ONU ont appelé à leur donner une place effective dans la prévention des conflits et la consolidation de la paix, ainsi qu’à mieux protéger et financer leur engagement.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160022",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/21-09-2026_UN_Peace_Day_Nairobi.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160023",
+   "title": "À Cuba, la crise économique vire à l’urgence humanitaire",
+   "summary": "Près d’un Cubain sur dix souffre d’un niveau urgent d’insécurité alimentaire. Dans une île où les pénuries de carburant paralysent une partie des services publics, le durcissement des sanctions américaines a plongé une économie déjà exsangue dans une crise plus profonde encore.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160023",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160021",
+   "title": "L'IA va plus vite que les règles, avertit le chef de l'ONU au Forum sur l'Internet à Nairobi",
+   "summary": "Les pays en développement, les jeunes et les personnes les plus touchées par les changements technologiques doivent avoir leur mot à dire dans l'encadrement de l'intelligence artificielle, a déclaré le Secrétaire général de l'ONU dans un message adressé aux participants d'un Forum mondial consacré à l'avenir de l'Internet.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160021",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Kenya-IGF-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160013",
+   "title": "Amérique latine et Caraïbes : le taux d’homicides chez les enfants trois fois supérieur à la moyenne mondiale",
+   "summary": "En Amérique latine et dans les Caraïbes, le taux d’homicides chez les enfants et les adolescents est plus de trois fois supérieur à la moyenne mondiale, selon un rapport publié mardi par l’UNICEF. À mesure que les groupes armés étendent leur emprise sur les quartiers, jusque dans les écoles et les foyers, les enfants sont davantage exposés au recrutement, à l’exploitation, aux violences sexuelles et aux déplacements forcés.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160013",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160020",
+   "title": "En Libye, cinq ans de blocage électoral et une économie qui se dégrade",
+   "summary": "A l’approche du cinquième anniversaire de l’annulation des élections générales en Libye, le pays reste engluée dans ses divisions institutionnelles. Si l’émissaire de l’ONU à Tripoli souligne une avancée dans les tractations politiques, elle dresse un tableau alarmant de la gestion des finances publiques et de l’érosion du pouvoir d’achat des Libyens.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160020",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/04-02-2025_UNSMIL_Tripoli-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160017",
+   "title": "IA : l’ONU veut éviter une nouvelle fracture numérique mondiale",
+   "summary": "L’intelligence artificielle (IA) représente une formidable promesse de progrès, mais risque aussi de creuser les inégalités entre les pays si ses bénéfices et les moyens de la maîtriser restent concentrés entre les mains de quelques-uns. C’est l’avertissement lancé mardi par le président de l’Assemblée générale des Nations Unies, Khalilur Rahman, qui a appelé à une gouvernance mondiale de l’IA associant tous les États, les scientifiques, la société civile et le secteur privé.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160017",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/29-06-2026-AdobeStock_AI_01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160018",
+   "title": "Haïti : les soutiens des gangs échappent encore largement aux sanctions",
+   "summary": "Quatre ans après l’instauration d’un régime de sanctions onusiennes contre les fauteurs de trouble en Haïti, seuls neuf individus et deux entités figurent sur la liste noire du Conseil de sécurité. Mardi, plusieurs de ses membres ont plaidé pour que les mesures frappent davantage les réseaux politiques, économiques et financiers qui permettent aux gangs de prospérer dans l’île. Or, aucune nouvelle inscription n’est intervenue en 2026.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160018",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-Adobe-Stock-Haiti.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160015",
    "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
@@ -107,62 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1159998",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/14-10-2026-MINUSCA-CAR-01.jpg/image560x340cropped.jpg",
    "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159999",
-   "title": "Santé : les pays riches dépensent 300 fois plus que les pays pauvres",
-   "summary": "Les pays à revenu élevé consacrent plus de 300 fois plus d’argent public à la santé par habitant que les pays à faible revenu, révèle un nouveau rapport de l’Organisation mondiale de la santé (OMS), publié vendredi. Un écart grandissant qui menace les progrès vers la couverture sanitaire universelle et fait peser une charge financière croissante sur les familles les plus pauvres.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159999",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/12/12-12-2018-WPRO_JAP_Healthy+Aging.jpg/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159997",
-   "title": "Au Liban, des réfugiés syriens réduits à brûler du plastique pour se chauffer",
-   "summary": "Chaque été, Sofia et ses enfants ramassent des sacs en plastique qu’ils stockent pour les brûler pendant l’hiver, faute de moyens pour acheter du fioul. Une fois cette réserve épuisée, la famille n’a d’autre recours que de superposer les couches de vêtements et de se blottir sous des couvertures. Dans cette région montagneuse du Liban, les températures hivernales peuvent descendre bien en dessous de zéro.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159997",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-Lebanon-UNHCR.jpg/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159996",
-   "title": "RDC : Ebola dépasse les 13.000 cas, les violences compliquent la riposte",
-   "summary": "L’épidémie d’Ebola continue de progresser en République démocratique du Congo (RDC), où plus de 13.000 cas confirmés et plus de 6.400 décès ont été recensés. Dans l’est du pays, notamment en Ituri et au Nord-Kivu, l’intensification des combats entrave les interventions sanitaires et menace les efforts visant à contenir la transmission du virus.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159996",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-WHO-DR-Congo-ebola-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159993",
-   "title": "Génocide : l’ONU alerte sur les nouveaux risques liés aux conflits et à l’IA",
-   "summary": "Face à la multiplication des conflits armés, à la montée des discours de haine et aux risques liés à l’intelligence artificielle (IA), la prévention du génocide doit devenir une priorité internationale, a averti un haut responsable des Nations Unies, appelant les États à investir davantage dans les mécanismes d’alerte précoce et à défendre le droit international.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159993",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/06-07-2026-UN-Srebrenica-memorial-05.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159994",
-   "title": "Guerre en Ukraine : l’ONU tente de préserver les routes du blé en mer Noire",
-   "summary": "Face à la multiplication des attaques contre les navires et infrastructures portuaires en mer Noire, l'ONU explore la possibilité d’instaurer un mécanisme de sécurisation des échanges commerciaux des belligérants. Après avoir consulté les autorités ukrainiennes, l’organisation espère engager des discussions similaires avec Moscou. Les deux pays en guerre assurent à eux seuls près d’un tiers des exportations mondiales de blé.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159994",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/20-03-2023-UNODC-BSGI-inspect-team-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159992",
-   "title": "Eau : après les promesses, l’ONU met les gouvernements au défi d’agir",
-   "summary": "Pour de nombreux ministres réunis cette semaine à Abou Dabi, la pénurie d’eau est un enjeu politique inscrit dans les rapports officiels. Pour Pemmy Majodina, ministre sud-africaine de l’Eau et de l’Assainissement, c’est une réalité vécue depuis l’enfance, que son village natal continue de subir. Son témoignage a illustré l’urgence de passer des engagements aux réalisations concrètes, à la clôture de la Conférence des Nations Unies sur l’eau, jeudi.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159992",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/20-10-2026_UNICEF_Ethiopia_Rawda_Clean_Water.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159988",
-   "title": "Le Soudan du Sud de nouveau menacé par la famine",
-   "summary": "Plus de la moitié de la population sud-soudanaise pourrait être confrontée à une grave insécurité alimentaire entre avril et juillet 2027. Alors que les violences s’intensifient, que les aléas climatiques compromettent les récoltes et que l’aide humanitaire recule, trois agences des Nations Unies alertent sur un risque de famine dans huit zones du pays.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159988",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/11-09-2019_UNICEF-UN0333435_SSudan-Malnutrition.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
   }
  ]
 }

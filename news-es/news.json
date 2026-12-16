@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-15T17:05:03.701Z",
+ "fetched_at": "2026-12-16T08:01:34.321Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542303",
+   "title": "Cuba atraviesa el año más difícil de su historia reciente",
+   "summary": "La crisis de combustible, agravada por las sanciones estadounidenses, afecta cada vez más al transporte, el abastecimiento de agua, la atención sanitaria y la distribución de alimentos. La actividad económica está prácticamente paralizada y se estima que el PIB de la isla caerá más de un 10% en 2026.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542303",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/15-05-2026-Adobe-Havana-Cuba.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542301",
+   "title": "Homicidios en América Latina, Cuba, Colombia, Venezuela, Haití… Las noticias del martes",
+   "summary": "Los niños de América Latina sufren una tasa de homicidios tres veces superior a la media mundial. La ONU alerta de que la crisis económica y energética agravará las necesidades humanitarias en Cuba. La violencia en Colombia deja 128.000 desplazados y más de dos millones de personas confinadas. ONU Derechos Humanos pide la liberación incondicional de todos los detenidos arbitrariamente en Venezuela. Denuncian casi 300 muertos en una operación contra las bandas en Haití.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542301",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/09-02-2026-UNICEF-Haiti-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542300",
+   "title": "Los jefes de pandilla no son más que la punta del iceberg del sistema criminal que corroe a Haití, según expertos",
+   "summary": "Detrás de ellos giran responsables políticos, hombres de negocios, miembros de las fuerzas de seguridad e intermediarios cuyos intereses convergen, según las circunstancias, con los grupos armados. Esos individuos no están en el régimen de sanciones, pero deberían, aseguran los expertos de las Naciones Unidas en el país caribeño.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542300",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-Adobe-Stock-Haiti.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542299",
+   "title": "La ONU pide una gobernanza de la IA inclusiva en el foro global de internet en Nairobi",
+   "summary": "La IA no solo está mejorando; está mejorando en mejorarse a sí misma, advierte el actor Joseph Gordon-Levitt, defensor mundial de la ONU para la Gobernanza Digital Centrada en el Ser Humano. El Foro de Gobernanza de Internet reúne en Nairobi a unos 11.000 participantes de más de 160 países en plena revolución de la inteligencia artificial, con dos mil millones de personas aún desconectadas. La ONU urge gobernar la tecnología antes que ahonde la desigualdad.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542299",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Kenya-IGF-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-15T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542298",
    "title": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542280",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
    "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542277",
-   "title": "Myanmar: la pobreza fuerza a las familias a cultivar opio",
-   "summary": "Para muchas familias en las remotas regiones montañosas, el cultivo del opio es menos para ganar dinero que para tener algo que comer.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542277",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/03-12-2025-UNODC-Myanmar-opium-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542276",
-   "title": "La inseguridad es el mayor obstáculo para controlar la epidemia de ébola en la RD Congo",
-   "summary": "En las cuatro provincias de la República Democrática del Congo afectadas por el ébola donde no hay violencia se ha conseguido detener la transmisión del virus. En las otras cuatro, la epidemia continúa. Ante el riesgo de que la enfermedad se propague a otros países, la Organización Mundial de la Salud pide al Consejo de Seguridad que impulse treguas de al menos seis meses.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542276",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542271",
-   "title": "Derechos humanos, dengue y chikunguña, marineros, El Salvador… Las noticias del miércoles",
-   "summary": "Türk alerta del retroceso en la protección de los derechos humanos. El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas. La ONU exige proteger a los marineros de los ataques en zonas de guerra. El Salvador: Expertos alertan de que los juicios masivos contra presuntos pandilleros vulneran el derecho a un proceso justo.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542271",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/01-09-2026-UNICEF-Cambodia-SEA-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542274",
-   "title": "El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas",
-   "summary": "Las sequías y las inundaciones asociadas a El Niño pueden favorecer la proliferación de mosquitos. La agencia de salud de la ONU en la región insta a los países a reforzar las medidas de prevención ante el repunte del dengue en la región andina y la reaparición del chikunguña en zonas de Centroamérica.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542274",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-07-2024-NIAID-mosquito-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-09T12:00:00.000Z"
   }
  ]
 }
