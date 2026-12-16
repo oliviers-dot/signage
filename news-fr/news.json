@@ -1,9 +1,49 @@
 {
- "fetched_at": "2026-12-16T08:01:34.312Z",
+ "fetched_at": "2026-12-16T18:53:46.446Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160027",
+   "title": "À l’heure du départ, Guterres dénonce l’impunité des grandes puissances",
+   "summary": "À quinze jours de la fin de son mandat, le chef de l’ONU a dressé, mercredi, un sombre bilan de dix années marquées par la multiplication des conflits armés et le recul de la coopération internationale. Dans une critique à peine voilée des grandes puissances, le Portugais a dénoncé la banalisation de la guerre et l’impunité dont jouissent les Etats qui bafouent le droit international.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160027",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/22-10-2026-UN-Guterres-press.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160028",
+   "title": "IA : qui répondra quand la machine fera des dégâts ?",
+   "summary": "Le développement de l’intelligence artificielle (IA) autonome, capable d’agir avec une supervision humaine limitée, fait peser des risques croissants sur les droits humains, de la surveillance de masse aux cyberattaques, en passant par les applications militaires. Face à ces menaces, le Haut-Commissaire des Nations Unies aux droits de l’homme, Volker Türk, appelle à renforcer d’urgence les garde-fous juridiques et démocratiques.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160028",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160025",
+   "title": "Somalie : plus de 30.000 personnes déplacées par les affrontements à Baidoa",
+   "summary": "Les violences à Baidoa, dans le sud-ouest de la Somalie, ont provoqué le déplacement de plus de 30.000 personnes et fait neuf morts et 150 blessés parmi les civils, selon une alerte publiée mardi par le Haut-Commissariat des Nations Unies pour les réfugiés (HCR).",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160025",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-05-2021_UNSOM_Baidoa.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160024",
+   "title": "Haïti : plus de 30.000 déplacés en deux semaines à Carrefour et Port-au-Prince",
+   "summary": "Plus de 30.000 personnes ont fui les violences armées depuis le 30 novembre dans la région de Port-au-Prince, selon un bilan partiel de l'ONU. Des milliers d'autres attendent encore de pouvoir quitter Carrefour, aux portes de la capitale, où 297 personnes ont été tuées en neuf jours lors d'une opération contre les gangs.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160024",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160026",
+   "title": "Fonds d’urgence de l’ONU : 275 millions de dollars promis pour sauver des vies",
+   "summary": "Trente-huit pays ont promis mardi 275 millions de dollars au Fonds central d’intervention d’urgence des Nations Unies (CERF) pour financer des opérations humanitaires en 2027. Cet engagement, annoncé lors de la conférence annuelle des donateurs au siège de l’ONU, à New York, intervient alors que les besoins humanitaires explosent et que les financements internationaux se raréfient.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160026",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/29-09-2026-UNHCR-Burundi.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160022",
    "title": "Faire la paix sans les jeunes ? L’ONU appelle à changer la donne",
@@ -123,46 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160006",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
    "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159986",
-   "title": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
-   "summary": "Nageur d’endurance et défenseur des océans, Lewis Pugh a parcouru le mois dernier 15 kilomètres à la nage dans le détroit d’Ormuz, en trois jours, pour attirer l’attention sur les conséquences environnementales du conflit qui sévit au Moyen-Orient. Au-delà des victimes humaines, il entend dénoncer les dommages durables infligés aux écosystèmes marins par les attaques contre les navires pétroliers et gaziers.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159986",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNEP-Lewis-Pugh-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-12T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160002",
-   "title": "Syrie : quatre millions de retours, mais une transition encore fragile",
-   "summary": "Deux ans après la chute de Bachar Al-Assad, près de quatre millions de réfugiés et de déplacés internes sont rentrés chez eux en Syrie. Mais derrière ce retour à l’espoir, le pays reste confronté à des besoins humanitaires considérables, tandis que la réussite de sa transition politique dépendra de sa capacité à garantir la justice, la sécurité et une véritable inclusion de toutes ses communautés.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160002",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-04-2025-UNOCHA-Syria-11.jpg/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160003",
-   "title": "L’UNICEF a 80 ans : les enfants veulent aussi façonner le présent",
-   "summary": "Pourquoi certains enfants peuvent-ils aller à l’école quand d’autres en sont privés ? Pourquoi certains mangent-ils à leur faim tandis que d’autres souffrent de malnutrition ? Et pourquoi doivent-ils subir les conséquences de guerres qu’ils n’ont aucun pouvoir d’arrêter ? Autant de questions que Catherine Russell, la directrice générale de l’UNICEF, invite les adultes à entendre, en donnant la parole aux enfants du monde entier.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160003",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160000",
-   "title": "Soudan : le Conseil de sécurité reconduit les sanctions, faute d’accord sur leur élargissement",
-   "summary": "Les armes utilisées au Soudan sont de plus en plus meurtrières et la guerre civile gagne du terrain. Mais le dispositif de sanctions de l'ONU reste inchangé. Vendredi, le Conseil de sécurité a reconduit à l’unanimité, pour deux mois, les mesures instaurées en 2005 en réponse au conflit de l'époque, au Darfour. Faute de consensus, les États-Unis, chargés de piloter les négociations, ont dû renoncer à un texte plus ambitieux.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160000",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/12-11-2026_WFP_Sudan-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1159998",
-   "title": "La guerre au Soudan menace de déstabiliser l’Afrique centrale",
-   "summary": "Des frappes de drones en territoire tchadien aux incursions de groupes armés en République centrafricaine, la guerre au Soudan déborde de ses frontières. Devant le Conseil de sécurité des Nations unies, vendredi, le représentant de l’organisation pour l’Afrique centrale, Mohamed El-Amine Souef, a alerté sur les risques de propagation du conflit dans une région déjà fragilisée par la menace djihadiste et les violences intercommunautaires.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1159998",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/14-10-2026-MINUSCA-CAR-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
   }
  ]
 }

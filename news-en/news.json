@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-16T08:01:34.300Z",
+ "fetched_at": "2026-12-16T18:53:46.430Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169015",
+   "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+   "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169013",
+   "title": "Security Council LIVE: How do we make peace last?",
+   "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/03/29-03-2018_NICA_750383-UNMIL.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169012",
+   "title": "Ukraine: War and cold forced nearly 4 million to flee",
+   "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169011",
+   "title": "Bhutan certified malaria-free by WHO",
+   "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2012/04/14830/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169009",
    "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168994",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UN-Youth-Office-Germany.jpg/image560x340cropped.jpg",
    "published": "2026-12-12T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168987",
-   "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-   "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNNews_Firas_Market_02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-12T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168992",
-   "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-   "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168992",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168993",
-   "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-   "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-UNOCHA-Haiti-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168990",
-   "title": "Security Council LIVE: Syria’s fragile progress",
-   "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-04-2025-UNOCHA-Syria-11.jpg/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
   }
  ]
 }
