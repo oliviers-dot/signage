@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T05:15:05.781Z",
+ "fetched_at": "2026-12-16T16:06:45.163Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -50,6 +50,25 @@
    "date": "2026-12-17",
    "meetings": [
     {
+     "id": "9bde0588-8ea9-401d-b086-e8e3f2c22287",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-17T10:00:00",
+     "to": "2026-12-17T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/9bde0588-8ea9-401d-b086-e8e3f2c22287/2026-12-17"
+    },
+    {
      "id": "4977d03f-d23c-4b3b-aefb-64e7f30b8920",
      "body": "Fifth Committee",
      "bodyFull": "Fifth Committee",
@@ -86,6 +105,25 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/f1ef8e79-517f-46c5-8f77-179bd63f6c71/2026-12-17"
+    },
+    {
+     "id": "bcff95b4-d968-4c26-92a8-95be509eb1c9",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-17T15:00:00",
+     "to": "2026-12-17T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/bcff95b4-d968-4c26-92a8-95be509eb1c9/2026-12-17"
     },
     {
      "id": "17afc6ae-521a-4bc4-86d9-d2d2ae11869c",
