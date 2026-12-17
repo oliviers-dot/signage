@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T10:21:44.986Z",
+ "fetched_at": "2026-12-17T16:49:43.646Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -88,6 +88,25 @@
    "date": "2026-12-18",
    "meetings": [
     {
+     "id": "d5226d40-7d18-41a8-a8aa-db7b54a63941",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "",
+     "session": "",
+     "room": "",
+     "roomCode": "",
+     "from": "2026-12-18T10:00:00",
+     "to": "2026-12-18T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/d5226d40-7d18-41a8-a8aa-db7b54a63941/2026-12-18"
+    },
+    {
      "id": "f52b5b4f-3e5e-4584-a2d7-4fb8c40f3cad",
      "body": "General Assembly",
      "bodyFull": "General Assembly",
@@ -105,6 +124,25 @@
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/f52b5b4f-3e5e-4584-a2d7-4fb8c40f3cad/2026-12-18"
+    },
+    {
+     "id": "142c3271-d17c-4e91-8755-8e253e761a15",
+     "body": "Military Staff Committee",
+     "bodyFull": "Military Staff Committee",
+     "title": "",
+     "session": "",
+     "room": "Conference Room 8",
+     "roomCode": "8",
+     "from": "2026-12-18T11:00:00",
+     "to": "2026-12-18T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/142c3271-d17c-4e91-8755-8e253e761a15/2026-12-18"
     }
    ]
   }
