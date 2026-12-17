@@ -1,15 +1,23 @@
 {
- "fetched_at": "2026-12-16T18:53:46.446Z",
+ "fetched_at": "2026-12-17T00:53:55.507Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
   {
+   "id": "https://news.un.org/fr/story/2026/12/1160029",
+   "title": "Au Conseil de sécurité, le défi d’une paix durable au-delà des cessez-le-feu",
+   "summary": "Au printemps 2003, à Monrovia, des milliers de femmes vêtues de blanc se rassemblent, sous le soleil et la pluie, pour réclamer la fin de la seconde guerre civile libérienne.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160029",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-05-2024-UN-Photo-Liberia-UNMIL.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
    "id": "https://news.un.org/fr/story/2026/12/1160027",
    "title": "À l’heure du départ, Guterres dénonce l’impunité des grandes puissances",
    "summary": "À quinze jours de la fin de son mandat, le chef de l’ONU a dressé, mercredi, un sombre bilan de dix années marquées par la multiplication des conflits armés et le recul de la coopération internationale. Dans une critique à peine voilée des grandes puissances, le Portugais a dénoncé la banalisation de la guerre et l’impunité dont jouissent les Etats qui bafouent le droit international.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160027",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/22-10-2026-UN-Guterres-press.jpg/image560x340cropped.jpg",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
    "published": "2026-12-16T12:00:00.000Z"
   },
   {
@@ -154,14 +162,6 @@
    "summary": "Nicole, 12 ans, avait hâte de pouvoir se rendre en famille au pied du sapin de Noël de Zaporijjia, sa ville natale dans le sud-est de l’Ukraine. Quelques jours à peine après sa rencontre avec une équipe de l’Unicef, les résidents assemblés autour de l’arbre ont été pris pour cible par une attaque de drone. Plusieurs personnes, dont une mère et ses deux enfants en bas âge, ont été blessés durant l'attaque.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160007",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160006",
-   "title": "Burundi : El Niño menace plus de deux millions d’enfants",
-   "summary": "Inondations, déplacements de populations et risques sanitaires : au Burundi, plus de deux millions d’enfants sont exposés aux conséquences d’El Niño, dans un contexte de crises humanitaires cumulées, marqué notamment par l’afflux de réfugiés de l’est de la République démocratique du Congo (RDC), une épidémie de choléra et la menace d’Ebola.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160006",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
    "published": "2026-12-14T12:00:00.000Z"
   }
  ]

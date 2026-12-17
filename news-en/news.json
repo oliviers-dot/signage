@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-16T18:53:46.430Z",
+ "fetched_at": "2026-12-17T00:53:55.495Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169018",
+   "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+   "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169017",
+   "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+   "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-04.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169016",
+   "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+   "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg",
+   "published": "2026-12-16T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169015",
    "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
    "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168995",
-   "title": "Serbia: UN official calls for investigation after deadly blast",
-   "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Serbia-WHO-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168986",
-   "title": "Treating malnutrition, one child at a time in central Haiti",
-   "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168986",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
-   "published": "2026-12-13T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1168994",
-   "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-   "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168994",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UN-Youth-Office-Germany.jpg/image560x340cropped.jpg",
-   "published": "2026-12-12T12:00:00.000Z"
   }
  ]
 }
