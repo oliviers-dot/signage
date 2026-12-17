@@ -1,51 +1,8 @@
 {
- "fetched_at": "2026-12-17T03:16:42.925Z",
+ "fetched_at": "2026-12-17T10:21:44.986Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
-  {
-   "date": "2026-12-16",
-   "meetings": [
-    {
-     "id": "48e955a0-5fd4-4dfa-9202-38df91dfb8ca",
-     "body": "ACABQ",
-     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
-     "title": "Meeting (to be held via video-teleconference)",
-     "session": "",
-     "room": "Virtual meeting",
-     "roomCode": "",
-     "from": "2026-12-16T10:00:00",
-     "to": "2026-12-16T13:00:00",
-     "showFrom": true,
-     "showTo": true,
-     "intergov": true,
-     "closed": true,
-     "cancelled": false,
-     "following": false,
-     "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/48e955a0-5fd4-4dfa-9202-38df91dfb8ca/2026-12-16"
-    },
-    {
-     "id": "b1866bd9-2ce6-4de2-9a46-39538078dee5",
-     "body": "Fifth Committee",
-     "bodyFull": "Fifth Committee",
-     "title": "Informal consultations",
-     "session": "Eighty-first session",
-     "room": "Conference Room 3",
-     "roomCode": "3",
-     "from": "2026-12-16T16:00:00",
-     "to": "2026-12-16T18:00:00",
-     "showFrom": true,
-     "showTo": true,
-     "intergov": true,
-     "closed": true,
-     "cancelled": false,
-     "following": false,
-     "informal": true,
-     "link": "https://journal.un.org/en/meeting/Officials/b1866bd9-2ce6-4de2-9a46-39538078dee5/2026-12-16"
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "meetings": [
@@ -124,6 +81,30 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/17afc6ae-521a-4bc4-86d9-d2d2ae11869c/2026-12-17"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "meetings": [
+    {
+     "id": "f52b5b4f-3e5e-4584-a2d7-4fb8c40f3cad",
+     "body": "General Assembly",
+     "bodyFull": "General Assembly",
+     "title": "Informal meeting of the plenary to hear a briefing by the Secretary-General on the UN80 Initiative",
+     "session": "Eighty-first session",
+     "room": "Trusteeship Council Chamber",
+     "roomCode": "TRI",
+     "from": "2026-12-18T10:00:00",
+     "to": "2026-12-18T13:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": true,
+     "link": "https://journal.un.org/en/meeting/Officials/f52b5b4f-3e5e-4584-a2d7-4fb8c40f3cad/2026-12-18"
     }
    ]
   }
