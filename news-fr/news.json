@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-17T14:32:04.127Z",
+ "fetched_at": "2026-12-17T19:24:31.879Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160032",
+   "title": "Corne de l’Afrique : le chef de l’ONU s’inquiète des répercussions régionales de la guerre au Soudan",
+   "summary": "Le Secrétaire général des Nations Unies, António Guterres, s'est dit vivement préoccupé par la dégradation de la situation sécuritaire au Soudan et par le risque d'une nouvelle escalade régionale du conflit, sur fond de tensions croissantes dans la Corne de l'Afrique.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160032",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_IOM_Sudan_Blue%20Nile%20displacement.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160030",
+   "title": "Yémen : un million de civils pris au piège dans Taëz assiégée",
+   "summary": "Le chef des droits de l'homme de l'ONU a averti jeudi que la situation des civils pris au piège à Taëz, ville assiégée du Yémen, atteignait un point critique. Coupeés des approvisionnements essentiels et exposées aux hostilités, un million de personnes voient leur survie de plus en plus menacée.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160030",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/19-05-2025-UNOCHA-Yemen.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160029",
    "title": "Au Conseil de sécurité, le défi d’une paix durable au-delà des cessez-le-feu",
@@ -146,22 +162,6 @@
    "summary": "À l’approche des premières élections de son histoire, le Soudan du Sud doit impérativement renouer avec un cessez-le-feu et renforcer le dialogue politique afin de créer les conditions d’une transition pacifique, plaide l’ONU, alors que les tensions politiques, l’insécurité et la crise humanitaire s’aggravent dans le pays.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160009",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/20-10-2021_UNMISSS.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160005",
-   "title": "Soudan : des milliers de déplacés dans le Nil Bleu, les enfants frappés par la malnutrition",
-   "summary": "En six semaines, l’intensification des combats au Soudan a provoqué le déplacement de dizaines de milliers de personnes dans l’État du Nil Bleu, dont une majorité d’enfants. Pris au piège des violences, ces derniers sont également confrontés à des niveaux alarmants de malnutrition, a alerté lundi le Fonds des Nations Unies pour l’enfance (UNICEF).",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160005",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-09-2024-UNICEF-Sudan-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160007",
-   "title": "En Ukraine, la guerre s’intensifie malgré l'annonce d’une trêve de Noël",
-   "summary": "Nicole, 12 ans, avait hâte de pouvoir se rendre en famille au pied du sapin de Noël de Zaporijjia, sa ville natale dans le sud-est de l’Ukraine. Quelques jours à peine après sa rencontre avec une équipe de l’Unicef, les résidents assemblés autour de l’arbre ont été pris pour cible par une attaque de drone. Plusieurs personnes, dont une mère et ses deux enfants en bas âge, ont été blessés durant l'attaque.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160007",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
    "published": "2026-12-14T12:00:00.000Z"
   }
  ]
