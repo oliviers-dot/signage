@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-17T19:24:31.895Z",
+ "fetched_at": "2026-12-17T22:59:33.317Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542310",
+   "title": "Golán sirio: la muerte de cuatro cascos azules reaviva las tensiones por la presencia militar israelí",
+   "summary": "Un día después de la muerte de cuatro cascos azules nepalíes por disparos del Ejército israelí, el Consejo de Seguridad de la ONU prorroga por unanimidad el mandato de su misión en los Altos del Golán sirio. Desde la caída del régimen de Bashar al Assad, hace dos años, la presencia militar israelí en la zona se ha expandido.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542310",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-01-2026-UNDOF-patrol.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542308",
+   "title": "Venezuela, Altos del Golán, Palestina, Ecuador… Las noticias del jueves",
+   "summary": "La Corte Penal Internacional hace públicas órdenes de detención contra dos altos mandos militares venezolanos. La ONU condena la muerte de cuatro cascos azules en el Golán y prorroga su misión de observación. Las lluvias agravan el sufrimiento de los desplazados en Gaza. Una experta pide a Ecuador más garantías para evitar el uso indebido de datos personales.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542308",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/Embargoed%202/25-08-2025_Unsplash_Caracas.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542307",
    "title": "Dos cascos azules mueren en un ataque israelí contra una posición de la ONU en los Altos del Golán",
@@ -147,22 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542287",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-UNICEF-Ukraine-01.jpg/image560x340cropped.jpg",
    "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542285",
-   "title": "Los países ricos gastan más de 300 veces más en salud por persona que los países pobres, que tienen que pagar la deuda",
-   "summary": "Mientras los gobiernos de los países de ingresos altos destinan una media de 2814 dólares anuales por habitante a la salud, los de los países más pobres apenas invierten nueve. La creciente brecha en la financiación sanitaria, agravada por el peso de la deuda y los recortes de la ayuda internacional, amenaza con revertir los avances hacia la cobertura sanitaria universal, advierte la agencia de salud de la ONU.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542285",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/08-10-2026-Adobe-Stock-pregnancy-hypertension.jpg/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542283",
-   "title": "Jineth Bedoya: Cuando violentas a una comunicadora, le quitas la posibilidad a una comunidad de que pueda informarse",
-   "summary": "La periodista colombiana Jineth Bedoya urge a la sociedad a respetar a las mujeres que deciden alzar la voz.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542283",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_2.jpg/image560x340cropped.jpg",
-   "published": "2026-12-10T12:00:00.000Z"
   }
  ]
 }
