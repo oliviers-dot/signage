@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T16:49:43.646Z",
+ "fetched_at": "2026-12-17T21:00:01.251Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -91,7 +91,7 @@
      "id": "d5226d40-7d18-41a8-a8aa-db7b54a63941",
      "body": "ACABQ",
      "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
-     "title": "",
+     "title": "Meeting (to be held remotely without physical presence)",
      "session": "",
      "room": "",
      "roomCode": "",
@@ -105,6 +105,25 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/d5226d40-7d18-41a8-a8aa-db7b54a63941/2026-12-18"
+    },
+    {
+     "id": "ad5d5f75-80c8-4f88-90c8-256b1eca6215",
+     "body": "Security Council Committee established pursuant to resolution 1540 (2004)",
+     "bodyFull": "Security Council Committee established pursuant to resolution 1540 (2004)",
+     "title": "Open briefing for Member States and international, regional and sub-regional organizations",
+     "session": "",
+     "room": "Conference Room 1",
+     "roomCode": "1",
+     "from": "2026-12-18T10:00:00",
+     "to": "2026-12-18T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/ad5d5f75-80c8-4f88-90c8-256b1eca6215/2026-12-18"
     },
     {
      "id": "f52b5b4f-3e5e-4584-a2d7-4fb8c40f3cad",
@@ -129,7 +148,7 @@
      "id": "142c3271-d17c-4e91-8755-8e253e761a15",
      "body": "Military Staff Committee",
      "bodyFull": "Military Staff Committee",
-     "title": "",
+     "title": "2166th meeting",
      "session": "",
      "room": "Conference Room 8",
      "roomCode": "8",
@@ -143,6 +162,25 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/142c3271-d17c-4e91-8755-8e253e761a15/2026-12-18"
+    },
+    {
+     "id": "9f8da21f-383d-4194-ac02-08117310a2bc",
+     "body": "Security Council Committee established pursuant to resolution 1540 (2004)",
+     "bodyFull": "Security Council Committee established pursuant to resolution 1540 (2004)",
+     "title": "Open briefing for Member States and international, regional and sub-regional organizations",
+     "session": "",
+     "room": "Conference Room 1",
+     "roomCode": "1",
+     "from": "2026-12-18T15:00:00",
+     "to": "2026-12-18T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/9f8da21f-383d-4194-ac02-08117310a2bc/2026-12-18"
     }
    ]
   }
