@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T12:14:42.441Z",
+ "fetched_at": "2026-12-18T17:45:27.488Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -129,7 +129,7 @@
      "room": "Security Council Chamber",
      "roomCode": "SCC",
      "from": "2026-12-18T15:00:00",
-     "to": "2026-12-18T16:30:00",
+     "to": "2026-12-18T18:00:00",
      "showFrom": true,
      "showTo": false,
      "intergov": true,
