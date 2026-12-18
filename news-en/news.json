@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-18T19:58:49.223Z",
+ "fetched_at": "2026-12-18T23:38:50.329Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169032",
+   "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+   "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image560x340cropped.jpg",
+   "published": "2026-12-18T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169031",
+   "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+   "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image560x340cropped.jpg",
+   "published": "2026-12-18T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169027",
    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
@@ -146,22 +162,6 @@
    "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on. Meanwhile insecurity, smuggling and soaring prices are fuelling public anger.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-04-2026-WFP-Lebanon-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-15T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169005",
-   "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-   "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Kenya-IGF-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-15T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169003",
-   "title": "Child homicide rates in Latin America and Caribbean triple global average",
-   "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg",
    "published": "2026-12-15T12:00:00.000Z"
   }
  ]
