@@ -1,9 +1,57 @@
 {
- "fetched_at": "2026-12-18T08:37:52.185Z",
+ "fetched_at": "2026-12-18T15:25:05.321Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160037",
+   "title": "L’adieu du Conseil de sécurité à Guterres, un rare moment d’unité",
+   "summary": "Il aura fallu attendre les adieux d’António Guterres pour voir le Conseil de sécurité, si souvent divisé sur les grands conflits mondiaux, offrir une rare démonstration d’unité. Sous un tonnerre d’applaudissements, ses quinze membres ont adopté par acclamation, jeudi, une résolution rendant hommage au chef de l’ONU, qui quittera ses fonctions à la fin du mois, après dix ans à la tête de l’organisation.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160037",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/27-10-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160036",
+   "title": "Les crimes contre les Casques bleus restent largement impunis, selon un rapport de l’ONU",
+   "summary": "Depuis 1948, près de 1 100 soldats de la paix ont été tués et plus de 3 000 blessés du fait d’actes de malveillance. Au lendemain de la mort de quatre Casques bleus népalais sur le Golan, le Conseil de sécurité s’est penché jeudi sur les moyens de traduire en justice les auteurs de ces violences, alors même que l’ONU réduit sa présence sur le terrain.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160036",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/11/23-11-2018_UNIC_DSM-March.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160031",
+   "title": "Soudan du Sud : le nombre de victimes civiles bondit d'un tiers en trois mois",
+   "summary": "Plus de 1 160 civils ont été tués, blessés, enlevés ou victimes de violences sexuelles liées au conflit au Soudan du Sud entre juillet et septembre 2026, selon une note d’information publiée jeudi par la Mission des Nations Unies dans le pays (MINUSS). L’ONU s’inquiète de la persistance des violences communautaires, alimentées par les cycles de représailles et une impunité quasi généralisée.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160031",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/18-11-2020-UNMISS-Pibor-Violence.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160034",
+   "title": "RDC : Ebola recule dans les provinces épargnées par l’insécurité, mais persiste dans les zones de violences",
+   "summary": "Les violences armées dans l’est de la République démocratique du Congo (RDC) menacent la riposte à l’épidémie d’Ebola. Dans les provinces du Nord-Kivu, de l’Ituri et du Haut-Uélé, qui concentrent plus de 95 % des nouveaux cas, la détérioration de la situation sécuritaire depuis novembre entrave l’accès des équipes sanitaires aux populations touchées. L’Organisation mondiale de la santé (OMS) a sonné l’alarme jeudi, alors que son directeur général est attendu dans le pays.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160034",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/26-11-2026_WHO_DRC_EBOLA_ALAIN_VISITS.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160035",
+   "title": "Golan syrien : la mort de quatre Casques bleus ravive les tensions autour de la présence militaire israélienne",
+   "summary": "Au lendemain de la mort de quatre soldats de la paix népalais sous les tirs de l’armée israélienne, le Conseil de sécurité de l’ONU a reconduit à l’unanimité, jeudi, le mandat de sa mission sur le plateau du Golan syrien. Depuis la chute du régime de Bachar Al-Assad, il y a deux ans, la présence militaire israélienne dans la zone tampon entrave le travail des Casques bleus et suscite les protestations de Damas.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160035",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-01-2026-UNDOF-patrol.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160033",
+   "title": "Cisjordanie : la colonisation israélienne s’accélère malgré les injonctions de l’ONU",
+   "summary": "A Masafer Yatta, dans le sud de la Cisjordanie occupée, une mère couche ses enfants sans leur enlever leurs chaussures, pour qu’ils puissent s’enfuir si des colons israéliens attaquent en pleine nuit. Dans la vallée du Jourdain, Najia, 46 ans, et sa famille sont empêchées par des soldats et des colons israéliens d’accéder aux pâturages dont dépend leur subsistance.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160033",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_OCHA_Palestine_olive_grove.jpg/image560x340cropped.jpg",
+   "published": "2026-12-17T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160032",
    "title": "Corne de l’Afrique : le chef de l’ONU s’inquiète des répercussions régionales de la guerre au Soudan",
@@ -115,54 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160017",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/29-06-2026-AdobeStock_AI_01.jpg/image560x340cropped.jpg",
    "published": "2026-12-15T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160018",
-   "title": "Haïti : les soutiens des gangs échappent encore largement aux sanctions",
-   "summary": "Quatre ans après l’instauration d’un régime de sanctions onusiennes contre les fauteurs de trouble en Haïti, seuls neuf individus et deux entités figurent sur la liste noire du Conseil de sécurité. Mardi, plusieurs de ses membres ont plaidé pour que les mesures frappent davantage les réseaux politiques, économiques et financiers qui permettent aux gangs de prospérer dans l’île. Or, aucune nouvelle inscription n’est intervenue en 2026.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160018",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-Adobe-Stock-Haiti.jpg/image560x340cropped.jpg",
-   "published": "2026-12-15T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160015",
-   "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
-   "summary": "Les autorités russes ont commis un crime contre l’humanité de persécution en imposant leur système éducatif et un enseignement patriotique et militaire aux enfants ukrainiens dans les territoires occupés, afin d’effacer leur identité nationale et de les rallier à la Russie. C’est la conclusion d’un nouveau rapport de la Commission internationale indépendante d’enquête des Nations Unies sur l’Ukraine, publié mardi.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160015",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/17-01-2025-UNICEF-Ukraine-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-15T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160010",
-   "title": "Le colonialisme change de visage, la lutte se poursuit",
-   "summary": "Soixante-six ans après l'adoption de la Déclaration sur l'octroi de l'indépendance aux pays et aux peuples coloniaux, l'Assemblée générale des Nations Unies a marqué lundi la deuxième Journée internationale contre le colonialisme. Au-delà des 17 territoires non autonomes* encore privés d'autodétermination, les intervenants ont largement dénoncé les formes contemporaines de domination, de l'usage de la dette comme moyen de pression aux ingérences politiques.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160010",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/20-01-2022_UNICEF_Scotland.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160012",
-   "title": "« Imparfaite, certes. Mais indispensable » : Guterres revient sur une décennie à la tête de l’ONU",
-   "summary": "L’Assemblée générale des Nations Unies a rendu un vibrant hommage, lundi, à António Guterres, saluant sa « contribution exceptionnelle » aux travaux de l’Organisation et son engagement en faveur du multilatéralisme, à l’occasion de la fin prochaine de ses dix années à la tête de l’ONU.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160012",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160011",
-   "title": "Syrie : de nouvelles découvertes révèlent l’ampleur de l’héritage chimique d’Al-Assad",
-   "summary": "Deux ans après la chute de Bachar Al-Assad, la Syrie n’en a pas fini avec l’arsenal chimique de l’ancien régime. Lundi, l’Organisation pour l’interdiction des armes chimiques (OIAC) a annoncé la découverte de deux nouvelles munitions susceptibles de contenir des agents toxiques. Forte d’une coopération sans précédent avec les autorités de Damas, l’organisation espère mesurer, d’ici à la mi-2027, l’ampleur des opérations de destruction restant à mener.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160011",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/05-01-2021-UNHCR-Aleppo-Syria.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160009",
-   "title": "Soudan du Sud : l’ONU appelle à un dialogue inclusif avant les premières élections",
-   "summary": "À l’approche des premières élections de son histoire, le Soudan du Sud doit impérativement renouer avec un cessez-le-feu et renforcer le dialogue politique afin de créer les conditions d’une transition pacifique, plaide l’ONU, alors que les tensions politiques, l’insécurité et la crise humanitaire s’aggravent dans le pays.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160009",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/20-10-2021_UNMISSS.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
   }
  ]
 }

@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-18T08:37:52.162Z",
+ "fetched_at": "2026-12-18T15:25:05.306Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169025",
+   "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+   "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-07-2025-IOM-Belgium.jpg/image560x340cropped.jpg",
+   "published": "2026-12-18T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169024",
    "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
@@ -154,14 +162,6 @@
    "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169001",
-   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-   "summary": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UNHRC-Volker-Turk.jpg/image560x340cropped.jpg",
    "published": "2026-12-14T12:00:00.000Z"
   }
  ]
