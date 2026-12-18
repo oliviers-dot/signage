@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-18T15:25:05.306Z",
+ "fetched_at": "2026-12-18T19:58:49.223Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169027",
+   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+   "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-18T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169025",
    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
@@ -155,14 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169003",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg",
    "published": "2026-12-15T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169002",
-   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-   "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
   }
  ]
 }

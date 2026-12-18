@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-18T15:25:05.333Z",
+ "fetched_at": "2026-12-18T19:58:49.253Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542312",
+   "title": "Venezuela, Cuba, migrantes y refugiados, Afganistán, Guinea Ecuatorial… Las noticias del viernes",
+   "summary": "El Secretario General celebra los indultos y la liberación de presos en Venezuela. Guterres celebra el indulto de 709 presos en Cuba. La OIM pide combatir el sentimiento antimigratorio. Millones de niños afganos sufrirán malnutrición y miles podrían morir este invierno. Expertos piden a Guinea Ecuatorial frenar la deportación de un refugiado eritreo.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542312",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/30-12-2025_Wiki_Caracas.jpg/image560x340cropped.jpg",
+   "published": "2026-12-18T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542311",
    "title": "Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
@@ -154,14 +162,6 @@
    "summary": "¿Por qué algunos niños pueden ir a la escuela y otros no? ¿Por qué unos tienen comida de sobra mientras otros pasan hambre? ¿Por qué tienen que sufrir por guerras que no pueden detener? Estas son algunas de las preguntas que la directora ejecutiva de UNICEF, Catherine Russell, escucha de niños de todo el mundo.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542291",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg",
-   "published": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542288",
-   "title": "Desigualdad sanitaria, refugiados sin refugio, Ucrania, derechos humanos… Las noticias del viernes",
-   "summary": "Los países ricos gastan más de 300 veces más en salud que los pobres. Millones de desplazados afrontan el invierno en viviendas precarias. Las víctimas civiles de la guerra en Ucrania aumentan un 63% en un año. Expertos alertan de amenazas para silenciar a los defensores de los derechos humanos.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542288",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/20-08-2026-UNICEF-Guinea-Bissau.jpg/image560x340cropped.jpg",
    "published": "2026-12-11T12:00:00.000Z"
   }
  ]
