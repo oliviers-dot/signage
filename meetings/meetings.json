@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T11:52:03.348Z",
+ "fetched_at": "2026-12-19T16:43:45.006Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -8,26 +8,45 @@
    "meetings": []
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "meetings": [
     {
-     "id": "01a289ef-75f2-7a64-a066-79ddf306d058",
-     "body": "Security Council Committee established pursuant to resolution 1970 (2011) concerning Libya",
-     "bodyFull": "Security Council Committee established pursuant to resolution 1970 (2011) concerning Libya",
+     "id": "b2215a5a-5041-4582-89f3-eb886988b79c",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
      "title": "",
      "session": "",
-     "room": "Conference Room 7",
-     "roomCode": "7",
-     "from": "2026-12-22T10:00:00",
-     "to": "2026-12-22T12:00:00",
+     "room": "Security Council Chamber",
+     "roomCode": "SCC",
+     "from": "2026-12-21T10:00:00",
+     "to": "2026-12-21T13:00:00",
      "showFrom": true,
-     "showTo": true,
+     "showTo": false,
      "intergov": true,
-     "closed": true,
+     "closed": false,
      "cancelled": false,
      "following": false,
      "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/01a289ef-75f2-7a64-a066-79ddf306d058/2026-12-22"
+     "link": "https://journal.un.org/en/meeting/Officials/b2215a5a-5041-4582-89f3-eb886988b79c/2026-12-21"
+    },
+    {
+     "id": "01a28b35-7888-7262-94ff-622e587c37ca",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
+     "title": "",
+     "session": "",
+     "room": "Security Council Chamber",
+     "roomCode": "SCC",
+     "from": "2026-12-21T15:00:00",
+     "to": "2026-12-21T18:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/01a28b35-7888-7262-94ff-622e587c37ca/2026-12-21"
     }
    ]
   }
