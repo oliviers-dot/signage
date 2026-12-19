@@ -1,0 +1,44 @@
+name: Focus region screens
+
+# Countries of each region (REST) and their values (MCP) from UN System Data Commons, for region-fr/, region-en/, region-es/.
+# Runs every morning, by hand, or when the region list or the script change (on the branch that changed them).
+on:
+  schedule:
+    - cron: "37 6 * * *"
+  workflow_dispatch:
+  push:
+    paths: [regions.json, scripts/regions.mjs, .github/workflows/regions.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regions-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  regions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Read the regions from UN System Data Commons
+        run: node scripts/regions.mjs
+
+      - name: Save regions-data.json and regions-geo.json
+        run: |
+          if [ -n "$(git status --porcelain regions-data.json regions-geo.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add regions-data.json regions-geo.json
+            git commit -m "Update Focus region data"
+            git pull --rebase --autostash
+            git push
+          else
+            echo "Nothing to save."
+          fi
