@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T21:42:41.293Z",
+ "fetched_at": "2026-12-19T00:55:17.270Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -157,6 +157,30 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/310db202-85ed-4eb4-b361-7bc56842d834/2026-12-18"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "meetings": [
+    {
+     "id": "01a28b35-7888-7262-94ff-622e587c37ca",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
+     "title": "",
+     "session": "",
+     "room": "Security Council Chamber",
+     "roomCode": "SCC",
+     "from": "2026-12-21T15:00:00",
+     "to": "2026-12-21T18:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/01a28b35-7888-7262-94ff-622e587c37ca/2026-12-21"
     }
    ]
   }
