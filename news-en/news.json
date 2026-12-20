@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-20T12:44:51.045Z",
+ "fetched_at": "2026-12-20T17:31:47.688Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169026",
+   "title": "The courage to speak out and defend human rights",
+   "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_4.jpg/image560x340cropped.jpg",
+   "published": "2026-12-20T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169022",
    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
@@ -154,14 +162,6 @@
    "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169009",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UN-GA-artificial-intelligence.jpg/image560x340cropped.jpg",
-   "published": "2026-12-15T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169010",
-   "title": "Cuba facing its ‘most difficult year’ in decades",
-   "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-03.jpg/image560x340cropped.jpg",
    "published": "2026-12-15T12:00:00.000Z"
   }
  ]
