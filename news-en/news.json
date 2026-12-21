@@ -1,9 +1,65 @@
 {
- "fetched_at": "2026-12-21T14:58:46.030Z",
+ "fetched_at": "2026-12-21T22:33:57.894Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169043",
+   "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+   "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169042",
+   "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+   "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169041",
+   "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+   "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/18-04-2026-UNIFIL-Patrol.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169040",
+   "title": "Famine projected in three areas of South Sudan by March",
+   "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-07-2025-WFP-South-Sudan-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169038",
+   "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+   "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169036",
+   "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+   "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_Basketball.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169037",
+   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+   "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
+   "published": "2026-12-20T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169026",
    "title": "The courage to speak out and defend human rights",
@@ -107,62 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg",
    "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169017",
-   "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-   "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169016",
-   "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-   "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169015",
-   "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-   "summary": "War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169013",
-   "title": "Security Council LIVE: How do we make peace last?",
-   "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/03/29-03-2018_NICA_750383-UNMIL.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169012",
-   "title": "Ukraine: War and cold forced nearly 4 million to flee",
-   "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169011",
-   "title": "Bhutan certified malaria-free by WHO",
-   "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2012/04/14830/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169009",
-   "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-   "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UN-GA-artificial-intelligence.jpg/image560x340cropped.jpg",
-   "published": "2026-12-15T12:00:00.000Z"
   }
  ]
 }

@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-21T14:58:46.049Z",
+ "fetched_at": "2026-12-21T22:33:57.909Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160047",
+   "title": "EN DIRECT | Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population",
+   "summary": "Au Soudan, les combats s’étendent à l’État du Nil Bleu, les frappes de drones font des victimes civiles à travers le pays et les tensions avec l’Éthiopie voisine s’accentuent. Le Conseil de sécurité se réunit lundi, alors que les efforts visant à obtenir un cessez-le-feu restent au point mort et que la famine persiste dans certaines régions du pays. Suivez notre couverture de la réunion en direct.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160047",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160046",
    "title": "Ebola en RDC : aux côtés des soignants, le chef de l'OMS plaide pour la paix",
@@ -154,14 +162,6 @@
    "summary": "Les violences à Baidoa, dans le sud-ouest de la Somalie, ont provoqué le déplacement de plus de 30.000 personnes et fait neuf morts et 150 blessés parmi les civils, selon une alerte publiée mardi par le Haut-Commissariat des Nations Unies pour les réfugiés (HCR).",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160025",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-05-2021_UNSOM_Baidoa.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160024",
-   "title": "Haïti : plus de 30.000 déplacés en deux semaines à Carrefour et Port-au-Prince",
-   "summary": "Plus de 30.000 personnes ont fui les violences armées depuis le 30 novembre dans la région de Port-au-Prince, selon un bilan partiel de l'ONU. Des milliers d'autres attendent encore de pouvoir quitter Carrefour, aux portes de la capitale, où 297 personnes ont été tuées en neuf jours lors d'une opération contre les gangs.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160024",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg",
    "published": "2026-12-16T12:00:00.000Z"
   }
  ]
