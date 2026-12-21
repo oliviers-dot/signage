@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-21T00:22:02.069Z",
+ "fetched_at": "2026-12-21T14:58:46.049Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160046",
+   "title": "Ebola en RDC : aux côtés des soignants, le chef de l'OMS plaide pour la paix",
+   "summary": "Des centres de santé pillés et incendiés, des soignants en fuite, des malades d'Ebola introuvables : dans l'est de la République démocratique du Congo (RDC), la violence armée nourrit l'épidémie. Une dizaine de jours après avoir appelé le Conseil de sécurité de l'ONU à soutenir une trêve d'au moins six mois, le directeur général de l'Organisation mondiale de la Santé (OMS), Tedros Adhanom Ghebreyesus, s'est rendu sur place avant tout pour soutenir les soignants, mobilisés en pleine période des fêtes dans des conditions dangereuses. Il entend aussi faire avancer cette trêve et renforcer la confiance des communautés dans la riposte.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160046",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-dec-DrTedros-RDC-rwampara.jpg/image560x340cropped.jpg",
+   "published": "2026-12-20T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160040",
    "title": "Afghanistan : la double peine des femmes",
@@ -154,14 +162,6 @@
    "summary": "Plus de 30.000 personnes ont fui les violences armées depuis le 30 novembre dans la région de Port-au-Prince, selon un bilan partiel de l'ONU. Des milliers d'autres attendent encore de pouvoir quitter Carrefour, aux portes de la capitale, où 297 personnes ont été tuées en neuf jours lors d'une opération contre les gangs.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160024",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160026",
-   "title": "Fonds d’urgence de l’ONU : 275 millions de dollars promis pour sauver des vies",
-   "summary": "Trente-huit pays ont promis mardi 275 millions de dollars au Fonds central d’intervention d’urgence des Nations Unies (CERF) pour financer des opérations humanitaires en 2027. Cet engagement, annoncé lors de la conférence annuelle des donateurs au siège de l’ONU, à New York, intervient alors que les besoins humanitaires explosent et que les financements internationaux se raréfient.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160026",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/29-09-2026-UNHCR-Burundi.jpg/image560x340cropped.jpg",
    "published": "2026-12-16T12:00:00.000Z"
   }
  ]
