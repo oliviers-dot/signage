@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-22T10:51:21.422Z",
+ "fetched_at": "2026-12-22T17:57:09.916Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542316",
+   "title": "El Consejo de Seguridad recomienda a Catherine Pollard como Secretaria General interina de la ONU",
+   "summary": "La propuesta será ahora examinada por la Asamblea General, integrada por 193 miembros, que tiene la autoridad para realizar el nombramiento.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542316",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542322",
+   "title": "China confirma tres casos de coronavirus MERS-CoV, uno de ellos mortal",
+   "summary": "El virus se transmite a las personas a través de camellos y dromedarios infectados y puede causar el síndrome respiratorio de Oriente Medio. La enfermedad se conoce desde 2012. Los tres casos se detectaron en la ciudad china de Urumqi y uno de ellos acabó en fallecimiento.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542322",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/21-01-2020-Coronavirus-NIH.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542321",
    "title": "RD Congo: el director de la OMS pide paz para poder hacer frente al ébola",
@@ -147,22 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542299",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Kenya-IGF-01.jpg/image560x340cropped.jpg",
    "published": "2026-12-15T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542298",
-   "title": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
-   "summary": "La violencia de los grupos armados está arrebatando la infancia a miles de menores en la región. El fondo para la infancia alerta de que también están expuestos al reclutamiento, la explotación sexual, las amenazas y el desplazamiento forzado.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542298",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542297",
-   "title": "\"Imperfecta, sí. Pero imprescindible\": Guterres hace balance de una década al frente de la ONU",
-   "summary": "Guterres se mostró consciente de las fracturas geopolíticas, los conflictos en aumento y la impunidad rampante, que deja abiertas al retirarse de su cargo, pero juró fidelidad a la Organización de por vida.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542297",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-   "published": "2026-12-14T12:00:00.000Z"
   }
  ]
 }

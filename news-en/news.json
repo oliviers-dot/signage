@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-22T10:51:21.383Z",
+ "fetched_at": "2026-12-22T17:57:09.892Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169046",
+   "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+   "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
+   "published": "2026-12-22T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169045",
+   "title": "As super El Niño peaks, impact will last through 2027",
+   "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-Climate-Visuals-Bangladesh.jpg/image560x340cropped.jpg",
+   "published": "2026-12-22T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169043",
    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
@@ -147,22 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg",
    "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169020",
-   "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-   "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-UNOCHA-Yemen-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169018",
-   "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-   "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
   }
  ]
 }
