@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-22T17:57:09.904Z",
+ "fetched_at": "2026-12-22T22:58:40.455Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160056",
+   "title": "Catherine Pollard : une carrière dans les coulisses des Nations Unies",
+   "summary": "Catherine Pollard, haute fonctionnaire de l'ONU forte de plusieurs décennies d'expérience au sein de l'Organisation, a été recommandée par le Conseil de sécurité au poste de Secrétaire générale des Nations Unies par intérim. Si l'Assemblée générale la nomme, elle deviendra la première femme à diriger l'Organisation.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160056",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard.jpg/image560x340cropped.jpg",
+   "published": "2026-12-22T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160052",
+   "title": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre",
+   "summary": "Les attaques incessantes contraignent des centaines de milliers d’enfants à travers l’Ukraine à passer une part toujours plus importante de leur enfance sous terre, a alerté mardi le Fonds des Nations Unies pour l’enfance (UNICEF).",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160052",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/30-07-2026_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-22T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160054",
    "title": "Gaza et Cisjordanie : l'ONU demande 4,6 milliards de dollars pour faire face à l'urgence humanitaire",
@@ -14,8 +30,8 @@
   },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160053",
-   "title": "El Niño : le pic approche, mais ses conséquences vont durer jusqu’en 2027 - OMM",
-   "summary": "L’actuel épisode El Niño record approche de son pic et devrait rester « très intense » de janvier à mars prochain même s’il devrait progressivement s’atténuer, selon les dernières prévisions saisonnières de l’agence météo de l’ONU. Mais ses effets sur le climat mondial devraient se prolonger bien au-delà.",
+   "title": "El Niño : le pic approche, mais ses conséquences vont durer jusqu’en 2027",
+   "summary": "L’actuel épisode El Niño record approche de son pic et devrait rester « très intense » de janvier à mars prochain même s’il devrait progressivement s’atténuer, selon les dernières prévisions saisonnières de l’agence météorologique de l’ONU. Mais ses effets sur le climat mondial devraient se prolonger bien au-delà.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160053",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-Climate-Visuals-Bangladesh.jpg/image560x340cropped.jpg",
    "published": "2026-12-22T12:00:00.000Z"
@@ -146,22 +162,6 @@
    "summary": "Les violences armées dans l’est de la République démocratique du Congo (RDC) menacent la riposte à l’épidémie d’Ebola. Dans les provinces du Nord-Kivu, de l’Ituri et du Haut-Uélé, qui concentrent plus de 95 % des nouveaux cas, la détérioration de la situation sécuritaire depuis novembre entrave l’accès des équipes sanitaires aux populations touchées. L’Organisation mondiale de la santé (OMS) a sonné l’alarme jeudi, alors que son directeur général est attendu dans le pays.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160034",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/26-11-2026_WHO_DRC_EBOLA_ALAIN_VISITS.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160035",
-   "title": "Golan syrien : la mort de quatre Casques bleus ravive les tensions autour de la présence militaire israélienne",
-   "summary": "Au lendemain de la mort de quatre soldats de la paix népalais sous les tirs de l’armée israélienne, le Conseil de sécurité de l’ONU a reconduit à l’unanimité, jeudi, le mandat de sa mission sur le plateau du Golan syrien. Depuis la chute du régime de Bachar Al-Assad, il y a deux ans, la présence militaire israélienne dans la zone tampon entrave le travail des Casques bleus et suscite les protestations de Damas.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160035",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-01-2026-UNDOF-patrol.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160033",
-   "title": "Cisjordanie : la colonisation israélienne s’accélère malgré les injonctions de l’ONU",
-   "summary": "A Masafer Yatta, dans le sud de la Cisjordanie occupée, une mère couche ses enfants sans leur enlever leurs chaussures, pour qu’ils puissent s’enfuir si des colons israéliens attaquent en pleine nuit. Dans la vallée du Jourdain, Najia, 46 ans, et sa famille sont empêchées par des soldats et des colons israéliens d’accéder aux pâturages dont dépend leur subsistance.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160033",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_OCHA_Palestine_olive_grove.jpg/image560x340cropped.jpg",
    "published": "2026-12-17T12:00:00.000Z"
   }
  ]

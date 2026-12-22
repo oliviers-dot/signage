@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-22T17:57:09.892Z",
+ "fetched_at": "2026-12-22T22:58:40.438Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169058",
+   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+   "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-22T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169057",
+   "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+   "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the United Nations if appointed by the General Assembly.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard.jpg/image560x340cropped.jpg",
+   "published": "2026-12-22T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169054",
+   "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+   "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-22T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169046",
    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-07-2025-IOM-Belgium.jpg/image560x340cropped.jpg",
    "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169024",
-   "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-   "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow live meeting coverage below.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/11/23-11-2018_UNIC_DSM-March.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169023",
-   "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-   "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/14-12-2026-UNMISS-Jean-Pierre-Lacroix.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169019",
-   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-   "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
   }
  ]
 }
