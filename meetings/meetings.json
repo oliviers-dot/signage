@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T17:53:41.343Z",
+ "fetched_at": "2026-12-22T22:50:27.097Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -100,6 +100,49 @@
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/01a27bc5-fc2f-7d06-aeea-5a9b9c582b15/2026-12-22"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "meetings": [
+    {
+     "id": "01a29f49-29ce-706a-969b-30e0b8520b7d",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
+     "title": "10310th meeting",
+     "session": "",
+     "room": "Security Council Chamber",
+     "roomCode": "SCC",
+     "from": "2026-12-23T10:00:00",
+     "to": "2026-12-23T11:30:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/01a29f49-29ce-706a-969b-30e0b8520b7d/2026-12-23"
+    },
+    {
+     "id": "01a29f49-29ce-7b50-a97d-22b414ee4bf6",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
+     "title": "10311th meeting",
+     "session": "",
+     "room": "Security Council Chamber",
+     "roomCode": "SCC",
+     "from": "2026-12-23T11:30:01",
+     "to": "2026-12-23T13:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/01a29f49-29ce-7b50-a97d-22b414ee4bf6/2026-12-23"
     }
    ]
   }
