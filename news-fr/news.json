@@ -1,13 +1,45 @@
 {
- "fetched_at": "2026-12-21T22:33:57.909Z",
+ "fetched_at": "2026-12-22T03:34:30.706Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
   {
+   "id": "https://news.un.org/fr/story/2026/12/1160051",
+   "title": "Liban : un risque « réel » de vide sécuritaire à l'approche du départ des Casques bleus",
+   "summary": "Le risque d'un vide sécuritaire au Liban après le retrait des Casques bleus « est réel », a déclaré lundi le chef des opérations de paix de l'ONU, alors que le mandat de la Force intérimaire des Nations Unies au Liban (FINUL) expire à la fin du mois.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160051",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/18-04-2026-UNIFIL-Patrol.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160050",
+   "title": "Le Conseil de sécurité recommande la nomination de Catherine Pollard au poste de Secrétaire générale par intérim de l’ONU",
+   "summary": "Le Conseil de sécurité des Nations Unies a adopté lundi une résolution recommandant à l’Assemblée générale de nommer Catherine Pollard au poste de Secrétaire générale par intérim des Nations Unies, alors que le processus de sélection du successeur d’António Guterres se poursuit.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160050",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160048",
+   "title": "Soudan du Sud : la famine aux portes de trois comtés de Jonglei",
+   "summary": "Au Soudan du Sud, la famine menace trois comtés de l'État de Jonglei d'ici à mars 2027. Face à une crise alimentaire aggravée par les conflits, les déplacements de population et l'effondrement des moyens de subsistance, les agences de l'ONU réclament une mobilisation immédiate. Sans aide d'urgence, financements et accès humanitaire sécurisé, des milliers de vies pourraient basculer.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160048",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2019/02/22FEB2019_UNICEF-UN0272251-South%20Sudan_Malnutrition%20Al%20Sabbah.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160049",
+   "title": "Bien plus qu'un jeu, le basketball ouvre de nouveaux horizons aux jeunes",
+   "summary": "Des rues de Brooklyn aux terrains du monde entier, le basketball offre aux jeunes un sentiment d’appartenance, de la confiance en soi et des perspectives d’avenir. À l’occasion de la Journée mondiale du basketball, les Nations Unies et la Fédération internationale de basketball (FIBA) unissent leurs forces pour mettre ce pouvoir fédérateur au service de la jeunesse.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160049",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_Basketball.jpg/image560x340cropped.jpg",
+   "published": "2026-12-21T12:00:00.000Z"
+  },
+  {
    "id": "https://news.un.org/fr/story/2026/12/1160047",
-   "title": "EN DIRECT | Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population",
-   "summary": "Au Soudan, les combats s’étendent à l’État du Nil Bleu, les frappes de drones font des victimes civiles à travers le pays et les tensions avec l’Éthiopie voisine s’accentuent. Le Conseil de sécurité se réunit lundi, alors que les efforts visant à obtenir un cessez-le-feu restent au point mort et que la famine persiste dans certaines régions du pays. Suivez notre couverture de la réunion en direct.",
+   "title": "Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population",
+   "summary": "Au Soudan, les combats s'étendent à l'État du Nil Bleu, les frappes de drones font des victimes civiles à travers le pays et les tensions avec l'Éthiopie voisine s'accentuent. Le Conseil de sécurité s'est réuni lundi, alors que les efforts visant à obtenir un cessez-le-feu restent au point mort et que la famine persiste dans certaines régions du pays.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160047",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
    "published": "2026-12-21T12:00:00.000Z"
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160030",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/19-05-2025-UNOCHA-Yemen.jpg/image560x340cropped.jpg",
    "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160029",
-   "title": "Au Conseil de sécurité, le défi d’une paix durable au-delà des cessez-le-feu",
-   "summary": "Au printemps 2003, à Monrovia, des milliers de femmes vêtues de blanc se rassemblent, sous le soleil et la pluie, pour réclamer la fin de la seconde guerre civile libérienne.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160029",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-05-2024-UN-Photo-Liberia-UNMIL.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160027",
-   "title": "À l’heure du départ, Guterres dénonce l’impunité des grandes puissances",
-   "summary": "À quinze jours de la fin de son mandat, le chef de l’ONU a dressé, mercredi, un sombre bilan de dix années marquées par la multiplication des conflits armés et le recul de la coopération internationale. Dans une critique à peine voilée des grandes puissances, le Portugais a dénoncé la banalisation de la guerre et l’impunité dont jouissent les Etats qui bafouent le droit international.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160027",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160028",
-   "title": "IA : qui répondra quand la machine fera des dégâts ?",
-   "summary": "Le développement de l’intelligence artificielle (IA) autonome, capable d’agir avec une supervision humaine limitée, fait peser des risques croissants sur les droits humains, de la surveillance de masse aux cyberattaques, en passant par les applications militaires. Face à ces menaces, le Haut-Commissaire des Nations Unies aux droits de l’homme, Volker Türk, appelle à renforcer d’urgence les garde-fous juridiques et démocratiques.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160028",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160025",
-   "title": "Somalie : plus de 30.000 personnes déplacées par les affrontements à Baidoa",
-   "summary": "Les violences à Baidoa, dans le sud-ouest de la Somalie, ont provoqué le déplacement de plus de 30.000 personnes et fait neuf morts et 150 blessés parmi les civils, selon une alerte publiée mardi par le Haut-Commissariat des Nations Unies pour les réfugiés (HCR).",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160025",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-05-2021_UNSOM_Baidoa.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
   }
  ]
 }
