@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-23T10:40:10.415Z",
+ "fetched_at": "2026-12-23T17:37:56.169Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169064",
+   "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+   "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169062",
+   "title": "Iran: Repression intensifies a year after protest crackdown",
+   "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169061",
+   "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+   "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169060",
+   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+   "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169058",
    "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
@@ -130,38 +162,6 @@
    "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/13-05-2026-UNIFIL-Lebanon.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169032",
-   "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-   "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169031",
-   "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-   "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169027",
-   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-   "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169025",
-   "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-   "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-07-2025-IOM-Belgium.jpg/image560x340cropped.jpg",
    "published": "2026-12-18T12:00:00.000Z"
   }
  ]

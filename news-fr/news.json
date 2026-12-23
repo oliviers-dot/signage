@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-23T10:40:10.431Z",
+ "fetched_at": "2026-12-23T17:37:56.187Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160059",
+   "title": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
+   "summary": "Près d’un an après le début des manifestations contre la vie chère en Iran, la mission internationale indépendante d’enquête de l’ONU alerte sur le durcissement de la répression. Selon ses experts, Téhéran instrumentalise le conflit avec les États-Unis et Israël pour étouffer toute contestation, à coups de lois répressives, d’arrestations arbitraires et de condamnations à mort.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160059",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160060",
+   "title": "Ukraine : Guterres appelle à transformer la trêve en cessez-le-feu",
+   "summary": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de personnes dans le besoin sont restées sans assistance cette année.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160058",
+   "title": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
+   "summary": "Après 42 jours sans nouveau cas confirmé, le Kenya a officiellement déclaré la fin de l’épidémie d’Ebola sur son territoire. L’Organisation mondiale de la santé (OMS) a salué mercredi ce succès, tout en appelant à ne pas baisser la garde : dans l’est de la République démocratique du Congo, où le virus a fait plus de 6 800 morts, la recrudescence des violences armées compromet les efforts pour enrayer sa propagation.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160057",
+   "title": "Soudan : dans l’État du Nil Bleu, près de 380 000 personnes contraintes de fuir",
+   "summary": "Au Darfour, dans le Kordofan et dans l’État du Nil Bleu, les combats continuent de faire fuir les populations et coupent des communautés entières d'un accès à l'aide. Depuis le début de l’année, l’escalade des violences dans le seul État du Nil Bleu, dans le sud-est du pays, a provoqué le déplacement de plus de 378 000 personnes, selon les estimations de l'ONU.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160057",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160056",
    "title": "Catherine Pollard : une carrière dans les coulisses des Nations Unies",
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160038",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/16-12-2022_ILO_Qatar.jpg/image560x340cropped.jpg",
    "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160037",
-   "title": "L’adieu du Conseil de sécurité à Guterres, un rare moment d’unité",
-   "summary": "Il aura fallu attendre les adieux d’António Guterres pour voir le Conseil de sécurité, si souvent divisé sur les grands conflits mondiaux, offrir une rare démonstration d’unité. Sous un tonnerre d’applaudissements, ses quinze membres ont adopté par acclamation, jeudi, une résolution rendant hommage au chef de l’ONU, qui quittera ses fonctions à la fin du mois, après dix ans à la tête de l’organisation.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160037",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/27-10-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160036",
-   "title": "Les crimes contre les Casques bleus restent largement impunis, selon un rapport de l’ONU",
-   "summary": "Depuis 1948, près de 1 100 soldats de la paix ont été tués et plus de 3 000 blessés du fait d’actes de malveillance. Au lendemain de la mort de quatre Casques bleus népalais sur le Golan, le Conseil de sécurité s’est penché jeudi sur les moyens de traduire en justice les auteurs de ces violences, alors même que l’ONU réduit sa présence sur le terrain.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160036",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/11/23-11-2018_UNIC_DSM-March.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160031",
-   "title": "Soudan du Sud : le nombre de victimes civiles bondit d'un tiers en trois mois",
-   "summary": "Plus de 1 160 civils ont été tués, blessés, enlevés ou victimes de violences sexuelles liées au conflit au Soudan du Sud entre juillet et septembre 2026, selon une note d’information publiée jeudi par la Mission des Nations Unies dans le pays (MINUSS). L’ONU s’inquiète de la persistance des violences communautaires, alimentées par les cycles de représailles et une impunité quasi généralisée.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160031",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/18-11-2020-UNMISS-Pibor-Violence.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160034",
-   "title": "RDC : Ebola recule dans les provinces épargnées par l’insécurité, mais persiste dans les zones de violences",
-   "summary": "Les violences armées dans l’est de la République démocratique du Congo (RDC) menacent la riposte à l’épidémie d’Ebola. Dans les provinces du Nord-Kivu, de l’Ituri et du Haut-Uélé, qui concentrent plus de 95 % des nouveaux cas, la détérioration de la situation sécuritaire depuis novembre entrave l’accès des équipes sanitaires aux populations touchées. L’Organisation mondiale de la santé (OMS) a sonné l’alarme jeudi, alors que son directeur général est attendu dans le pays.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160034",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/26-11-2026_WHO_DRC_EBOLA_ALAIN_VISITS.jpg/image560x340cropped.jpg",
-   "published": "2026-12-17T12:00:00.000Z"
   }
  ]
 }

@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-23T10:40:10.445Z",
+ "fetched_at": "2026-12-23T17:37:56.199Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542329",
+   "title": "Kenya supera el brote de ébola, mientras los combates en RD Congo comprometen la respuesta",
+   "summary": "Kenya alcanza los 42 días sin registrar nuevos casos del virus de Bundibugyo. En cambio, en la vecina República Democrática del Congo, la violencia armada ha obligado a organizaciones humanitarias a suspender sus actividades o trasladar a su personal. Allí, se han registrado 13.500 casos y 6.800 muertes.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542329",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/21-10-2026-WHO-Kenya-ebola.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542328",
    "title": "Catherine Pollard: una carrera entre bastidores en las Naciones Unidas",
@@ -154,14 +162,6 @@
    "summary": "Se normaliza la guerra y la cooperación internacional retrocede, afirma el responsable de la ONU al hacer balance durante su última rueda de prensa en Nueva York.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542306",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542304",
-   "title": "Secretario General, economía de América Latina, Haití, IA… Las noticias del miércoles",
-   "summary": "Guterres se despide como Secretario General: \"La ONU no puede hacer cada vez más con cada vez menos\". América Latina crecerá un 2,4% en 2027, pero seguirá atrapada en una década de bajo crecimiento. Más de 30.000 personas huyen de la violencia en Haití en apenas dos semanas. Volker Türk alerta de los riesgos de la inteligencia artificial autónoma y pide controles legales.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542304",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
    "published": "2026-12-16T12:00:00.000Z"
   }
  ]
