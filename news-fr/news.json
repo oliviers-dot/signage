@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-23T17:37:56.187Z",
+ "fetched_at": "2026-12-23T22:16:39.523Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160062",
+   "title": "EN DIRECT | Catherine Pollard nommée Secrétaire générale par intérim de l'ONU",
+   "summary": "Conformément à la recommandation du Conseil de sécurité, l'Assemblée générale a nommé mercredi après-midi la haute responsable onusienne Catherine Pollard au poste de Secrétaire générale par intérim de l’ONU jusqu'au 28 février 2027. Mme Pollard sera la première femme à prendre les rênes de l'organisation, le temps de finaliser le processus de sélection du successeur d’António Guterres. Suivez les temps forts en direct grâce à la Section de la couverture des réunions des Nations Unies.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160062",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/23-12-2026-UN-GA-SG-appointment-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160061",
+   "title": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
+   "summary": "Alors que plus de 39 000 personnes ont fui depuis la fin novembre les violences à Carrefour, en périphérie de la capitale haïtienne Port-au-Prince, des milliers d’autres restent piégées, privées d’eau potable, de nourriture et de soins. L’ONU et ses partenaires humanitaires ont lancé, mercredi, un appel de fonds de plus de 60 millions de dollars pour venir en aide à la population.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160061",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160059",
    "title": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
@@ -14,7 +30,7 @@
   },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160060",
-   "title": "Ukraine : Guterres appelle à transformer la trêve en cessez-le-feu",
+   "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
    "summary": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de personnes dans le besoin sont restées sans assistance cette année.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
@@ -25,7 +41,7 @@
    "title": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
    "summary": "Après 42 jours sans nouveau cas confirmé, le Kenya a officiellement déclaré la fin de l’épidémie d’Ebola sur son territoire. L’Organisation mondiale de la santé (OMS) a salué mercredi ce succès, tout en appelant à ne pas baisser la garde : dans l’est de la République démocratique du Congo, où le virus a fait plus de 6 800 morts, la recrudescence des violences armées compromet les efforts pour enrayer sa propagation.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-02.jpg/image560x340cropped.jpg",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
    "published": "2026-12-23T12:00:00.000Z"
   },
   {
@@ -146,22 +162,6 @@
    "summary": "À moins de deux semaines de son départ, le chef des Nations Unies a présenté, vendredi, le bilan de son initiative de réforme « ONU80 ». Si les réductions d’effectifs, les coupes budgétaires et la refonte des services administratifs ont profondément modifié le fonctionnement de l’organisation, la poursuite des réformes nécessitera, a-t-il averti, une volonté politique soutenue des États membres, des investissements et un dépassement des cloisonnements institutionnels.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160043",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2017/10/28179/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160041",
-   "title": "Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL",
-   "summary": "Après 48 ans de présence dans le sud du Liban, la force de maintien de la paix de l’ONU verra son mandat expirer le 31 décembre. Une résolution adoptée vendredi par le Conseil de sécurité lui permettra de continuer à épauler l’armée libanaise durant son retrait en 2027. Mais la question du dispositif international appelé à lui succéder reste en suspens, alors que les violations le long de la Ligne bleue se poursuivent.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160041",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-05-2026-UNIFIL-explosive-ordnance-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160038",
-   "title": "Près de la moitié des migrants internationaux vivent dans leur région d’origine",
-   "summary": "Contrairement aux idées reçues, près de 45 % des migrants internationaux vivent dans leur région d'origine. À l'occasion de la Journée internationale des migrants, célébrée le 18 décembre, l'Organisation internationale pour les migrations (OIM) invite à porter un autre regard sur les réalités migratoires, leurs apports et leurs défis, alors que les discours hostiles aux migrants et les politiques restrictives gagnent du terrain à travers le monde.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160038",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/16-12-2022_ILO_Qatar.jpg/image560x340cropped.jpg",
    "published": "2026-12-18T12:00:00.000Z"
   }
  ]

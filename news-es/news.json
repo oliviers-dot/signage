@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-23T17:37:56.199Z",
+ "fetched_at": "2026-12-23T22:16:39.543Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542331",
+   "title": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
+   "summary": "Natural de Guyana, la veterana funcionaria se convierte en la primera mujer en dirigir las Naciones Unidas. Ocupará el cargo hasta el 28 de febrero de 2027, mientras continúa el proceso para designar a quien sucederá a António Guterres.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542331",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/23-12-2026-UN-GA-SG-appointment-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542330",
+   "title": "Guterres pide convertir la tregua de Navidad en un alto el fuego en Ucrania",
+   "summary": "A pocos días de concluir su mandato, el responsable de la ONU insta a Kyiv y Moscú a aprovechar las pausas anunciadas por Navidad y Año Nuevo para negociar un verdadero alto el fuego. También pide a los donantes que aumenten la financiación de la ayuda humanitaria, después de que 31 millones de personas con necesidades graves se quedaran sin asistencia este año.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542330",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542329",
    "title": "Kenya supera el brote de ébola, mientras los combates en RD Congo comprometen la respuesta",
@@ -14,8 +30,8 @@
   },
   {
    "id": "https://news.un.org/es/story/2026/12/1542328",
-   "title": "Catherine Pollard: una carrera entre bastidores en las Naciones Unidas",
-   "summary": "La veterana funcionaria con décadas de experiencia en la Organización, ha sido recomendada por el Consejo de Seguridad para ejercer como Secretaria General interina. Si la Asamblea General la nombra, se convertirá en la primera mujer al frente de la ONU.",
+   "title": "Catherine Pollard: una trayectoria de casi cuatro décadas en las Naciones Unidas",
+   "summary": "La guyanesa hace historia al convertirse en la primera mujer en dirigir la Organización. Desde 2019, está al frente del departamento encargado de establecer las políticas administrativas de la Secretaría y vigilar su cumplimiento.",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542328",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard.jpg/image560x340cropped.jpg",
    "published": "2026-12-22T12:00:00.000Z"
@@ -147,22 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542308",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/Embargoed%202/25-08-2025_Unsplash_Caracas.jpg/image560x340cropped.jpg",
    "published": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542307",
-   "title": "Dos cascos azules mueren en un ataque israelí contra una posición de la ONU en los Altos del Golán",
-   "summary": "Israel ha reconocido que disparó contra la posición, aunque afirma que se trató de un hecho involuntario y asegura que llevará a cabo una investigación. Los fallecidos son de nacionalidad nepalí. Otros doce soldados de ese país resultaron heridos.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542307",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542306",
-   "title": "De la inteligencia artificial a los conflictos mundiales: Guterres repasa una “década de extremos”",
-   "summary": "Se normaliza la guerra y la cooperación internacional retrocede, afirma el responsable de la ONU al hacer balance durante su última rueda de prensa en Nueva York.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542306",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-   "published": "2026-12-16T12:00:00.000Z"
   }
  ]
 }

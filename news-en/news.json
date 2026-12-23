@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-23T17:37:56.169Z",
+ "fetched_at": "2026-12-23T22:16:39.505Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169065",
+   "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+   "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/23-12-2026-UN-GA-SG-appointment-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169064",
    "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
@@ -37,6 +45,14 @@
    "published": "2026-12-23T12:00:00.000Z"
   },
   {
+   "id": "https://news.un.org/en/story/2026/12/1169052",
+   "title": "UN80: What’s changed, what’s next and why UN reform matters",
+   "summary": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169052",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-22T12:00:00.000Z"
+  },
+  {
    "id": "https://news.un.org/en/story/2026/12/1169058",
    "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
    "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
@@ -47,7 +63,7 @@
   {
    "id": "https://news.un.org/en/story/2026/12/1169057",
    "title": "Catherine Pollard: A career behind the scenes at the United Nations",
-   "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the United Nations if appointed by the General Assembly.",
+   "summary": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169057",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard.jpg/image560x340cropped.jpg",
    "published": "2026-12-22T12:00:00.000Z"
@@ -147,22 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169022",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image560x340cropped.jpg",
    "published": "2026-12-19T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169035",
-   "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-   "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/18-12-2026-UNFPA-Gaza-flood.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169034",
-   "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-   "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/13-05-2026-UNIFIL-Lebanon.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
   }
  ]
 }
