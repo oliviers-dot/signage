@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-24T10:10:48.407Z",
+ "fetched_at": "2026-12-24T17:24:01.918Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160065",
+   "title": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
+   "summary": "Malgré la guerre qui fait rage, le ministère soudanais de la santé a achevé jeudi la deuxième phase d'une campagne de vaccination contre la poliomyélite dans 12 États du pays, visant à protéger 6,6 millions d’enfants de moins de cinq ans, avec le soutien de l’Organisation mondiale de la Santé (OMS), du Fonds des Nations unies pour l’enfance (UNICEF) et de leurs partenaires.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160065",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160064",
+   "title": "Face à l’essor de la cybercriminalité, l’ONU presse les États de ratifier son traité",
+   "summary": "Des rançongiciels aux centres d’escroquerie d’Asie du Sud-Est, les réseaux criminels exploitent les technologies numériques pour étendre leurs activités au-delà des frontières. Deux ans après l’adoption de la Convention des Nations Unies contre la cybercriminalité, l’ONU a appelé jeudi les États à accélérer sa ratification et à renforcer leur coopération judiciaire.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160064",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-02-2025-UNODC-Cambodia-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160062",
    "title": "Catherine Pollard nommée Secrétaire générale par intérim de l'ONU",
@@ -146,22 +162,6 @@
    "summary": "Deux ans et demi après leur retrait du Sud-Kivu, les soldats de la paix de l’ONU pourraient reprendre pied dans cette province de l’est de la République démocratique du Congo, dont de vastes pans sont aux mains des rebelles. Le Conseil de sécurité a renouvelé à l’unanimité, vendredi, le mandat de sa mission de maintien de la paix dans le pays pour un an, en renforçant son rôle dans la surveillance d’un cessez-le-feu qui peine à se concrétiser.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160045",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-MONUSCO-DR-Congo-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160039",
-   "title": "Gaza : faute de moyens, l’OMS prévoit jusqu’à six ans d’attente pour équiper les amputés de prothèse",
-   "summary": "Alors que les intempéries hivernales accentuent la détresse des personnes handicapées à Gaza, l’Organisation mondiale de la santé (OMS) alerte sur l’ampleur des besoins en matière de réadaptation. Quelque 6 600 personnes amputées ont besoin de prothèses et de soins spécialisés. Faute de matériel, de personnel qualifié et de structures adaptées, il faudrait, au rythme actuel, près de six ans pour appareiller l’ensemble des patients amputés encore présents dans l’enclave palestinienne.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160039",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/19-08-2025-UNNews-Gaza-Amputation-Crisis-Mohamed.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160043",
-   "title": "Avant son départ, Guterres appelle à poursuivre la réforme de l’ONU",
-   "summary": "À moins de deux semaines de son départ, le chef des Nations Unies a présenté, vendredi, le bilan de son initiative de réforme « ONU80 ». Si les réductions d’effectifs, les coupes budgétaires et la refonte des services administratifs ont profondément modifié le fonctionnement de l’organisation, la poursuite des réformes nécessitera, a-t-il averti, une volonté politique soutenue des États membres, des investissements et un dépassement des cloisonnements institutionnels.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160043",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2017/10/28179/image560x340cropped.jpg",
    "published": "2026-12-18T12:00:00.000Z"
   }
  ]

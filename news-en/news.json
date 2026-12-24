@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-24T10:10:48.389Z",
+ "fetched_at": "2026-12-24T17:24:01.863Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169071",
+   "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+   "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169070",
+   "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+   "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169069",
+   "title": "UN urges ratification of cybercrime treaty as threat grows",
+   "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-02-2025-UNODC-Cambodia-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169066",
    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
    "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169036",
-   "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-   "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169036",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_Basketball.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169037",
-   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-   "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
-   "published": "2026-12-20T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169026",
-   "title": "The courage to speak out and defend human rights",
-   "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_4.jpg/image560x340cropped.jpg",
-   "published": "2026-12-20T12:00:00.000Z"
   }
  ]
 }
