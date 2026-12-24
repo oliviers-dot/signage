@@ -1,11 +1,35 @@
 {
- "fetched_at": "2026-12-24T02:40:31.131Z",
+ "fetched_at": "2026-12-24T09:26:30.107Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "meetings": []
+  },
+  {
+   "date": "2026-12-28",
+   "meetings": [
+    {
+     "id": "01a29962-8d5b-7135-8b4d-c95c9a690216",
+     "body": "Working Group on Children and Armed Conflict",
+     "bodyFull": "Working Group on Children and Armed Conflict",
+     "title": "Formal meeting",
+     "session": "",
+     "room": "Conference Room 7",
+     "roomCode": "7",
+     "from": "2026-12-28T10:00:00",
+     "to": "2026-12-28T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/01a29962-8d5b-7135-8b4d-c95c9a690216/2026-12-28"
+    }
+   ]
   }
  ]
 }
