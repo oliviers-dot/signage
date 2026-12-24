@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-24T17:24:01.863Z",
+ "fetched_at": "2026-12-24T22:08:09.679Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169073",
+   "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+   "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-06-2021-Somali-Maine-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169063",
+   "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+   "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169071",
    "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
@@ -146,22 +162,6 @@
    "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/18-04-2026-UNIFIL-Patrol.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169040",
-   "title": "Famine projected in three areas of South Sudan by March",
-   "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-07-2025-WFP-South-Sudan-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169038",
-   "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-   "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
    "published": "2026-12-21T12:00:00.000Z"
   }
  ]
