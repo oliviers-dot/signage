@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-25T09:34:22.181Z",
+ "fetched_at": "2026-12-25T16:53:18.138Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169056",
+   "title": "Yemen: Women forced into roadside births amid funding cuts",
+   "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-25T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169073",
    "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
@@ -154,14 +162,6 @@
    "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169042",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169041",
-   "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-   "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/18-04-2026-UNIFIL-Patrol.jpg/image560x340cropped.jpg",
    "published": "2026-12-21T12:00:00.000Z"
   }
  ]
