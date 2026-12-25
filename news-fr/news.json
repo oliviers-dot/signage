@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-24T17:24:01.918Z",
+ "fetched_at": "2026-12-25T21:56:22.561Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160068",
+   "title": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
+   "summary": "Alors que le conflit au Yémen s’enlise, les services de santé, mis à rude épreuve, continueront de bénéficier d’un soutien médical spécialisé dont ils ont cruellement besoin dans trois gouvernorats du pays, a annoncé jeudi l’Organisation mondiale de la santé (OMS).",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160068",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160067",
+   "title": "Coronavirus MERS : trois cas en Chine soulèvent la question de la propagation du virus",
+   "summary": "Trois cas d’infection par le coronavirus responsable du syndrome respiratoire du Moyen-Orient (MERS), dont un mortel, ont été recensés dans le nord-ouest de la Chine. Alors que l’origine de ces contaminations reste inconnue, l’Organisation mondiale de la santé (OMS) appelle à renforcer la surveillance d’un virus dont l’aire de circulation animale pourrait être plus étendue qu’on ne le pensait.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160067",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/02-JUN-2023_WINTER_KANAS_XINJIANG_CHINA.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160066",
+   "title": "Washington pressée de renoncer à son projet d’expulsion de milliers de Somaliens",
+   "summary": "Le chef des droits humains de l’ONU a dénoncé jeudi la décision de l’administration américaine de contraindre 4 400 Somaliens à quitter les États-Unis d’ici à la mi-février, sous peine d’expulsion. La mesure, temporairement suspendue par la justice du pays, risque, selon lui, de contrevenir aux obligations internationales des États-Unis.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160066",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/20-01-2021-Unsplash-White-House.jpg/image560x340cropped.jpg",
+   "published": "2026-12-24T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160065",
    "title": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160047",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
    "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160046",
-   "title": "Ebola en RDC : aux côtés des soignants, le chef de l'OMS plaide pour la paix",
-   "summary": "Des centres de santé pillés et incendiés, des soignants en fuite, des malades d'Ebola introuvables : dans l'est de la République démocratique du Congo (RDC), la violence armée nourrit l'épidémie. Une dizaine de jours après avoir appelé le Conseil de sécurité de l'ONU à soutenir une trêve d'au moins six mois, le directeur général de l'Organisation mondiale de la Santé (OMS), Tedros Adhanom Ghebreyesus, s'est rendu sur place avant tout pour soutenir les soignants, mobilisés en pleine période des fêtes dans des conditions dangereuses. Il entend aussi faire avancer cette trêve et renforcer la confiance des communautés dans la riposte.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160046",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-dec-DrTedros-RDC-rwampara.jpg/image560x340cropped.jpg",
-   "published": "2026-12-20T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160040",
-   "title": "Afghanistan : la double peine des femmes",
-   "summary": "Malgré la prise en charge d’un million d’enfants contre la malnutrition aiguë cette année en Afghanistan, la crise nutritionnelle s'aggrave alors que les financements font défaut. Dans un pays où les restrictions imposées aux femmes et aux filles limitent déjà l'accès aux soins et à l'éducation, l'UNICEF alerte sur un avenir sanitaire compromis.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160040",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026_UNFPA_Afghanistan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160045",
-   "title": "En RDC, le Conseil de sécurité ouvre la voie à un retour des Casques bleus au Sud-Kivu",
-   "summary": "Deux ans et demi après leur retrait du Sud-Kivu, les soldats de la paix de l’ONU pourraient reprendre pied dans cette province de l’est de la République démocratique du Congo, dont de vastes pans sont aux mains des rebelles. Le Conseil de sécurité a renouvelé à l’unanimité, vendredi, le mandat de sa mission de maintien de la paix dans le pays pour un an, en renforçant son rôle dans la surveillance d’un cessez-le-feu qui peine à se concrétiser.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160045",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-MONUSCO-DR-Congo-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-18T12:00:00.000Z"
   }
  ]
 }
