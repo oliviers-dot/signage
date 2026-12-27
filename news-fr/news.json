@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-27T16:40:58.179Z",
+ "fetched_at": "2026-12-27T21:07:18.926Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160070",
+   "title": "Noël à Gaza : des vœux de paix et de justice pour tous",
+   "summary": "Dans l’église de la Sainte-Famille, au cœur de la vieille ville de Gaza, des Palestiniens se sont réunis jeudi pour célébrer la messe de la nuit de Noël, dans des conditions humanitaires difficiles, avec l’espoir de voir la paix revenir et leurs enfants grandir en sécurité.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160070",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg",
+   "published": "2026-12-26T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160069",
+   "title": "À Dubaï, les vétérans de l’humanitaire au cœur de l’aide d’urgence de l’ONU",
+   "summary": "Parmi les 22 personnes qui assurent le fonctionnement du plus grand des cinq entrepôts d’aide d’urgence des Nations Unies, situé à Dubaï, figurent des humanitaires chevronnés qui ont participé à des opérations de terrain aux quatre coins du monde.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160069",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-News-Dubai-Aid-Hub-04.jpg/image560x340cropped.jpg",
+   "published": "2026-12-26T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160068",
    "title": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
@@ -146,22 +162,6 @@
    "summary": "Au Soudan du Sud, la famine menace trois comtés de l'État de Jonglei d'ici à mars 2027. Face à une crise alimentaire aggravée par les conflits, les déplacements de population et l'effondrement des moyens de subsistance, les agences de l'ONU réclament une mobilisation immédiate. Sans aide d'urgence, financements et accès humanitaire sécurisé, des milliers de vies pourraient basculer.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160048",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2019/02/22FEB2019_UNICEF-UN0272251-South%20Sudan_Malnutrition%20Al%20Sabbah.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160049",
-   "title": "Bien plus qu'un jeu, le basketball ouvre de nouveaux horizons aux jeunes",
-   "summary": "Des rues de Brooklyn aux terrains du monde entier, le basketball offre aux jeunes un sentiment d’appartenance, de la confiance en soi et des perspectives d’avenir. À l’occasion de la Journée mondiale du basketball, les Nations Unies et la Fédération internationale de basketball (FIBA) unissent leurs forces pour mettre ce pouvoir fédérateur au service de la jeunesse.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160049",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_Basketball.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160047",
-   "title": "Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population",
-   "summary": "Au Soudan, les combats s'étendent à l'État du Nil Bleu, les frappes de drones font des victimes civiles à travers le pays et les tensions avec l'Éthiopie voisine s'accentuent. Le Conseil de sécurité s'est réuni lundi, alors que les efforts visant à obtenir un cessez-le-feu restent au point mort et que la famine persiste dans certaines régions du pays.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160047",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
    "published": "2026-12-21T12:00:00.000Z"
   }
  ]

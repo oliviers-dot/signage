@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-27T16:40:58.166Z",
+ "fetched_at": "2026-12-27T21:07:18.908Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169076",
+   "title": "Escalating violence forces thousands to flee in Sudan",
+   "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-09-2024-UNICEF-Sudan-06.jpg/image560x340cropped.jpg",
+   "published": "2026-12-27T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169072",
    "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
@@ -154,14 +162,6 @@
    "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-22T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169046",
-   "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-   "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
    "published": "2026-12-22T12:00:00.000Z"
   }
  ]
