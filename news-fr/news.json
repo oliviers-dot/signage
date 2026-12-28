@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-27T21:07:18.926Z",
+ "fetched_at": "2026-12-28T01:28:41.837Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160072",
+   "title": "Au Yémen, des femmes contraintes d’accoucher sur le bord de la route",
+   "summary": "Alors que la reprise des combats au Yémen a jeté sur les routes plus de 400 000 personnes et que l’accès humanitaire se restreint, des femmes enceintes accouchent sans assistance médicale. Faute de financements, les structures d’accueil des victimes de violences sexistes et sexuelles sont, elles aussi, menacées de fermeture.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160072",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-27T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160071",
+   "title": "Soudan : la guerre gagne l’est du pays, où des milliers de civils avaient trouvé refuge",
+   "summary": "Des milliers de civils ont fui ces derniers jours les combats entre l’armée soudanaise et les paramilitaires des Forces de soutien rapide dans l’État de Gedaref, à la frontière avec l’Éthiopie. Dimanche, l’ONU s’est alarmée du sort de plus de 200 000 réfugiés et déplacés déjà installés dans cette région, longtemps relativement épargnée par la guerre civile.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160071",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-09-2024-UNICEF-Sudan-06.jpg/image560x340cropped.jpg",
+   "published": "2026-12-27T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160070",
    "title": "Noël à Gaza : des vœux de paix et de justice pour tous",
@@ -146,22 +162,6 @@
    "summary": "Le risque d'un vide sécuritaire au Liban après le retrait des Casques bleus « est réel », a déclaré lundi le chef des opérations de paix de l'ONU, alors que le mandat de la Force intérimaire des Nations Unies au Liban (FINUL) expire à la fin du mois.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160051",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/18-04-2026-UNIFIL-Patrol.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160050",
-   "title": "Le Conseil de sécurité recommande la nomination de Catherine Pollard au poste de Secrétaire générale par intérim de l’ONU",
-   "summary": "Le Conseil de sécurité des Nations Unies a adopté lundi une résolution recommandant à l’Assemblée générale de nommer Catherine Pollard au poste de Secrétaire générale par intérim des Nations Unies, alors que le processus de sélection du successeur d’António Guterres se poursuit.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160050",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160048",
-   "title": "Soudan du Sud : la famine aux portes de trois comtés de Jonglei",
-   "summary": "Au Soudan du Sud, la famine menace trois comtés de l'État de Jonglei d'ici à mars 2027. Face à une crise alimentaire aggravée par les conflits, les déplacements de population et l'effondrement des moyens de subsistance, les agences de l'ONU réclament une mobilisation immédiate. Sans aide d'urgence, financements et accès humanitaire sécurisé, des milliers de vies pourraient basculer.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160048",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2019/02/22FEB2019_UNICEF-UN0272251-South%20Sudan_Malnutrition%20Al%20Sabbah.jpg/image560x340cropped.jpg",
    "published": "2026-12-21T12:00:00.000Z"
   }
  ]
