@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T07:51:58.193Z",
+ "fetched_at": "2026-12-28T18:45:24.623Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -24,6 +24,25 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/01a29962-8d5b-7135-8b4d-c95c9a690216/2026-12-28"
+    },
+    {
+     "id": "01a2bc93-55ea-790a-ba0b-fd94fe70e388",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
+     "title": "10312th meeting",
+     "session": "",
+     "room": "Security Council Chamber",
+     "roomCode": "SCC",
+     "from": "2026-12-28T15:00:00",
+     "to": "2026-12-28T16:30:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/01a2bc93-55ea-790a-ba0b-fd94fe70e388/2026-12-28"
     }
    ]
   }
