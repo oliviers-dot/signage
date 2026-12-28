@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-28T08:53:15.172Z",
+ "fetched_at": "2026-12-28T19:58:18.034Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169080",
+   "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+   "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/25-10-2023-UN-News-rainbow-crossing-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169079",
+   "title": "UN envoy urges stronger protection for children caught in armed conflict",
+   "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/26-06-2024-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169075",
+   "title": "12 reasons to be optimistic about global health in 2027",
+   "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_WHO_Kenya_UHC.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169077",
    "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
    "published": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169052",
-   "title": "UN80: What’s changed, what’s next and why UN reform matters",
-   "summary": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169052",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-22T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169058",
-   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-   "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-22T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169057",
-   "title": "Catherine Pollard: A career behind the scenes at the United Nations",
-   "summary": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169057",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard.jpg/image560x340cropped.jpg",
-   "published": "2026-12-22T12:00:00.000Z"
   }
  ]
 }
