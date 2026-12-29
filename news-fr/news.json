@@ -1,9 +1,49 @@
 {
- "fetched_at": "2026-12-28T19:58:18.051Z",
+ "fetched_at": "2026-12-29T02:55:07.353Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160077",
+   "title": "Afghanistan : la crise humanitaire devrait s’aggraver en 2027",
+   "summary": "Plus de 16 millions d'Afghans devraient avoir besoin d’une aide humanitaire en 2027, selon le bureau des affaires humanitaires des Nations Unies (OCHA). L'agence indique que la réduction des financements, le retours massif de réfugiés afghans, l’insécurité alimentaire, la sécheresse et les restrictions imposées aux femmes devraient aggraver une situation déjà précaire.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160077",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160076",
+   "title": "Santé mondiale : 12 raisons d’être optimiste en 2027",
+   "summary": "Malgré les conflits, les catastrophes et les difficultés de financement qui continuent de peser sur le secteur de la santé mondiale, l’année 2026 a été marquée par d’importants progrès dans la prévention et le traitement des maladies. L'Organisation mondiale de la Santé (OMS) souligne 12 raisons d’envisager avec optimisme l’avenir de la santé mondiale.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160076",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_WHO_Kenya_UHC.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160075",
+   "title": "Enfants dans les guerres : 30 ans d’efforts, des violations toujours plus massives",
+   "summary": "Du Soudan à Gaza, en passant par Haïti et l’Ukraine, les enfants continuent de payer un lourd tribut aux conflits armés. Trente ans après la publication d’un rapport fondateur sur leur sort en temps de guerre, l’ONU dénonce une nouvelle année dévastatrice et presse les États de faire de la protection de l’enfance une priorité politique et financière.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160075",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/26-06-2024-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160074",
+   "title": "L’ONU dénonce la montée des persécutions contre les personnes LGBTQ+",
+   "summary": "Au Sénégal, plusieurs centaines de personnes ont été arrêtées depuis février. En Turquie, les interpellations se multiplient et les autorités cherchent à faire fermer des associations de défense des minorités sexuelles. Au Ghana, un texte adopté par le parlement menace d’étendre la répression à ceux qui défendent leurs droits.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160074",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/25-10-2023-UN-News-rainbow-crossing-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160073",
+   "title": "Frappes américaines sur Cuba : Guterres dénonce une violation du droit international",
+   "summary": "Après les frappes menées tôt lundi par l’armée américaine contre Cuba, le chef de l’ONU a fermement condamné l’intervention. Alors que le président des États-Unis Donald Trump brandit la menace d’une nouvelle offensive contre l’île des Caraïbes, António Guterres presse Washington et La Havane de privilégier la voie diplomatique.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160073",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160072",
    "title": "Au Yémen, des femmes contraintes d’accoucher sur le bord de la route",
@@ -123,46 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160057",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160056",
-   "title": "Catherine Pollard : une carrière dans les coulisses des Nations Unies",
-   "summary": "Catherine Pollard, haute fonctionnaire de l'ONU forte de plusieurs décennies d'expérience au sein de l'Organisation, a été recommandée par le Conseil de sécurité au poste de Secrétaire générale des Nations Unies par intérim. Si l'Assemblée générale la nomme, elle deviendra la première femme à diriger l'Organisation.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160056",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard.jpg/image560x340cropped.jpg",
-   "published": "2026-12-22T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160052",
-   "title": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre",
-   "summary": "Les attaques incessantes contraignent des centaines de milliers d’enfants à travers l’Ukraine à passer une part toujours plus importante de leur enfance sous terre, a alerté mardi le Fonds des Nations Unies pour l’enfance (UNICEF).",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160052",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/30-07-2026_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-22T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160054",
-   "title": "Gaza et Cisjordanie : l'ONU demande 4,6 milliards de dollars pour faire face à l'urgence humanitaire",
-   "summary": "La situation s’aggrave et les besoins augmentent fortement à Gaza et en Cisjordanie, deux territoires ravagés par la guerre, a averti mardi à Genève Ramiz Alakbarov, coordinateur spécial par intérim de l’ONU pour le processus de paix au Moyen-Orient, lors du lancement d’un plan de réponse aux besoins humanitaires pour 2027.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160054",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
-   "published": "2026-12-22T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160053",
-   "title": "El Niño : le pic approche, mais ses conséquences vont durer jusqu’en 2027",
-   "summary": "L’actuel épisode El Niño record approche de son pic et devrait rester « très intense » de janvier à mars prochain même s’il devrait progressivement s’atténuer, selon les dernières prévisions saisonnières de l’agence météorologique de l’ONU. Mais ses effets sur le climat mondial devraient se prolonger bien au-delà.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160053",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-Climate-Visuals-Bangladesh.jpg/image560x340cropped.jpg",
-   "published": "2026-12-22T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160051",
-   "title": "Liban : un risque « réel » de vide sécuritaire à l'approche du départ des Casques bleus",
-   "summary": "Le risque d'un vide sécuritaire au Liban après le retrait des Casques bleus « est réel », a déclaré lundi le chef des opérations de paix de l'ONU, alors que le mandat de la Force intérimaire des Nations Unies au Liban (FINUL) expire à la fin du mois.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160051",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/18-04-2026-UNIFIL-Patrol.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
   }
  ]
 }

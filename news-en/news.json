@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-28T19:58:18.034Z",
+ "fetched_at": "2026-12-29T02:55:07.328Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169082",
+   "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+   "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169081",
+   "title": "US military attack on Cuba violates international law says UN chief",
+   "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-28T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169080",
    "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
@@ -146,22 +162,6 @@
    "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169061",
-   "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-   "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169060",
-   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-   "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
    "published": "2026-12-23T12:00:00.000Z"
   }
  ]
