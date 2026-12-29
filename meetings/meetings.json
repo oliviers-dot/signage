@@ -1,70 +1,8 @@
 {
- "fetched_at": "2026-12-29T02:14:40.632Z",
+ "fetched_at": "2026-12-29T09:44:27.401Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
-  {
-   "date": "2026-12-28",
-   "meetings": [
-    {
-     "id": "01a29962-8d5b-7135-8b4d-c95c9a690216",
-     "body": "Working Group on Children and Armed Conflict",
-     "bodyFull": "Working Group on Children and Armed Conflict",
-     "title": "Formal meeting",
-     "session": "",
-     "room": "Conference Room 7",
-     "roomCode": "7",
-     "from": "2026-12-28T10:00:00",
-     "to": "2026-12-28T13:00:00",
-     "showFrom": true,
-     "showTo": true,
-     "intergov": true,
-     "closed": true,
-     "cancelled": false,
-     "following": false,
-     "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/01a29962-8d5b-7135-8b4d-c95c9a690216/2026-12-28"
-    },
-    {
-     "id": "01a2bc93-55ea-790a-ba0b-fd94fe70e388",
-     "body": "Security Council",
-     "bodyFull": "Security Council",
-     "title": "10312th meeting",
-     "session": "",
-     "room": "Security Council Chamber",
-     "roomCode": "SCC",
-     "from": "2026-12-28T15:00:00",
-     "to": "2026-12-28T16:30:00",
-     "showFrom": true,
-     "showTo": false,
-     "intergov": true,
-     "closed": true,
-     "cancelled": false,
-     "following": false,
-     "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/01a2bc93-55ea-790a-ba0b-fd94fe70e388/2026-12-28"
-    },
-    {
-     "id": "01a2bdf8-643d-7320-b10a-605a891f18ca",
-     "body": "Security Council",
-     "bodyFull": "Security Council",
-     "title": "10313th meeting",
-     "session": "",
-     "room": "Security Council Chamber",
-     "roomCode": "SCC",
-     "from": "2026-12-28T16:30:01",
-     "to": "2026-12-28T18:00:00",
-     "showFrom": true,
-     "showTo": false,
-     "intergov": true,
-     "closed": false,
-     "cancelled": false,
-     "following": false,
-     "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/01a2bdf8-643d-7320-b10a-605a891f18ca/2026-12-28"
-    }
-   ]
-  },
   {
    "date": "2026-12-29",
    "meetings": [
