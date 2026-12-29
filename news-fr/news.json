@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-29T10:48:14.436Z",
+ "fetched_at": "2026-12-29T18:46:31.079Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160078",
+   "title": "Frappes contre Cuba : Washington sur la défensive au Conseil de sécurité",
+   "summary": "Au lendemain de l’attaque américaine contre Cuba, les représentants des deux pays se sont livrés à une virulente passe d’armes mardi, au Conseil de sécurité de l’ONU. Alors que Washington justifie son intervention au nom de sa sécurité nationale, La Havane affiche sa détermination à se défendre. La France et le Royaume-Uni ont exprimé, en des termes mesurés, leur désaccord avec Washington.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160078",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNP_SC_Cuba_USA.jpg/image560x340cropped.jpg",
+   "published": "2026-12-29T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160079",
+   "title": "Haïti : sans relèvement, pas de paix durable",
+   "summary": "La paix ne pourra être durable en Haïti sans sécurité, mais aussi sans services publics, emplois et perspectives pour la population. C’est le message porté par la Vice-Secrétaire générale des Nations Unies, Amina J. Mohammed, à l’issue d’une visite de trois jours dans ce pays des Caraïbes, plongé dans une crise sécuritaire, politique et humanitaire qui ne cesse de s’aggraver.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160079",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-UNOCHA-Haiti-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-29T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160077",
    "title": "Afghanistan : la crise humanitaire devrait s’aggraver en 2027",
@@ -146,22 +162,6 @@
    "summary": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de personnes dans le besoin sont restées sans assistance cette année.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
-   "published": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160058",
-   "title": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
-   "summary": "Après 42 jours sans nouveau cas confirmé, le Kenya a officiellement déclaré la fin de l’épidémie d’Ebola sur son territoire. L’Organisation mondiale de la santé (OMS) a salué mercredi ce succès, tout en appelant à ne pas baisser la garde : dans l’est de la République démocratique du Congo, où le virus a fait plus de 6 800 morts, la recrudescence des violences armées compromet les efforts pour enrayer sa propagation.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
-   "published": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160057",
-   "title": "Soudan : dans l’État du Nil Bleu, près de 380 000 personnes contraintes de fuir",
-   "summary": "Au Darfour, dans le Kordofan et dans l’État du Nil Bleu, les combats continuent de faire fuir les populations et coupent des communautés entières d'un accès à l'aide. Depuis le début de l’année, l’escalade des violences dans le seul État du Nil Bleu, dans le sud-est du pays, a provoqué le déplacement de plus de 378 000 personnes, selon les estimations de l'ONU.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160057",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-23T12:00:00.000Z"
   }
  ]
