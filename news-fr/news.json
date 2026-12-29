@@ -1,12 +1,36 @@
 {
- "fetched_at": "2026-12-29T18:46:31.079Z",
+ "fetched_at": "2026-12-29T23:57:34.562Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
   {
+   "id": "https://news.un.org/fr/story/2026/12/1160085",
+   "title": "En Afrique, le trafic de drogue devient une menace pour les Etats",
+   "summary": "Dans une déclaration adoptée lundi, le Conseil de sécurité s’est alarmé de l’emprise croissante des réseaux criminels liés au trafic de drogue sur le continent africain, en particulier en Afrique de l’Ouest et au Sahel. Du financement des groupes armés à la corruption des institutions, l’ONU redoute les effets déstabilisateurs d’un secteur illicite en pleine mutation.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160085",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/20-06-2025-UNODC-Kenya.jpg/image560x340cropped.jpg",
+   "published": "2026-12-29T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160084",
+   "title": "Moyen-Orient : faute de financements, des millions de personnes privées de soins",
+   "summary": "De l’Afghanistan au Soudan, en passant par la Syrie et le Yémen, le manque de financements humanitaires fragilise les systèmes de santé et menace directement des vies dans la région de la Méditerranée orientale. À l’approche de 2027, l’Organisation mondiale de la Santé (OMS) alerte sur la fermeture de structures médicales, la réduction des équipes soignantes et l’interruption de soins essentiels.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160084",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/04-02-2025-UNFPA-Syria.jpg/image560x340cropped.jpg",
+   "published": "2026-12-29T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160080",
+   "title": "Produits forestiers : le commerce mondial se stabilise, les équilibres régionaux évoluent",
+   "summary": "489 milliards de dollars : c'est la valeur du commerce mondial du bois, de la pâte à papier et des produits papetiers en 2025. Après la forte baisse de 2023 et une légère reprise en 2024, les échanges se stabilisent, avec une hausse de 0,3 %. Mais derrière cette stabilité se dessinent d'importants changements dans la production, la consommation et les échanges, selon l'Organisation des Nations Unies pour l'alimentation et l'agriculture (FAO).",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160080",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/06-05-2026_Unsplash_forest.jpg/image560x340cropped.jpg",
+   "published": "2026-12-29T12:00:00.000Z"
+  },
+  {
    "id": "https://news.un.org/fr/story/2026/12/1160078",
-   "title": "Frappes contre Cuba : Washington sur la défensive au Conseil de sécurité",
+   "title": "Frappes contre Cuba : Washington se défend devant le Conseil de sécurité",
    "summary": "Au lendemain de l’attaque américaine contre Cuba, les représentants des deux pays se sont livrés à une virulente passe d’armes mardi, au Conseil de sécurité de l’ONU. Alors que Washington justifie son intervention au nom de sa sécurité nationale, La Havane affiche sa détermination à se défendre. La France et le Royaume-Uni ont exprimé, en des termes mesurés, leur désaccord avec Washington.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160078",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNP_SC_Cuba_USA.jpg/image560x340cropped.jpg",
@@ -138,30 +162,6 @@
    "summary": "La haute responsable Catherine Pollard devient la première femme à prendre les rênes des Nations Unies, après avoir été nommée mercredi Secrétaire générale par intérim pour une période de deux mois, à compter du 1er janvier 2027.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160062",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/23-12-2026-UN-GA-SG-appointment-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160061",
-   "title": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
-   "summary": "Alors que plus de 39 000 personnes ont fui depuis la fin novembre les violences à Carrefour, en périphérie de la capitale haïtienne Port-au-Prince, des milliers d’autres restent piégées, privées d’eau potable, de nourriture et de soins. L’ONU et ses partenaires humanitaires ont lancé, mercredi, un appel de fonds de plus de 60 millions de dollars pour venir en aide à la population.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160061",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160059",
-   "title": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
-   "summary": "Près d’un an après le début des manifestations contre la vie chère en Iran, la mission internationale indépendante d’enquête de l’ONU alerte sur le durcissement de la répression. Selon ses experts, Téhéran instrumentalise le conflit avec les États-Unis et Israël pour étouffer toute contestation, à coups de lois répressives, d’arrestations arbitraires et de condamnations à mort.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160059",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160060",
-   "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
-   "summary": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de personnes dans le besoin sont restées sans assistance cette année.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
    "published": "2026-12-23T12:00:00.000Z"
   }
  ]
