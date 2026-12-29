@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T09:44:27.401Z",
+ "fetched_at": "2026-12-29T17:35:40.302Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -24,6 +24,30 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/01a2be61-684b-7f12-a61b-a0c754672a0a/2026-12-29"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "meetings": [
+    {
+     "id": "01a2c2cc-5808-73b4-a249-520bb50571fa",
+     "body": "General Assembly",
+     "bodyFull": "General Assembly",
+     "title": "",
+     "session": "Eighty-first session",
+     "room": "General Assembly Hall",
+     "roomCode": "GA",
+     "from": "2026-12-30T17:00:00",
+     "to": "2026-12-30T20:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/01a2c2cc-5808-73b4-a249-520bb50571fa/2026-12-30"
     }
    ]
   }
