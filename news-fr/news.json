@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-30T14:17:34.783Z",
+ "fetched_at": "2026-12-30T20:50:57.048Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160086",
+   "title": "RDC : six ménages sur dix peinent à se nourrir, les enfants durement touchés",
+   "summary": "En République démocratique du Congo (RDC), 62 % des ménages sont confrontés à l'insécurité alimentaire, dont 11 % sous une forme sévère, selon une enquête du Programme alimentaire mondial (PAM) et des autorités congolaises. Les enfants et les populations déracinées paient un lourd tribut à cette crise, nourrie par la pauvreté, les conflits, les chocs climatiques et les épidémies.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160086",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/05-06-2023-UNICEF-DRC-displaced.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160085",
    "title": "En Afrique, le trafic de drogue devient une menace pour les Etats",
@@ -155,14 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160064",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-02-2025-UNODC-Cambodia-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160062",
-   "title": "Catherine Pollard nommée Secrétaire générale par intérim de l'ONU",
-   "summary": "La haute responsable Catherine Pollard devient la première femme à prendre les rênes des Nations Unies, après avoir été nommée mercredi Secrétaire générale par intérim pour une période de deux mois, à compter du 1er janvier 2027.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160062",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/23-12-2026-UN-GA-SG-appointment-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-23T12:00:00.000Z"
   }
  ]
 }

@@ -1,15 +1,23 @@
 {
- "fetched_at": "2026-12-30T14:17:34.773Z",
+ "fetched_at": "2026-12-30T20:50:57.030Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
   {
+   "id": "https://news.un.org/en/story/2026/12/1169090",
+   "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+   "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
+  {
    "id": "https://news.un.org/en/story/2026/12/1169089",
    "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
    "summary": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169089",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/05-10-2020-Bangkok-city.jpg/image560x340cropped.jpg",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/30-12-2026_Adobe_Thailand-01.jpg/image560x340cropped.jpg",
    "published": "2026-12-30T12:00:00.000Z"
   },
   {
@@ -154,14 +162,6 @@
    "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169063",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
-   "published": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169071",
-   "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-   "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image560x340cropped.jpg",
    "published": "2026-12-24T12:00:00.000Z"
   }
  ]
