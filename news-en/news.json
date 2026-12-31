@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-31T08:39:28.727Z",
+ "fetched_at": "2026-12-31T16:49:15.032Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169094",
+   "title": "Gaza farmers slowly return to damaged fields",
+   "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/31-12-2026_FAO_Gaza_Farmer_Support_Cabbage.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169093",
+   "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+   "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget committee reached consensus following many late nights and “gruelling negotiations”.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169092",
+   "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+   "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-10-2015-SOS-mediterranean-17.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169091",
    "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169068",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-News-Dubai-Aid-Hub-04.jpg/image560x340cropped.jpg",
    "published": "2026-12-26T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169074",
-   "title": "Christmas in Gaza: Wishes of peace and justice for all",
-   "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169056",
-   "title": "Yemen: Women forced into roadside births amid funding cuts",
-   "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169073",
-   "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-   "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-06-2021-Somali-Maine-05.jpg/image560x340cropped.jpg",
-   "published": "2026-12-24T12:00:00.000Z"
   }
  ]
 }

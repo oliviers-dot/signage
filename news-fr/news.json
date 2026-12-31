@@ -1,15 +1,31 @@
 {
- "fetched_at": "2026-12-31T08:39:28.745Z",
+ "fetched_at": "2026-12-31T16:49:15.054Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
   {
+   "id": "https://news.un.org/fr/story/2026/12/1160095",
+   "title": "L’ONU adopte un budget 2027 de 3,39 milliards de dollars, en baisse",
+   "summary": "Dans un contexte de contraintes financières persistantes et de réformes visant à rationaliser le fonctionnement de l’Organisation, l’Assemblée générale des Nations Unies a adopté jeudi soir un budget de 3,39 milliards de dollars pour 2027, en nette baisse par rapport à l’exercice précédent. Ce compromis a été obtenu au terme de plusieurs semaines de discussions, marquées par de longues nuits de négociations au sein de la Cinquième Commission, chargée des questions administratives et budgétaires.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160095",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160094",
+   "title": "Réfugiés et migrants : moins d'arrivées, mais davantage de morts sur plusieurs routes en mer",
+   "summary": "Chaque semaine cette année, près de 90 réfugiés et migrants ont perdu la vie ou disparu sur les routes maritimes. Au moins 4 400 personnes au total. Malgré le recul des arrivées par la mer, le bilan humain s'alourdit sur plusieurs routes, alerte le Haut-Commissariat des Nations Unies pour les réfugiés (HCR), qui appelle à agir pour sauver des vies.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160094",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-10-2015-SOS-mediterranean-17.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
+  {
    "id": "https://news.un.org/fr/story/2026/12/1160092",
    "title": "António Guterres quitte l’ONU sans renoncer à son combat pour la paix",
    "summary": "Après une décennie à la tête des Nations Unies, António Guterres a quitté mercredi le siège de l’organisation, à New York, sous les applaudissements de ses collaborateurs. Des camps de réfugiés aux grandes enceintes diplomatiques, cet infatigable défenseur du multilatéralisme aura consacré plus de 20 ans de sa vie à une institution dont il laisse les rênes au moment où ses principes fondateurs sont de plus en plus malmenés.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160092",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/28-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/30-12-2026_UN-Photo_Guterres.jpg/image560x340cropped.jpg",
    "published": "2026-12-30T12:00:00.000Z"
   },
   {
@@ -147,22 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160071",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-09-2024-UNICEF-Sudan-06.jpg/image560x340cropped.jpg",
    "published": "2026-12-27T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160070",
-   "title": "Noël à Gaza : des vœux de paix et de justice pour tous",
-   "summary": "Dans l’église de la Sainte-Famille, au cœur de la vieille ville de Gaza, des Palestiniens se sont réunis jeudi pour célébrer la messe de la nuit de Noël, dans des conditions humanitaires difficiles, avec l’espoir de voir la paix revenir et leurs enfants grandir en sécurité.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160070",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-26T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160069",
-   "title": "À Dubaï, les vétérans de l’humanitaire au cœur de l’aide d’urgence de l’ONU",
-   "summary": "Parmi les 22 personnes qui assurent le fonctionnement du plus grand des cinq entrepôts d’aide d’urgence des Nations Unies, situé à Dubaï, figurent des humanitaires chevronnés qui ont participé à des opérations de terrain aux quatre coins du monde.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160069",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-News-Dubai-Aid-Hub-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-26T12:00:00.000Z"
   }
  ]
 }
