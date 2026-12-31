@@ -1,9 +1,25 @@
 {
- "fetched_at": "2026-12-31T16:49:15.032Z",
+ "fetched_at": "2026-12-31T22:37:55.920Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169098",
+   "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+   "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/24-03-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169096",
+   "title": "Gaza and West Bank: Palestinians still facing death and violence",
+   "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/24-12-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169094",
    "title": "Gaza farmers slowly return to damaged fields",
@@ -147,22 +163,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-09-2024-UNICEF-Sudan-06.jpg/image560x340cropped.jpg",
    "published": "2026-12-27T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169072",
-   "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-   "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/23-12-2026-WFP-South-Sudan-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-27T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169068",
-   "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-   "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169068",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-News-Dubai-Aid-Hub-04.jpg/image560x340cropped.jpg",
-   "published": "2026-12-26T12:00:00.000Z"
   }
  ]
 }

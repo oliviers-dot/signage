@@ -1,9 +1,41 @@
 {
- "fetched_at": "2026-12-31T16:49:15.054Z",
+ "fetched_at": "2026-12-31T22:37:55.932Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160098",
+   "title": "Soudan : l’escalade des combats fait craindre une contagion régionale",
+   "summary": "L’intensification des combats dans l’est du Soudan, notamment dans l’État du Gedaref et le long de la frontière avec l’Éthiopie, fait craindre une extension régionale du conflit. Alors que des milliers de personnes ont déjà fui les violences, le chef des droits de l’homme de l’ONU, Volker Türk, appelle les belligérants et les acteurs internationaux à agir d’urgence pour éviter une nouvelle catastrophe humanitaire.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160098",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/24-06-2026-UNDP-Sudan.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160093",
+   "title": "Agriculture à Gaza : premiers signes d’une reprise sur des terres ravagées",
+   "summary": "Dans la bande de Gaza, des agriculteurs recommencent à cultiver malgré l'ampleur des destructions causées par le conflit. Une évaluation des Nations Unies recense 221 hectares mis ou remis en culture. Un sursaut fragile, alors que seuls 3,2 % des terres agricoles sont disponibles pour la culture et que l'accès aux parcelles demeure entravé.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160093",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/05-08-2024-FAO-Gaza.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160097",
+   "title": "Ukraine : l’ONU appelle à respecter la trêve du Nouvel An",
+   "summary": "À l’occasion de la trêve du Nouvel An entrée en vigueur dans la nuit de mercredi à jeudi, le chef des droits de l’homme de l’ONU, Volker Türk, a appelé la Russie et l’Ukraine à respecter pleinement le cessez-le-feu afin d’offrir un répit indispensable aux populations civiles, durement éprouvées par près de cinq années de guerre.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160097",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160096",
+   "title": "Gaza et Cisjordanie : les violences et les morts se poursuivent malgré le cessez-le-feu",
+   "summary": "Depuis octobre 2023, 75.000 Palestiniens ont été tués dans la bande de Gaza, dont plus de 1.800 depuis l’entrée en vigueur du cessez-le-feu en octobre 2025. En Cisjordanie, les attaques de colons, souvent menées avec le soutien ou la participation des forces israéliennes, continuent de faire des victimes et de provoquer des déplacements. Dans son dernier bilan, le Haut-Commissariat des Nations Unies aux droits de l’homme (HCDH) dénonce la persistance des meurtres, des expulsions forcées et des violations des droits fondamentaux dans les territoires palestiniens occupés.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160096",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_UNNews_Gaza_Rain_02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-31T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160095",
    "title": "L’ONU adopte un budget 2027 de 3,39 milliards de dollars, en baisse",
@@ -15,7 +47,7 @@
   {
    "id": "https://news.un.org/fr/story/2026/12/1160094",
    "title": "Réfugiés et migrants : moins d'arrivées, mais davantage de morts sur plusieurs routes en mer",
-   "summary": "Chaque semaine cette année, près de 90 réfugiés et migrants ont perdu la vie ou disparu sur les routes maritimes. Au moins 4 400 personnes au total. Malgré le recul des arrivées par la mer, le bilan humain s'alourdit sur plusieurs routes, alerte le Haut-Commissariat des Nations Unies pour les réfugiés (HCR), qui appelle à agir pour sauver des vies.",
+   "summary": "Chaque semaine cette année, près de 90 réfugiés et migrants ont perdu la vie ou ont disparu sur les routes maritimes. Au moins 4.400 personnes au total. Malgré le recul des arrivées par la mer, le bilan humain s'alourdit sur plusieurs routes, alerte le Haut-Commissariat des Nations Unies pour les réfugiés (HCR), qui appelle à agir pour sauver des vies.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160094",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-10-2015-SOS-mediterranean-17.jpg/image560x340cropped.jpg",
    "published": "2026-12-31T12:00:00.000Z"
@@ -131,38 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160075",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/26-06-2024-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
    "published": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160074",
-   "title": "L’ONU dénonce la montée des persécutions contre les personnes LGBTQ+",
-   "summary": "Au Sénégal, plusieurs centaines de personnes ont été arrêtées depuis février. En Turquie, les interpellations se multiplient et les autorités cherchent à faire fermer des associations de défense des minorités sexuelles. Au Ghana, un texte adopté par le parlement menace d’étendre la répression à ceux qui défendent leurs droits.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160074",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/25-10-2023-UN-News-rainbow-crossing-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160073",
-   "title": "Frappes américaines sur Cuba : Guterres dénonce une violation du droit international",
-   "summary": "Après les frappes menées tôt lundi par l’armée américaine contre Cuba, le chef de l’ONU a fermement condamné l’intervention. Alors que le président des États-Unis Donald Trump brandit la menace d’une nouvelle offensive contre l’île des Caraïbes, António Guterres presse Washington et La Havane de privilégier la voie diplomatique.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160073",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-   "published": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160072",
-   "title": "Au Yémen, des femmes contraintes d’accoucher sur le bord de la route",
-   "summary": "Alors que la reprise des combats au Yémen a jeté sur les routes plus de 400 000 personnes et que l’accès humanitaire se restreint, des femmes enceintes accouchent sans assistance médicale. Faute de financements, les structures d’accueil des victimes de violences sexistes et sexuelles sont, elles aussi, menacées de fermeture.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160072",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg",
-   "published": "2026-12-27T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160071",
-   "title": "Soudan : la guerre gagne l’est du pays, où des milliers de civils avaient trouvé refuge",
-   "summary": "Des milliers de civils ont fui ces derniers jours les combats entre l’armée soudanaise et les paramilitaires des Forces de soutien rapide dans l’État de Gedaref, à la frontière avec l’Éthiopie. Dimanche, l’ONU s’est alarmée du sort de plus de 200 000 réfugiés et déplacés déjà installés dans cette région, longtemps relativement épargnée par la guerre civile.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160071",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/06-09-2024-UNICEF-Sudan-06.jpg/image560x340cropped.jpg",
-   "published": "2026-12-27T12:00:00.000Z"
   }
  ]
 }
