@@ -1,9 +1,33 @@
 {
- "fetched_at": "2026-12-31T01:41:07.842Z",
+ "fetched_at": "2026-12-31T08:39:28.755Z",
  "lang": "es",
  "source": "Noticias ONU (news.un.org/es)",
  "feed": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542343",
+   "title": "Líbano: La ONU inicia la retirada de sus cascos azules tras casi medio siglo de presencia en el país",
+   "summary": "El Secretario General pide el cese total de las hostilidades, la retirada de las fuerzas israelíes del territorio libanés y el desarme de todos los grupos armados. La salida de los efectivos de la ONU, que deberá completarse en el plazo de un año, comienza en un momento en que cientos de miles de personas siguen desplazadas y persiste la incertidumbre sobre el futuro del país.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542343",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/18-04-2026-UNIFIL-Patrol.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542344",
+   "title": "Cuba: Expertos independientes advierten que ningún Estado está a salvo si las potencias pueden “derrocar gobiernos a su antojo”",
+   "summary": "Diez expertos en derechos humanos califican los ataques militares de Estados Unidos contra la isla de “acto de agresión” y exigen el cese inmediato del uso de la fuerza. Advierten que la intervención militar agrava la emergencia humanitaria y piden la actuación de la Asamblea General si un veto impide al Consejo de Seguridad frenar la escalada.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542344",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-02.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/es/story/2026/12/1542342",
+   "title": "El brote de ébola supera los 14.000 casos y las 7000 muertes en la República Democrática del Congo",
+   "summary": "Una de cada dos personas que contraen el virus muere. Aunque cuatro provincias están a punto de ser declaradas libres de ébola, la violencia armada y la desconfianza de las comunidades dificultan los esfuerzos por contener la epidemia en el este del país. “Necesitamos la paz para detener el ébola”, insiste la OMS.",
+   "link": "https://news.un.org/feed/view/es/story/2026/12/1542342",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/07-12-2026-UNOCHA-DR-Congo-ebola.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/es/story/2026/12/1542341",
    "title": "Ecuador: Más de 57.000 niños necesitan ayuda humanitaria por las inundaciones asociadas a El Niño",
@@ -139,30 +163,6 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542325",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
    "published": "2026-12-22T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542316",
-   "title": "El Consejo de Seguridad recomienda a Catherine Pollard como Secretaria General interina de la ONU",
-   "summary": "La propuesta será ahora examinada por la Asamblea General, integrada por 193 miembros, que tiene la autoridad para realizar el nombramiento.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542316",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542322",
-   "title": "China confirma tres casos de coronavirus MERS-CoV, uno de ellos mortal",
-   "summary": "El virus se transmite a las personas a través de camellos y dromedarios infectados y puede causar el síndrome respiratorio de Oriente Medio. La enfermedad se conoce desde 2012. Los tres casos se detectaron en la ciudad china de Urumqi y uno de ellos acabó en fallecimiento.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542322",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/21-01-2020-Coronavirus-NIH.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/es/story/2026/12/1542321",
-   "title": "RD Congo: el director de la OMS pide paz para poder hacer frente al ébola",
-   "summary": "Centros de salud saqueados e incendiados, trabajadores sanitarios que huyen y pacientes de ébola en paradero desconocido. En el país africano, la violencia armada está alimentando la epidemia.",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542321",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
-   "published": "2026-12-21T12:00:00.000Z"
   }
  ]
 }

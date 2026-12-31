@@ -1,9 +1,49 @@
 {
- "fetched_at": "2026-12-31T01:41:07.832Z",
+ "fetched_at": "2026-12-31T08:39:28.745Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160092",
+   "title": "António Guterres quitte l’ONU sans renoncer à son combat pour la paix",
+   "summary": "Après une décennie à la tête des Nations Unies, António Guterres a quitté mercredi le siège de l’organisation, à New York, sous les applaudissements de ses collaborateurs. Des camps de réfugiés aux grandes enceintes diplomatiques, cet infatigable défenseur du multilatéralisme aura consacré plus de 20 ans de sa vie à une institution dont il laisse les rênes au moment où ses principes fondateurs sont de plus en plus malmenés.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160092",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/28-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160090",
+   "title": "Au Liban, le rideau tombe sur un demi-siècle de présence des Casques bleus",
+   "summary": "Déployée depuis 1978, la Force intérimaire des Nations Unies au Liban (FINUL) arrive officiellement au terme de son mandat, jeudi 31 décembre. Ses 7 500 Casques bleus disposent désormais d’un an pour quitter le pays, alors que les hostilités entre Israël et le Hezbollah font craindre un vide sécuritaire.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160090",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/11-11-2026_UNIFIL_patrol.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160089",
+   "title": "Yémen : Guterres exige la libération immédiate des humanitaires et employés de l’ONU détenus par les Houthis",
+   "summary": "Avant de quitter ses fonctions de Secrétaire général de l’ONU, António Guterres a lancé un nouvel appel aux rebelles houthistes au Yémen pour obtenir la libération immédiate et sans condition des employés des Nations Unies et des organisations humanitaires détenus arbitrairement.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160089",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/25-09-2026_WFP_Yemen-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160087",
+   "title": "RDC : Ebola franchit le cap des 14 000 cas et des 7 000 morts",
+   "summary": "La République démocratique du Congo (RDC) continue de faire face à une épidémie d’Ebola d’une ampleur exceptionnelle. Au total, 14 196 cas confirmés et 7 184 décès ont été recensés dans huit provinces et 70 zones de santé. Parmi les personnes touchées figurent également 297 professionnels de première ligne infectés par la souche Bundibugyo.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160087",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
+  {
+   "id": "https://news.un.org/fr/story/2026/12/1160088",
+   "title": "En Thaïlande, le calvaire de 240 migrants retenus en captivité",
+   "summary": "Il aura fallu que deux ressortissants bangladais parviennent à échapper à leurs ravisseurs présumés et à gagner la côte à la nage pour que soit découverte l’ampleur du drame.",
+   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160088",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/30-12-2026_Adobe_Thailand-01.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2026/12/1160086",
    "title": "RDC : six ménages sur dix peinent à se nourrir, les enfants durement touchés",
@@ -123,46 +163,6 @@
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160069",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-News-Dubai-Aid-Hub-04.jpg/image560x340cropped.jpg",
    "published": "2026-12-26T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160068",
-   "title": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
-   "summary": "Alors que le conflit au Yémen s’enlise, les services de santé, mis à rude épreuve, continueront de bénéficier d’un soutien médical spécialisé dont ils ont cruellement besoin dans trois gouvernorats du pays, a annoncé jeudi l’Organisation mondiale de la santé (OMS).",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160068",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160067",
-   "title": "Coronavirus MERS : trois cas en Chine soulèvent la question de la propagation du virus",
-   "summary": "Trois cas d’infection par le coronavirus responsable du syndrome respiratoire du Moyen-Orient (MERS), dont un mortel, ont été recensés dans le nord-ouest de la Chine. Alors que l’origine de ces contaminations reste inconnue, l’Organisation mondiale de la santé (OMS) appelle à renforcer la surveillance d’un virus dont l’aire de circulation animale pourrait être plus étendue qu’on ne le pensait.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160067",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/02-JUN-2023_WINTER_KANAS_XINJIANG_CHINA.jpg/image560x340cropped.jpg",
-   "published": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160066",
-   "title": "Washington pressée de renoncer à son projet d’expulsion de milliers de Somaliens",
-   "summary": "Le chef des droits humains de l’ONU a dénoncé jeudi la décision de l’administration américaine de contraindre 4 400 Somaliens à quitter les États-Unis d’ici à la mi-février, sous peine d’expulsion. La mesure, temporairement suspendue par la justice du pays, risque, selon lui, de contrevenir aux obligations internationales des États-Unis.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160066",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/20-01-2021-Unsplash-White-House.jpg/image560x340cropped.jpg",
-   "published": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160065",
-   "title": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
-   "summary": "Malgré la guerre qui fait rage, le ministère soudanais de la santé a achevé jeudi la deuxième phase d'une campagne de vaccination contre la poliomyélite dans 12 États du pays, visant à protéger 6,6 millions d’enfants de moins de cinq ans, avec le soutien de l’Organisation mondiale de la Santé (OMS), du Fonds des Nations unies pour l’enfance (UNICEF) et de leurs partenaires.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160065",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160064",
-   "title": "Face à l’essor de la cybercriminalité, l’ONU presse les États de ratifier son traité",
-   "summary": "Des rançongiciels aux centres d’escroquerie d’Asie du Sud-Est, les réseaux criminels exploitent les technologies numériques pour étendre leurs activités au-delà des frontières. Deux ans après l’adoption de la Convention des Nations Unies contre la cybercriminalité, l’ONU a appelé jeudi les États à accélérer sa ratification et à renforcer leur coopération judiciaire.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160064",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-02-2025-UNODC-Cambodia-02.jpg/image560x340cropped.jpg",
-   "published": "2026-12-24T12:00:00.000Z"
   }
  ]
 }

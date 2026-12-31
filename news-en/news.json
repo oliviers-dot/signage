@@ -1,9 +1,17 @@
 {
- "fetched_at": "2026-12-31T01:41:07.822Z",
+ "fetched_at": "2026-12-31T08:39:28.727Z",
  "lang": "en",
  "source": "UN News (news.un.org/en)",
  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/en/story/2026/12/1169091",
+   "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+   "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169091",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/30-12-2026_UN-Photo_Guterres.jpg/image560x340cropped.jpg",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/en/story/2026/12/1169090",
    "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
@@ -154,14 +162,6 @@
    "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-06-2021-Somali-Maine-05.jpg/image560x340cropped.jpg",
-   "published": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/en/story/2026/12/1169063",
-   "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-   "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
    "published": "2026-12-24T12:00:00.000Z"
   }
  ]
