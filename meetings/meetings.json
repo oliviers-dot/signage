@@ -1,50 +1,11 @@
 {
- "fetched_at": "2026-12-30T23:56:45.829Z",
+ "fetched_at": "2026-12-31T05:57:01.345Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
   {
-   "date": "2026-12-30",
-   "meetings": [
-    {
-     "id": "01a2c2cc-5808-7bbf-ac3a-f640ef688a51",
-     "body": "Fifth Committee",
-     "bodyFull": "Fifth Committee",
-     "title": "15th plenary meeting (resumed)",
-     "session": "Eighty-first session",
-     "room": "Conference Room 3",
-     "roomCode": "3",
-     "from": "2026-12-30T13:00:00",
-     "to": "2026-12-30T15:00:00",
-     "showFrom": true,
-     "showTo": false,
-     "intergov": true,
-     "closed": false,
-     "cancelled": false,
-     "following": false,
-     "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/01a2c2cc-5808-7bbf-ac3a-f640ef688a51/2026-12-30"
-    },
-    {
-     "id": "01a2c2cc-5808-73b4-a249-520bb50571fa",
-     "body": "General Assembly",
-     "bodyFull": "General Assembly",
-     "title": "54th plenary meeting (resumed)",
-     "session": "Eighty-first session",
-     "room": "General Assembly Hall",
-     "roomCode": "GA",
-     "from": "2026-12-30T17:00:00",
-     "to": "2026-12-30T20:00:00",
-     "showFrom": true,
-     "showTo": false,
-     "intergov": true,
-     "closed": false,
-     "cancelled": false,
-     "following": false,
-     "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/01a2c2cc-5808-73b4-a249-520bb50571fa/2026-12-30"
-    }
-   ]
+   "date": "2026-12-31",
+   "meetings": []
   }
  ]
 }
