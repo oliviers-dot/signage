@@ -1,11 +1,54 @@
 {
- "fetched_at": "2026-12-31T20:59:55.503Z",
+ "fetched_at": "2027-01-01T01:51:35.704Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
   {
    "date": "2026-12-31",
    "meetings": []
+  },
+  {
+   "date": "2027-01-04",
+   "meetings": [
+    {
+     "id": "c6dabce2-b538-4904-9a8a-5941c5810db9",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
+     "title": "Consultations of the whole",
+     "session": "",
+     "room": "Security Council Consultations Room",
+     "roomCode": "SCC",
+     "from": "2027-01-04T11:30:00",
+     "to": "2027-01-04T13:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": true,
+     "link": "https://journal.un.org/en/meeting/Officials/c6dabce2-b538-4904-9a8a-5941c5810db9/2027-01-04"
+    },
+    {
+     "id": "fe845fac-d93c-46e4-897d-6d044f03ba49",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
+     "title": "Briefing to non-Council members",
+     "session": "",
+     "room": "Economic and Social Council Chamber",
+     "roomCode": "ECOSOC",
+     "from": "2027-01-04T15:00:00",
+     "to": "2027-01-04T18:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/fe845fac-d93c-46e4-897d-6d044f03ba49/2027-01-04"
+    }
+   ]
   }
  ]
 }
