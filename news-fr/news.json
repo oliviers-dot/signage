@@ -1,9 +1,17 @@
 {
- "fetched_at": "2027-01-01T19:05:22.929Z",
+ "fetched_at": "2027-01-02T00:41:06.517Z",
  "lang": "fr",
  "source": "ONU Info (news.un.org/fr)",
  "feed": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
  "items": [
+  {
+   "id": "https://news.un.org/fr/story/2027/01/1160099",
+   "title": "RDC : l’ONU salue une trêve humanitaire d’un mois, cruciale face à Ebola",
+   "summary": "Les Nations Unies se félicitent de l’accord conclu entre le gouvernement de la République démocratique du Congo (RDC) et le Front pour la refondation de la nation (FRN) sur une trêve humanitaire d’un mois dans l’est du pays, en proie aux violences et à une épidémie meurtrière d’Ebola. L’ONU appelle les parties à respecter pleinement leurs engagements et à faire de cette pause une étape vers une cessation durable des hostilités.",
+   "link": "https://news.un.org/feed/view/fr/story/2027/01/1160099",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/17-08-2026-UNOCHA-DR-Congo-01.jpg/image560x340cropped.jpg",
+   "published": "2027-01-01T12:00:00.000Z"
+  },
   {
    "id": "https://news.un.org/fr/story/2027/01/1160081",
    "title": "« Deepfakes » : quand prouver la vérité devient plus difficile que de créer un mensonge",
@@ -154,14 +162,6 @@
    "summary": "Plus de 16 millions d'Afghans devraient avoir besoin d’une aide humanitaire en 2027, selon le bureau des affaires humanitaires des Nations Unies (OCHA). L'agence indique que la réduction des financements, le retours massif de réfugiés afghans, l’insécurité alimentaire, la sécheresse et les restrictions imposées aux femmes devraient aggraver une situation déjà précaire.",
    "link": "https://news.un.org/feed/view/fr/story/2026/12/1160077",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
-   "published": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "https://news.un.org/fr/story/2026/12/1160076",
-   "title": "Santé mondiale : 12 raisons d’être optimiste en 2027",
-   "summary": "Malgré les conflits, les catastrophes et les difficultés de financement qui continuent de peser sur le secteur de la santé mondiale, l’année 2026 a été marquée par d’importants progrès dans la prévention et le traitement des maladies. L'Organisation mondiale de la Santé (OMS) souligne 12 raisons d’envisager avec optimisme l’avenir de la santé mondiale.",
-   "link": "https://news.un.org/feed/view/fr/story/2026/12/1160076",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_WHO_Kenya_UHC.jpg/image560x340cropped.jpg",
    "published": "2026-12-28T12:00:00.000Z"
   }
  ]
